@@ -1,0 +1,276 @@
+---
+import Layout from '../../layouts/layout.astro';
+import projectsData from '../../data/projects.json';
+
+export async function getStaticPaths() {
+    return projectsData.map((project) => ({
+        params: { slug: project.slug },
+        props: { project },
+    }));
+}
+
+const { project } = Astro.props;
+
+const relatedProjects = projectsData
+    .filter((p) => p.slug !== project.slug)
+    .slice(0, 3);
+
+const sectorNames = { industrial: 'Khu công nghiệp & Nhà xưởng', livestock: 'Hạ tầng chăn nuôi công nghệ cao' };
+const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Miền Nam' };
+---
+
+<Layout title={`${project.title} | VIKIcons - Tổng Thầu Xây Dựng Uy Tín`}>
+    <main class="bg-[#F8FAFC] min-h-screen py-10 w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            
+            <!-- BREADCRUMB -->
+            <nav class="flex items-center text-sm text-[#5A6E85] mb-6 space-x-2 overflow-x-auto whitespace-nowrap">
+                <a href="/" class="hover:text-[#214080] transition" data-key="proj_detail_home">Trang chủ</a>
+                <span>/</span>
+                <a href="/projects" class="hover:text-[#214080] transition" data-key="proj_detail_all">Tất cả dự án</a>
+                <span>/</span>
+                <span class="text-[#16315E] font-semibold truncate">{project.title}</span>
+            </nav>
+
+            <!-- NÚT QUAY LẠI -->
+            <div class="mb-6">
+                <a href="/projects" class="inline-flex items-center gap-2 text-sm font-bold text-[#214080] bg-white border border-[#E6EAF2] px-4 py-2 rounded-lg shadow-sm hover:bg-[#214080] hover:text-white transition duration-300 no-underline">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+                    <span data-key="proj_detail_back">Quay lại danh sách dự án</span>
+                </a>
+            </div>
+
+            <!-- LAYOUT CHÍNH: 2 CỘT -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 w-full items-start">
+                
+                <!-- CỘT CHÍNH (70%) -->
+                <div class="lg:col-span-8 space-y-8 w-full min-w-0">
+                    
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 border border-[#E6EAF2] shadow-sm space-y-6 w-full">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <span class="px-3.5 py-1.5 bg-[#214080]/10 text-[#214080] text-xs font-bold uppercase tracking-wider rounded-full">
+                                {sectorNames[project.category] || 'Dự án công nghiệp'}
+                            </span>
+                            <span class="px-3.5 py-1.5 bg-slate-100 text-[#5A6E85] text-xs font-semibold rounded-full flex items-center gap-1.5">
+                                <svg class="w-4 h-4 text-[#5FD1C1]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
+                                {regionNames[project.region]}
+                            </span>
+                        </div>
+
+                        <div>
+                            <h1 data-key={project.titleKey} class="text-2xl sm:text-3xl lg:text-4xl font-extrabold uppercase text-[#16315E] leading-tight break-words">
+                                {project.title}
+                            </h1>
+                        </div>
+
+                        <!-- BẢNG THÔNG SỐ -->
+                        <div class="border border-[#E6EAF2] rounded-xl overflow-hidden shadow-sm bg-white">
+                            <table class="w-full text-left border-collapse">
+                                <tbody>
+                                    <tr class="border-b border-gray-100 hover:bg-slate-50 transition">
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9] w-1/3" data-key="proj_detail_location">
+                                            Địa điểm
+                                        </td>
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm text-[#5A6E85]">
+                                            <div class="font-semibold text-[#16315E]">{project.location || 'Đang cập nhật'}</div>
+                                        </td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-slate-50 transition">
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]" data-key="proj_detail_owner">
+                                            Chủ đầu tư
+                                        </td>
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-semibold text-[#16315E]">
+                                            {project.owner || 'Tập đoàn & Đối tác chiến lược'}
+                                        </td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-slate-50 transition">
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]" data-key="proj_detail_value">
+                                            Giá trị hợp đồng
+                                        </td>
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-extrabold text-[#214080]">
+                                            {project.contractValue || 'Thỏa thuận bảo mật'}
+                                        </td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-slate-50 transition">
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]" data-key="proj_detail_commence">
+                                            Khởi công
+                                        </td>
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-semibold text-[#16315E]">
+                                            {project.commencement || '2025 - 2026'}
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition">
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]" data-key="proj_detail_duration">
+                                            Thời gian thi công
+                                        </td>
+                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-semibold text-[#16315E]">
+                                            {project.duration || 'Đúng tiến độ cam kết'}
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- ẢNH ĐẠI DIỆN -->
+                        <div class="rounded-xl overflow-hidden shadow-md w-full h-[320px] sm:h-[450px] bg-slate-100 relative group cursor-pointer">
+                            <img src={project.image} alt={project.title} class="w-full h-full object-cover group-hover:scale-105 transition duration-500 lightbox-trigger" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
+                            <div class="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-3.5 py-2 rounded-lg backdrop-blur-md flex items-center gap-1.5 opacity-90 group-hover:opacity-100 transition shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+                                <span data-key="proj_detail_lightbox">Phóng to ảnh phối cảnh</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MÔ TẢ CHI TIẾT -->
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 border border-[#E6EAF2] shadow-sm space-y-6 text-[#5A6E85] leading-relaxed text-justify w-full">
+                        <h2 class="text-xl font-bold uppercase text-[#16315E] border-l-4 border-[#214080] pl-4" data-key="proj_detail_overview">
+                            Tổng quan quy mô & Giải pháp tổng thầu EPC
+                        </h2>
+                        <p class="m-0">
+                            Công trình <strong class="text-[#16315E]">{project.title}</strong> <span data-key="proj_detail_desc_1">được chủ đầu tư tín nhiệm giao phó cho VIKIcons đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói. Với bề dày kinh nghiệm trong lĩnh vực hạ tầng công nghiệp quy mô lớn, đội ngũ kỹ sư VIKI đã áp dụng các biện pháp thi công tối ưu, kiểm soát nghiêm ngặt từ khâu xử lý nền móng, kết cấu thép nhịp lớn đến hoàn thiện hệ thống cơ điện (M&E) tự động hóa.</span>
+                        </p>
+                        <p class="m-0" data-key="proj_detail_desc_2">
+                            Dự án không chỉ đáp ứng trọn vẹn các tiêu chuẩn quốc tế về an toàn lao động, phòng cháy chữa cháy mà còn tối ưu hóa không gian vận hành, giúp chủ đầu tư tiết kiệm chi phí bảo trì dài hạn và đưa nhà máy đi vào hoạt động vượt tiến độ cam kết.
+                        </p>
+
+                        <div class="bg-[#214080]/5 p-5 sm:p-6 rounded-xl border-l-4 border-[#5FD1C1] text-sm sm:text-base text-[#16315E] italic font-medium" data-key="proj_detail_quote">
+                            "Lấy uy tín làm nền tảng và chất lượng công trình làm thước đo, VIKI tự hào là người đồng hành tin cậy kiến tạo nên các khu công nghiệp và hạ tầng quy mô hàng trăm tỷ đồng trên khắp cả nước."
+                        </div>
+
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] pt-4 border-t border-gray-100" data-key="proj_detail_gallery_title">
+                            Thư viện hình ảnh thực tế thi công tại công trường
+                        </h3>
+                        <p class="text-xs sm:text-sm text-[#5A6E85] -mt-2" data-key="proj_detail_gallery_desc">
+                            Hình ảnh ghi nhận thực tế từ các giai đoạn ép cọc, lắp dựng kết cấu thép và hoàn thiện mặt bằng. Click vào ảnh để xem chi tiết kích thước lớn.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full pt-2">
+                            <div class="rounded-xl overflow-hidden shadow-sm h-52 bg-slate-100 cursor-pointer group relative border border-gray-100">
+                                <img src={project.image} alt="Thi công thực tế 1" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 lightbox-trigger" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
+                                <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                                    <span class="bg-white/90 text-[#16315E] px-3 py-1.5 rounded-lg text-xs font-bold shadow" data-key="proj_detail_zoom_text">Xem ảnh lớn</span>
+                                </div>
+                            </div>
+                            <div class="rounded-xl overflow-hidden shadow-sm h-52 bg-slate-100 cursor-pointer group relative border border-gray-100">
+                                <img src="/img/slide001.webp" alt="Thi công thực tế 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 lightbox-trigger" />
+                                <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                                    <span class="bg-white/90 text-[#16315E] px-3 py-1.5 rounded-lg text-xs font-bold shadow" data-key="proj_detail_zoom_text">Xem ảnh lớn</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CỘT PHỤ (SIDEBAR - 30%) -->
+                <div class="lg:col-span-4 space-y-6 w-full">
+                    
+                    <!-- THÔNG TIN ĐIỀU HÀNH -->
+                    <div class="bg-white rounded-2xl p-6 border border-[#E6EAF2] shadow-sm space-y-4 w-full">
+                        <h3 class="text-sm font-bold uppercase text-[#16315E] border-b pb-3 border-gray-100 flex items-center gap-2">
+                            <svg class="w-4 h-4 text-[#214080]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                            <span data-key="proj_sidebar_mgmt">Thông tin điều hành</span>
+                        </h3>
+                        <ul class="space-y-3 text-xs sm:text-sm">
+                            <li class="flex justify-between items-center pb-2 border-b border-gray-50">
+                                <span class="text-[#5A6E85]" data-key="proj_sidebar_sector">Lĩnh vực chính:</span>
+                                <span class="font-bold text-[#16315E]">{sectorNames[project.category]}</span>
+                            </li>
+                            <li class="flex justify-between items-center pb-2 border-b border-gray-50">
+                                <span class="text-[#5A6E85]" data-key="proj_sidebar_region">Vùng địa lý:</span>
+                                <span class="font-bold text-[#16315E]">{regionNames[project.region]}</span>
+                            </li>
+                            <li class="flex justify-between items-center pb-2 border-b border-gray-50">
+                                <span class="text-[#5A6E85]" data-key="proj_sidebar_role">Vai trò tổng thầu:</span>
+                                <span class="font-bold text-[#214080]" data-key="proj_sidebar_role_val">Thiết kế & Thi công (EPC)</span>
+                            </li>
+                            <li class="flex justify-between items-center">
+                                <span class="text-[#5A6E85]" data-key="proj_sidebar_status">Tiến độ dự án:</span>
+                                <span class="px-2 py-0.5 bg-emerald-50 text-emerald-600 font-bold text-[11px] rounded" data-key="proj_sidebar_status_val">Đã hoàn thành</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- TẢI HỒ SƠ NĂNG LỰC -->
+                    <div class="bg-white rounded-2xl p-6 border border-[#E6EAF2] shadow-sm space-y-4 w-full">
+                        <h3 class="text-sm font-bold uppercase text-[#16315E]" data-key="proj_sidebar_doc_title">Tài liệu doanh nghiệp</h3>
+                        <p class="text-xs text-[#5A6E85] leading-relaxed" data-key="proj_sidebar_doc_desc">
+                            Tải xuống bản cứng Hồ sơ năng lực VIKIcons để tham khảo chi tiết về hệ thống trang thiết bị và đội ngũ chuyên gia.
+                        </p>
+                        <a href="/profile.pdf" download class="w-full flex items-center justify-center gap-2 border border-[#214080] text-[#214080] hover:bg-[#214080] hover:text-white text-xs font-bold uppercase py-3 px-4 rounded-xl transition duration-300 no-underline shadow-sm">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                            <span data-key="proj_sidebar_download">Tải Profile VIKI 2026 (PDF)</span>
+                        </a>
+                    </div>
+
+                    <!-- DANH MỤC DỰ ÁN LIÊN QUAN -->
+                    <div class="bg-white rounded-2xl p-6 border border-[#E6EAF2] shadow-sm space-y-4 w-full">
+                        <h3 class="text-sm font-bold uppercase text-[#16315E] border-b pb-3 border-gray-100" data-key="proj_sidebar_related">
+                            Dự án tiêu biểu khác
+                        </h3>
+                        <div class="space-y-4">
+                            {relatedProjects.map((item) => (
+                                <a href={`/projects/${item.slug}`} class="flex items-center gap-3.5 group no-underline p-2 rounded-xl hover:bg-slate-50 transition">
+                                    <div class="w-16 h-16 rounded-lg overflow-hidden bg-slate-100 shrink-0 border border-gray-100">
+                                        <img src={item.image} alt={item.title} class="w-full h-full object-cover group-hover:scale-110 transition duration-300" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <h4 class="text-xs font-bold text-[#16315E] group-hover:text-[#214080] transition line-clamp-2 uppercase m-0 leading-snug">
+                                            {item.title}
+                                        </h4>
+                                        <div class="text-[11px] font-semibold text-[#214080] mt-1">{item.contractValue || 'Hợp đồng trọng điểm'}</div>
+                                    </div>
+                                </a>
+                            ))}
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4 backdrop-blur-sm cursor-zoom-out">
+        <button id="lightbox-close" class="absolute top-6 right-6 text-white text-3xl font-bold bg-white/10 w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/25 transition">&times;</button>
+        <img id="lightbox-img" src="" alt="Phóng to ảnh" class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl" />
+    </div>
+</Layout>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const modal = document.getElementById('lightbox-modal');
+        const modalImg = document.getElementById('lightbox-img');
+        const closeBtn = document.getElementById('lightbox-close');
+        const triggers = document.querySelectorAll('.lightbox-trigger');
+
+        triggers.forEach((img) => {
+            img.addEventListener('click', () => {
+                if (modal && modalImg) {
+                    modalImg.src = img.src;
+                    modal.classList.remove('hidden');
+                    modal.classList.add('flex');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+        });
+
+        function closeModal() {
+            if (modal) {
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        }
+
+        closeBtn?.addEventListener('click', closeModal);
+        modal?.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+    });
+</script>
