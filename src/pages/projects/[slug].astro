@@ -111,10 +111,10 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
                             </table>
                         </div>
 
-                        <!-- ẢNH ĐẠI DIỆN -->
+                        <!-- ẢNH ĐẠI DIỆN CHỈ PHÓNG TO ĐỘC LẬP -->
                         <div class="rounded-xl overflow-hidden shadow-md w-full h-[320px] sm:h-[450px] bg-slate-100 relative group cursor-pointer">
-                            <img src={project.image} alt={project.title} class="w-full h-full object-cover group-hover:scale-105 transition duration-500 lightbox-trigger" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
-                            <div class="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-3.5 py-2 rounded-lg backdrop-blur-md flex items-center gap-1.5 opacity-90 group-hover:opacity-100 transition shadow-lg">
+                            <img src={project.image} alt={project.title} class="w-full h-full object-cover group-hover:scale-105 transition duration-500 hero-lightbox-trigger" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
+                            <div class="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-3.5 py-2 rounded-lg backdrop-blur-md flex items-center gap-1.5 opacity-90 group-hover:opacity-100 transition shadow-lg pointer-events-none">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
                                 <span data-key="proj_detail_lightbox">Phóng to ảnh phối cảnh</span>
                             </div>
@@ -137,6 +137,7 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
                             "Lấy uy tín làm nền tảng và chất lượng công trình làm thước đo, VIKI tự hào là người đồng hành tin cậy kiến tạo nên các khu công nghiệp và hạ tầng quy mô hàng trăm tỷ đồng trên khắp cả nước."
                         </div>
 
+                        <!-- THƯ VIỆN HÌNH ẢNH THỰC TẾ: Responsive (Slider ngang trên Mobile & Grid 2 cột trên Desktop) -->
                         <h3 class="text-lg font-bold uppercase text-[#16315E] pt-4 border-t border-gray-100" data-key="proj_detail_gallery_title">
                             Thư viện hình ảnh thực tế thi công tại công trường
                         </h3>
@@ -144,20 +145,60 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
                             Hình ảnh ghi nhận thực tế từ các giai đoạn ép cọc, lắp dựng kết cấu thép và hoàn thiện mặt bằng. Click vào ảnh để xem chi tiết kích thước lớn.
                         </p>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full pt-2">
-                            <div class="rounded-xl overflow-hidden shadow-sm h-52 bg-slate-100 cursor-pointer group relative border border-gray-100">
-                                <img src={project.image} alt="Thi công thực tế 1" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 lightbox-trigger" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
-                                <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
-                                    <span class="bg-white/90 text-[#16315E] px-3 py-1.5 rounded-lg text-xs font-bold shadow" data-key="proj_detail_zoom_text">Xem ảnh lớn</span>
+                        {project.gallery && project.gallery.length > 0 ? (
+                            <div class="relative w-full pt-2 group/slider">
+                                <!--
+                                    MOBILE: carousel 1 ảnh/lượt, tự chuyển và có nút điều hướng.
+                                    DESKTOP (sm trở lên): giữ nguyên bố cục lưới 2 cột như thiết kế cũ.
+                                -->
+                                <div id="gallery-slider-viewport" class="w-full overflow-hidden rounded-2xl sm:overflow-visible sm:rounded-none">
+                                    <div
+                                        id="gallery-slider-container"
+                                        class="flex w-full gap-4 transition-transform duration-700 ease-in-out will-change-transform motion-reduce:transition-none sm:grid sm:grid-cols-2 sm:gap-4 sm:transition-none sm:transform-none sm:will-change-auto"
+                                        aria-label="Thư viện hình ảnh dự án"
+                                    >
+                                        {project.gallery.map((imgUrl, index) => (
+                                            <div class="gallery-slide relative h-56 w-full shrink-0 basis-full cursor-pointer overflow-hidden rounded-2xl border border-gray-100 bg-slate-100 shadow-sm group sm:w-auto sm:min-w-0 sm:basis-auto sm:shrink">
+                                                <img
+                                                    src={imgUrl}
+                                                    alt={`${project.title} - Ảnh ${index + 1}`}
+                                                    class="w-full h-full object-cover group-hover:scale-105 transition duration-300 lightbox-trigger"
+                                                    data-index={index}
+                                                    onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                                                />
+                                                <div class="absolute inset-0 flex items-center justify-center bg-black/20 opacity-0 transition group-hover:opacity-100 pointer-events-none">
+                                                    <span class="bg-white/90 text-[#16315E] px-3 py-1.5 rounded-lg text-xs font-bold shadow" data-key="proj_detail_zoom_text">Xem ảnh lớn</span>
+                                                </div>
+                                            </div>
+                                        ))}
+                                    </div>
                                 </div>
+
+                                <!-- Hai nút chỉ xuất hiện trên mobile; desktop tiếp tục dùng grid 2 cột -->
+                                <button
+                                    type="button"
+                                    id="slider-prev"
+                                    class="absolute left-3 top-1/2 -translate-y-1/2 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-black/55 text-white shadow-lg backdrop-blur-sm transition hover:bg-black/80 active:scale-95 sm:hidden"
+                                    aria-label="Ảnh trước"
+                                >
+                                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6" />
+                                    </svg>
+                                </button>
+                                <button
+                                    type="button"
+                                    id="slider-next"
+                                    class="absolute right-3 top-1/2 -translate-y-1/2 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-black/55 text-white shadow-lg backdrop-blur-sm transition hover:bg-black/80 active:scale-95 sm:hidden"
+                                    aria-label="Ảnh tiếp theo"
+                                >
+                                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6" />
+                                    </svg>
+                                </button>
                             </div>
-                            <div class="rounded-xl overflow-hidden shadow-sm h-52 bg-slate-100 cursor-pointer group relative border border-gray-100">
-                                <img src="/img/slide001.webp" alt="Thi công thực tế 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 lightbox-trigger" />
-                                <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
-                                    <span class="bg-white/90 text-[#16315E] px-3 py-1.5 rounded-lg text-xs font-bold shadow" data-key="proj_detail_zoom_text">Xem ảnh lớn</span>
-                                </div>
-                            </div>
-                        </div>
+                        ) : (
+                            <p class="text-sm text-gray-400 italic">Thư viện ảnh đang được cập nhật...</p>
+                        )}
                     </div>
 
                 </div>
@@ -232,45 +273,235 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
         </div>
     </main>
 
-    <!-- LIGHTBOX MODAL -->
-    <div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4 backdrop-blur-sm cursor-zoom-out">
-        <button id="lightbox-close" class="absolute top-6 right-6 text-white text-3xl font-bold bg-white/10 w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/25 transition">&times;</button>
-        <img id="lightbox-img" src="" alt="Phóng to ảnh" class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl" />
+    <!-- LIGHTBOX MODAL CÓ NÚT CHUYỂN ẢNH (PREV / NEXT) -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/95 hidden items-center justify-center p-4 backdrop-blur-md">
+        <!-- Nút Đóng -->
+        <button id="lightbox-close" class="absolute top-6 right-6 text-white text-3xl font-bold bg-white/10 w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/25 transition z-10">&times;</button>
+        
+        <!-- Bộ đếm số thứ tự ảnh (Ví dụ: 3 / 10) -->
+        <div id="lightbox-counter" class="absolute top-6 left-6 text-white/80 text-sm font-semibold bg-white/10 px-3.5 py-1.5 rounded-full backdrop-blur-sm"></div>
+
+        <!-- Nút Mũi tên Trái (Prev) -->
+        <button id="lightbox-prev" class="absolute left-4 sm:left-8 text-white bg-white/10 hover:bg-white/25 w-12 h-12 rounded-full flex items-center justify-center transition z-10 text-2xl font-bold">
+            &#10094;
+        </button>
+
+        <!-- Ảnh hiển thị lớn -->
+        <img id="lightbox-img" src="" alt="Phóng to ảnh" class="max-w-[85vw] max-h-[85vh] object-contain rounded-lg shadow-2xl transition-transform duration-300" />
+
+        <!-- Nút Mũi tên Phải (Next) -->
+        <button id="lightbox-next" class="absolute right-4 sm:right-8 text-white bg-white/10 hover:bg-white/25 w-12 h-12 rounded-full flex items-center justify-center transition z-10 text-2xl font-bold">
+            &#10095;
+        </button>
     </div>
 </Layout>
 
 <script>
     document.addEventListener('DOMContentLoaded', () => {
+        /* =====================================================
+           1. LIGHTBOX: Phân tách Ảnh đại diện và Thư viện Gallery
+           (Chỉ mở trên tablet/desktop >= 640px)
+        ===================================================== */
         const modal = document.getElementById('lightbox-modal');
         const modalImg = document.getElementById('lightbox-img');
         const closeBtn = document.getElementById('lightbox-close');
-        const triggers = document.querySelectorAll('.lightbox-trigger');
+        const prevBtn = document.getElementById('lightbox-prev');
+        const nextBtn = document.getElementById('lightbox-next');
+        const counter = document.getElementById('lightbox-counter');
 
-        triggers.forEach((img) => {
+        // A. Xử lý riêng cho ẢNH ĐẠI DIỆN (Chỉ phóng to độc lập, không có nút chuyển ảnh)
+        const heroTrigger = document.querySelector('.hero-lightbox-trigger');
+        heroTrigger?.addEventListener('click', () => {
+            if (window.innerWidth < 640 || !modal || !modalImg) return;
+            modalImg.src = heroTrigger.getAttribute('src');
+            
+            // Ẩn nút mũi tên và bộ đếm khi xem ảnh đại diện độc lập
+            if (prevBtn) prevBtn.style.display = 'none';
+            if (nextBtn) nextBtn.style.display = 'none';
+            if (counter) counter.style.display = 'none';
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        });
+
+        // B. Xử lý cho THƯ VIỆN GALLERY (Có đầy đủ nút Prev / Next và bộ đếm)
+        const galleryTriggers = document.querySelectorAll('.lightbox-trigger');
+        const galleryImages = Array.from(galleryTriggers).map((img) => img.getAttribute('src'));
+        let currentIndex = 0;
+
+        function showLightboxImage(index) {
+            if (!galleryImages.length || !modalImg) return;
+
+            currentIndex = (index + galleryImages.length) % galleryImages.length;
+            modalImg.src = galleryImages[currentIndex];
+
+            if (counter) {
+                counter.style.display = 'block';
+                counter.textContent = `${currentIndex + 1} / ${galleryImages.length}`;
+            }
+            if (prevBtn) prevBtn.style.display = 'flex';
+            if (nextBtn) nextBtn.style.display = 'flex';
+        }
+
+        galleryTriggers.forEach((img, index) => {
             img.addEventListener('click', () => {
-                if (modal && modalImg) {
-                    modalImg.src = img.src;
-                    modal.classList.remove('hidden');
-                    modal.classList.add('flex');
-                    document.body.style.overflow = 'hidden';
-                }
+                // Trên mobile, thao tác chạm dành cho carousel; không mở lightbox.
+                if (window.innerWidth < 640 || !modal) return;
+
+                showLightboxImage(index);
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
             });
         });
 
         function closeModal() {
-            if (modal) {
-                modal.classList.remove('flex');
-                modal.classList.add('hidden');
-                document.body.style.overflow = '';
+            if (!modal) return;
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        prevBtn?.addEventListener('click', (event) => {
+            event.stopPropagation();
+            showLightboxImage(currentIndex - 1);
+        });
+
+        nextBtn?.addEventListener('click', (event) => {
+            event.stopPropagation();
+            showLightboxImage(currentIndex + 1);
+        });
+
+        closeBtn?.addEventListener('click', closeModal);
+
+        modal?.addEventListener('click', (event) => {
+            if (event.target === modal) closeModal();
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (!modal?.classList.contains('flex')) return;
+
+            if (event.key === 'Escape') {
+                closeModal();
+            } else if (event.key === 'ArrowLeft' && prevBtn && prevBtn.style.display !== 'none') {
+                showLightboxImage(currentIndex - 1);
+            } else if (event.key === 'ArrowRight' && nextBtn && nextBtn.style.display !== 'none') {
+                showLightboxImage(currentIndex + 1);
+            }
+        });
+
+        /* =====================================================
+           2. MOBILE GALLERY: tự chạy + nút trái/phải + vuốt tay
+           Desktop (>= 640px) luôn giữ grid 2 cột, không transform.
+        ===================================================== */
+        const viewport = document.getElementById('gallery-slider-viewport');
+        const sliderTrack = document.getElementById('gallery-slider-container');
+        const sliderPrev = document.getElementById('slider-prev');
+        const sliderNext = document.getElementById('slider-next');
+        const mobileBreakpoint = window.matchMedia('(max-width: 639px)');
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const slides = sliderTrack ? Array.from(sliderTrack.querySelectorAll('.gallery-slide')) : [];
+
+        if (!viewport || !sliderTrack || slides.length === 0) return;
+
+        let activeSlide = 0;
+        let autoplayTimer = null;
+        let touchStartX = 0;
+        const AUTOPLAY_DELAY = 4000;
+
+        function stopAutoplay() {
+            if (autoplayTimer) {
+                window.clearInterval(autoplayTimer);
+                autoplayTimer = null;
             }
         }
 
-        closeBtn?.addEventListener('click', closeModal);
-        modal?.addEventListener('click', (e) => {
-            if (e.target === modal) closeModal();
+        function goToSlide(index) {
+            if (!slides.length) return;
+
+            activeSlide = (index + slides.length) % slides.length;
+
+            // Không áp transform ở desktop để giữ nguyên grid 2 cột ban đầu.
+            if (!mobileBreakpoint.matches) {
+                sliderTrack.style.transform = '';
+                return;
+            }
+
+            const firstSlideLeft = slides[0].offsetLeft;
+            const targetSlideLeft = slides[activeSlide].offsetLeft;
+            const offset = targetSlideLeft - firstSlideLeft;
+            sliderTrack.style.transform = `translate3d(-${offset}px, 0, 0)`;
+        }
+
+        function startAutoplay() {
+            stopAutoplay();
+
+            // Chỉ tự chạy trên mobile; tôn trọng cài đặt giảm chuyển động của thiết bị.
+            if (!mobileBreakpoint.matches || reducedMotion.matches || slides.length < 2) return;
+
+            autoplayTimer = window.setInterval(() => {
+                goToSlide(activeSlide + 1);
+            }, AUTOPLAY_DELAY);
+        }
+
+        function moveSlide(direction) {
+            goToSlide(activeSlide + direction);
+            // Sau khi người dùng bấm nút hoặc vuốt, bắt đầu lại chu kỳ 4 giây.
+            startAutoplay();
+        }
+
+        sliderPrev?.addEventListener('click', () => moveSlide(-1));
+        sliderNext?.addEventListener('click', () => moveSlide(1));
+
+        // Hỗ trợ vuốt sang trái/phải trên màn hình cảm ứng.
+        viewport.addEventListener('touchstart', (event) => {
+            touchStartX = event.changedTouches[0].screenX;
+        }, { passive: true });
+
+        viewport.addEventListener('touchend', (event) => {
+            const touchEndX = event.changedTouches[0].screenX;
+            const swipeDistance = touchStartX - touchEndX;
+            const minimumSwipeDistance = 45;
+
+            if (Math.abs(swipeDistance) >= minimumSwipeDistance && mobileBreakpoint.matches) {
+                moveSlide(swipeDistance > 0 ? 1 : -1);
+            }
+        }, { passive: true });
+
+        // Tạm dừng khi người dùng chuyển tab để tránh timer chạy nền.
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                stopAutoplay();
+            } else {
+                startAutoplay();
+            }
         });
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') closeModal();
+
+        function handleResponsiveChange() {
+            if (mobileBreakpoint.matches) {
+                goToSlide(activeSlide);
+                startAutoplay();
+            } else {
+                stopAutoplay();
+                activeSlide = 0;
+                sliderTrack.style.transform = '';
+            }
+        }
+
+        if (mobileBreakpoint.addEventListener) {
+            mobileBreakpoint.addEventListener('change', handleResponsiveChange);
+        } else {
+            // Tương thích với các trình duyệt cũ.
+            mobileBreakpoint.addListener(handleResponsiveChange);
+        }
+
+        window.addEventListener('resize', () => {
+            if (mobileBreakpoint.matches) goToSlide(activeSlide);
         });
+
+        // Đặt slide đầu tiên và khởi động autoplay khi trang sẵn sàng.
+        goToSlide(0);
+        startAutoplay();
     });
 </script>
