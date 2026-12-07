@@ -314,181 +314,272 @@ const translationsData = {
         </div>
     </div>
 
+    
     <script define:vars={{ translationsData }}>
-    let translations = {};
+        let translations = {};
 
-    // Hàm tải từ điển theo ngôn ngữ được chọn
-    function loadDictionary(lang) {
-        // Lấy trực tiếp từ object đã import sẵn từ server, không cần fetch rườm rà
-        translations = translationsData[lang] || translationsData['vi'];
-        applyLanguageToDOM(lang);
-    }
+        // =====================================================
+        // 1. CẬP NHẬT NỘI DUNG DỰ ÁN VÀ TIÊU ĐỀ TRANG
+        // =====================================================
+        function updateProjectTranslations(lang) {
 
-    // Hàm quét DOM và thay thế nội dung dựa trên data-key và từ điển JSON
-    function applyLanguageToDOM(lang) {
-        const currentLangText = document.getElementById('currentLangText');
-        if (currentLangText) {
-            currentLangText.innerText = translations['current_lang'] || (lang === 'en' ? 'English' : 'Việt Nam');
-        }
+            // A. Cập nhật nội dung dự án từ projects.json
+            document.querySelectorAll('[data-project-translation="true"]').forEach(el => {
+                const translatedContent = el.getAttribute(`data-${lang}`);
 
-        // Cập nhật trạng thái active cho dropdown menu ngôn ngữ
-        document.querySelectorAll('.lang-option').forEach(opt => {
-            const optLang = opt.getAttribute('data-lang');
-            if (optLang === lang) {
-                opt.classList.remove('font-normal', 'text-slate-300');
-                opt.classList.add('font-bold', 'text-white');
-            } else {
-                opt.classList.remove('font-bold', 'text-white');
-                opt.classList.add('font-normal', 'text-slate-300');
-            }
-        });
+                if (translatedContent !== null) {
+                    el.innerHTML = translatedContent;
+                }
+            });
 
-        // Thay thế nội dung tất cả các thẻ có thuộc tính data-key
-        document.querySelectorAll('[data-key]').forEach(el => {
-            const key = el.getAttribute('data-key');
-            if (key && translations[key]) {
-                if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
-                    el.placeholder = translations[key];
-                } else {
-                    el.innerHTML = translations[key];
+            // B. Cập nhật tiêu đề tab trình duyệt
+            const projectPageTitle = document.getElementById('project-page-title');
+
+            if (projectPageTitle) {
+                const translatedTitle = projectPageTitle.getAttribute(`data-${lang}`);
+
+                if (translatedTitle !== null) {
+                    document.title = translatedTitle;
                 }
             }
+        }
+
+        // =====================================================
+        // 2. HÀM TẢI TỪ ĐIỂN THEO NGÔN NGỮ ĐƯỢC CHỌN
+        // =====================================================
+        function loadDictionary(lang) {
+            const selectedLang = translationsData[lang] ? lang : 'vi';
+
+            translations = translationsData[selectedLang] || translationsData['vi'];
+
+            applyLanguageToDOM(selectedLang);
+        }
+
+        // =====================================================
+        // 3. CẬP NHẬT NGÔN NGỮ TOÀN WEBSITE
+        // =====================================================
+        function applyLanguageToDOM(lang) {
+
+            // A. Cập nhật tên ngôn ngữ đang hiển thị
+            const currentLangText = document.getElementById('currentLangText');
+
+            if (currentLangText) {
+                currentLangText.innerText =
+                    translations['current_lang'] ||
+                    (lang === 'en' ? 'English' : 'Việt Nam');
+            }
+
+            // B. Cập nhật trạng thái active cho dropdown
+            document.querySelectorAll('.lang-option').forEach(opt => {
+                const optLang = opt.getAttribute('data-lang');
+
+                if (optLang === lang) {
+                    opt.classList.remove('font-normal', 'text-slate-300');
+                    opt.classList.add('font-bold', 'text-white');
+                } else {
+                    opt.classList.remove('font-bold', 'text-white');
+                    opt.classList.add('font-normal', 'text-slate-300');
+                }
+            });
+
+            // C. Cập nhật nội dung giao diện từ vi.json / en.json
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+
+                if (key && translations[key]) {
+                    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                        el.placeholder = translations[key];
+                    } else {
+                        el.innerHTML = translations[key];
+                    }
+                }
+            });
+
+            // D. Cập nhật nội dung riêng của từng dự án từ projects.json
+            updateProjectTranslations(lang);
+        }
+
+        // =====================================================
+        // 4. KHỞI TẠO NGÔN NGỮ KHI TRANG ĐƯỢC TẢI
+        // =====================================================
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('viki_lang') || 'vi';
+
+            loadDictionary(savedLang);
         });
-    }
 
-    // 1. Khi trang vừa load xong, kiểm tra ngôn ngữ đã lưu trong localStorage
-    document.addEventListener('DOMContentLoaded', () => {
-        const savedLang = localStorage.getItem('viki_lang') || 'vi';
-        loadDictionary(savedLang);
-    });
+        // =====================================================
+        // 5. DROPDOWN CHUYỂN ĐỔI NGÔN NGỮ
+        // =====================================================
+        const langDropdownBtn = document.getElementById('langDropdownBtn');
+        const langMenu = document.getElementById('langMenu');
 
-    // 2. Xử lý sự kiện click mở/đóng dropdown chọn ngôn ngữ
-    const langDropdownBtn = document.getElementById('langDropdownBtn');
-    const langMenu = document.getElementById('langMenu');
+        langDropdownBtn?.addEventListener('click', (e) => {
+            e.stopPropagation();
+            langMenu?.classList.toggle('hidden');
+        });
 
-    langDropdownBtn?.addEventListener('click', (e) => {
-        e.stopPropagation();
-        langMenu?.classList.toggle('hidden');
-    });
-
-    window.addEventListener('click', () => {
-        langMenu?.classList.add('hidden');
-    });
-
-    // 3. Xử lý khi người dùng bấm chọn một ngôn ngữ cụ thể
-    document.querySelectorAll('.lang-option').forEach(option => {
-        option.addEventListener('click', (e) => {
-            const targetOpt = e.currentTarget;
-            const selectedLang = targetOpt.getAttribute('data-lang') || 'vi';
-            
-            // Lưu vào localStorage để các trang khác cùng ghi nhớ
-            localStorage.setItem('viki_lang', selectedLang);
-            
-            // Áp dụng từ điển ngay lập tức lên giao diện
-            loadDictionary(selectedLang);
+        window.addEventListener('click', () => {
             langMenu?.classList.add('hidden');
         });
-    });
 
-    // Mobile Menu Toggle
-    const mobileToggleBtn = document.getElementById('mobileToggleBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    mobileToggleBtn?.addEventListener('click', () => {
-        if (mobileMenu) {
-            if (mobileMenu.classList.contains('hidden')) {
-                mobileMenu.classList.remove('hidden');
-                mobileMenu.classList.add('flex');
-            } else {
+        // =====================================================
+        // 6. XỬ LÝ KHI NGƯỜI DÙNG CHỌN NGÔN NGỮ
+        // =====================================================
+        document.querySelectorAll('.lang-option').forEach(option => {
+            option.addEventListener('click', (e) => {
+                const targetOpt = e.currentTarget;
+                const selectedLang = targetOpt.getAttribute('data-lang') || 'vi';
+
+                // Lưu ngôn ngữ vào localStorage
+                localStorage.setItem('viki_lang', selectedLang);
+
+                // Cập nhật toàn bộ giao diện ngay lập tức
+                loadDictionary(selectedLang);
+
+                langMenu?.classList.add('hidden');
+            });
+        });
+
+        // =====================================================
+        // 7. MOBILE MENU TOGGLE
+        // =====================================================
+        const mobileToggleBtn = document.getElementById('mobileToggleBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileToggleBtn?.addEventListener('click', () => {
+            if (mobileMenu) {
+                if (mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenu.classList.add('flex');
+                } else {
+                    mobileMenu.classList.remove('flex');
+                    mobileMenu.classList.add('hidden');
+                }
+            }
+        });
+
+        mobileMenu?.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
                 mobileMenu.classList.remove('flex');
                 mobileMenu.classList.add('hidden');
-            }
-        }
-    });
-
-    mobileMenu?.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-            mobileMenu.classList.remove('flex');
-            mobileMenu.classList.add('hidden');
+            });
         });
-    });
 
-    // Global Search
-    const searchInput = document.getElementById('globalSearchInput');
-    searchInput?.addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') {
-            const keyword = searchInput.value.trim().toLowerCase();
-            if (!keyword) return;
+        // =====================================================
+        // 8. GLOBAL SEARCH
+        // =====================================================
+        const searchInput = document.getElementById('globalSearchInput');
 
-            const contentElements = document.querySelectorAll('h2, h3, p');
-            let foundElement = null;
+        searchInput?.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                const keyword = searchInput.value.trim().toLowerCase();
 
-            for (let el of contentElements) {
-                if (el.textContent?.toLowerCase().includes(keyword)) {
-                    foundElement = el;
-                    break;
+                if (!keyword) return;
+
+                const contentElements = document.querySelectorAll('h2, h3, p');
+                let foundElement = null;
+
+                for (let el of contentElements) {
+                    if (el.textContent?.toLowerCase().includes(keyword)) {
+                        foundElement = el;
+                        break;
+                    }
+                }
+
+                if (foundElement) {
+                    foundElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'center'
+                    });
+
+                    foundElement.style.backgroundColor = '#5FD1C1';
+                    foundElement.style.color = '#214080';
+
+                    setTimeout(() => {
+                        foundElement.style.backgroundColor = '';
+                        foundElement.style.color = '';
+                    }, 2000);
+
+                } else {
+                    alert(`Không tìm thấy kết quả cho từ khóa: "${keyword}"`);
                 }
             }
+        });
 
-            if (foundElement) {
-                foundElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                foundElement.style.backgroundColor = '#5FD1C1';
-                foundElement.style.color = '#214080';
-                setTimeout(() => {
-                    foundElement.style.backgroundColor = '';
-                    foundElement.style.color = '';
-                }, 2000);
+        // =====================================================
+        // 9. TỰ ĐỘNG GẠCH CHÂN MENU THEO TRANG ĐANG TRUY CẬP
+        // =====================================================
+        document.addEventListener('DOMContentLoaded', () => {
+            const currentPath = window.location.pathname;
+            const navItems = document.querySelectorAll('.nav-item');
+
+            navItems.forEach(item => {
+                const itemPath = item.getAttribute('data-path');
+
+                if (itemPath) {
+                    if (itemPath === '/' && currentPath === '/') {
+                        item.classList.add('active-menu');
+                    } else if (itemPath !== '/' && currentPath.startsWith(itemPath)) {
+                        item.classList.add('active-menu');
+                    }
+                }
+            });
+        });
+
+        // =====================================================
+        // 10. BACK TO TOP
+        // =====================================================
+        const backToTopBtn = document.getElementById('backToTopBtn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn?.classList.remove(
+                    'opacity-0', 'invisible', 'translate-y-4'
+                );
+
+                backToTopBtn?.classList.add(
+                    'opacity-100', 'visible', 'translate-y-0'
+                );
             } else {
-                alert(`Không tìm thấy kết quả cho từ khóa: "${keyword}"`);
-            }
-        }
-    });
+                backToTopBtn?.classList.add(
+                    'opacity-0', 'invisible', 'translate-y-4'
+                );
 
-    // Tự động gạch chân mục menu tương ứng với trang đang truy cập
-    document.addEventListener('DOMContentLoaded', () => {
-        const currentPath = window.location.pathname;
-        const navItems = document.querySelectorAll('.nav-item');
-        
-        navItems.forEach(item => {
-            const itemPath = item.getAttribute('data-path');
-            if (itemPath) {
-                if (itemPath === '/' && currentPath === '/') {
-                    item.classList.add('active-menu');
-                } else if (itemPath !== '/' && currentPath.startsWith(itemPath)) {
-                    item.classList.add('active-menu');
-                }
+                backToTopBtn?.classList.remove(
+                    'opacity-100', 'visible', 'translate-y-0'
+                );
             }
         });
-    });
 
-    // BACK TO TOP SCRIPT
-    const backToTopBtn = document.getElementById('backToTopBtn');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 300) {
-            backToTopBtn?.classList.remove('opacity-0', 'invisible', 'translate-y-4');
-            backToTopBtn?.classList.add('opacity-100', 'visible', 'translate-y-0');
-        } else {
-            backToTopBtn?.classList.add('opacity-0', 'invisible', 'translate-y-4');
-            backToTopBtn?.classList.remove('opacity-100', 'visible', 'translate-y-0');
-        }
-    });
-
-    backToTopBtn?.addEventListener('click', () => {
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
+        backToTopBtn?.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
         });
-    });
-    // THÊM MỚI: cập nhật chiều cao header cho sticky sidebar
-    function setHeaderHeight() {
-        const header = document.querySelector('header');
-        if (header) {
-        document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+
+        // =====================================================
+        // 11. CẬP NHẬT CHIỀU CAO HEADER CHO STICKY SIDEBAR
+        // =====================================================
+        function setHeaderHeight() {
+            const header = document.querySelector('header');
+
+            if (header) {
+                document.documentElement.style.setProperty(
+                    '--header-h',
+                    header.offsetHeight + 'px'
+                );
+            }
         }
-    }
-    setHeaderHeight();
-    window.addEventListener('resize', setHeaderHeight);
-    window.addEventListener('load', setHeaderHeight); // chạy lại sau khi logo/font tải xong
-</script>
+
+        setHeaderHeight();
+
+        window.addEventListener('resize', setHeaderHeight);
+        window.addEventListener('load', setHeaderHeight);
+
+    </script>
+
 
 </body>
 </html>

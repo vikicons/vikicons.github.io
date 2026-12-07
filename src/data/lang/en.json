@@ -48,7 +48,7 @@
   "region_south": "Southern Region",
   "proj_ksp_title": "KSP VSIP Factory Project - Hai Duong Branch",
   "proj_aac_vp_title": "AAC Electronics Component Manufacturing Factory - Vinh Phuc",
-  "proj_aac_bg_title": "AAC Electronics Component Manufacturing Factory - Bac Giang (Phase II)",
+  "proj_aac_bg_title": "AAC Electronics Component Manufacturing Factory - Bac Giang (Phase I)",
   "proj_vinhtan_title": "Vinh Tan 7, 8, 9 Livestock Farm Project - Binh Duong",
   "tag_industrial_zone": "Industrial Park",
   "tag_agri_infrastructure": "Agricultural Infrastructure",
@@ -111,10 +111,10 @@
   "proj_detail_commence": "Commencement",
   "proj_detail_duration": "Duration",
   "proj_detail_lightbox": "Enlarge perspective image",
-  "proj_detail_overview": "Project Overview & EPC General Contractor Solution",
+  "proj_detail_overview": "Project Overview",
   "proj_detail_desc_1": "has been entrusted by the investor to VIKIcons as the general contractor for turnkey design and construction. With extensive experience in large-scale industrial infrastructure, VIKI's engineering team has applied optimal construction methods, strictly controlling from foundation treatment, large-span steel structures to the completion of automated M&E systems.",
   "proj_detail_desc_2": "The project not only fully meets international standards on labor safety and fire protection but also optimizes operating space, helping investors save long-term maintenance costs and put the factory into operation ahead of schedule.",
-  "proj_detail_quote": "Taking prestige as the foundation and construction quality as the measure, VIKI is proud to be a reliable companion creating industrial zones and infrastructure on a scale of hundreds of billions of VND nationwide.",
+  "proj_detail_quote": "With trust as our foundation and construction quality as our benchmark, VIKI is proud to be a trusted partner in developing industrial parks and large-scale infrastructure projects worth hundreds of billions of Vietnamese dong across the country.",
   "proj_detail_gallery_title": "Actual Construction Image Gallery",
   "proj_detail_gallery_desc": "Actual images recorded from pile driving, steel structure erection and site completion stages. Click on the image to view large details.",
   "proj_detail_zoom_text": "View large image",
@@ -483,5 +483,6 @@
   "gas_product_1": "Gasoline E10 RON 95-III",
   "gas_product_2": "Gasoline E5 RON 92-II",
   "gas_product_3": "Diesel DO 0.05S-II",
-  "gas_product_4": "Diesel DO 0.001S-V"
+  "gas_product_4": "Diesel DO 0.001S-V",
+  "proj_detail_community_title": "Investment Impact & Development"
 }

@@ -3,16 +3,46 @@
     "id": 1,
     "slug": "nha-may-va-kho-bff",
     "titleKey": "proj_bff_title",
-    "title": "Nhà Máy và Kho BFF",
+    "title": {
+      "vi": "Nhà Máy và Kho BFF",
+      "en": "BFF FACTORY & WAREHOUSE"
+    },
     "category": "industrial",
     "region": "south",
     "featured": true,
     "image": "/img/imgProjects/nha-may-kho-bff/nha-may-kho-bff-001.webp",
-    "contractValue": "242,5 tỷ VNĐ",
-    "owner": "Công ty Cổ phần Đầu tư và Phát triển BFF",
-    "location": "KCN Tân Bình, TP.HCM",
-    "duration": "360 ngày (Khởi công: 21/11/2025)",
-    "desc": "Dự án Nhà máy và kho BFF là công trình trọng điểm quy mô lớn nhất trong lịch sử hoạt động của VIKI. Với tổng giá trị hợp đồng lên tới 242,5 tỷ VNĐ, dự án khẳng định bước nhảy vọt về năng lực tổng thầu thi công các công trình công nghiệp quy mô hàng trăm tỷ, đáp ứng không gian sản xuất, vận hành logistisc và lưu trữ tiên tiến đạt chuẩn quốc tế.",
+    "contractValue": {
+      "vi": "242,5 tỷ VND",
+      "en": "VND 242.5 billion"
+    },
+    "owner": {
+      "vi": "Công ty Cổ phần Đầu tư và Phát triển BFF",
+      "en": "BFF Investment and Development Joint Stock Company"
+    },
+    "location": {
+      "vi": "KCN Tân Bình, TP.HCM",
+      "en": "Tan Binh Industrial Park, Tay Thanh Ward, Ho Chi Minh City"
+    },
+    "commencement": {
+      "vi": "21/11/2025",
+      "en": "November 21, 2025"
+    },
+    "duration": {
+      "vi": "360 ngày",
+      "en": "360 days"
+    },
+    "overview": {
+      "vi": "Tọa lạc tại vị trí chiến lược thuộc Khu công nghiệp Tân Bình, phường Tây Thạnh, TP. Hồ Chí Minh, dự án <strong>Nhà máy và Kho BFF</strong> do Công ty Cổ phần Đầu tư và Phát triển BFF làm chủ đầu tư là một trong những công trình công nghiệp – kho vận trọng điểm bậc nhất khu vực phía Nam. Với quy mô tổng giá trị hợp đồng lên tới <strong>242,5 tỷ VNĐ</strong>, <strong>VIKIcons</strong> vinh dự được tín nhiệm đảm nhận vai trò tổng thầu thi công xây dựng trọn gói. Khởi công vào ngày <strong>21/11/2025</strong> với lộ trình thực hiện nghiêm ngặt trong <strong>360 ngày</strong>, tổ hợp công trình được kiến tạo theo chuẩn mực hiện đại với kết cấu khung thép nhịp lớn, nền công nghiệp chịu tải trọng cao cùng hệ thống hạ tầng kỹ thuật đồng bộ, tối ưu hóa công năng sản xuất và lưu trữ chuỗi cung ứng. Dự án này không chỉ khẳng định năng lực tài chính, nguồn lực thiết bị cơ giới hóa hùng hậu mà còn đánh dấu cột mốc bản lề đưa <strong>VIKIcons</strong> vươn tầm trong phân khúc tổng thầu các đại dự án công nghiệp trị giá hàng trăm tỷ đồng.",
+      "en": "Strategically located in Tan Binh Industrial Park, Tay Thanh Ward, Ho Chi Minh City, the <strong>BFF Factory & Warehouse</strong> project—invested by BFF Investment and Development Joint Stock Company—stands as one of the premier industrial and logistics landmarks in Southern Vietnam. With a substantial contract value reaching <strong>242.5 billion VND</strong>, <strong>VIKIcons</strong> is honored to serve as the full-package general construction contractor. Commencing on <strong>November 21, 2025</strong>, under a rigorous <strong>360-day</strong> execution schedule, the complex is engineered to modern international standards featuring wide-span structural steel frameworks, high-load-bearing industrial flooring, and synchronized technical infrastructure designed to maximize manufacturing and supply-chain storage efficiency. This flagship project not only demonstrates our financial strength and robust mechanized fleet but also marks a pivotal milestone elevating <strong>VIKIcons</strong> as a top-tier general contractor for multi-hundred-billion-VND industrial developments."
+    },
+    "communityValue": {
+      "vi": "Việc đầu tư xây dựng và đưa tổ hợp Nhà máy và Kho BFF đi vào vận hành tạo ra cú hích quan trọng cho năng lực hạ tầng logistics và sản xuất công nghiệp ngay tại trung tâm kinh tế năng động nhất cả nước. Công trình giúp tối ưu hóa chuỗi lưu thông hàng hóa, thu hút thêm các dòng vốn đầu tư chất lượng cao vào Khu công nghiệp Tân Bình, đồng thời mở ra hàng trăm cơ hội việc làm ổn định với môi trường làm việc an toàn, chuyên nghiệp cho lực lượng lao động tại TP.HCM. Bên cạnh giá trị kinh tế, dự án còn tuân thủ nghiêm ngặt các quy chuẩn về an toàn phòng cháy chữa cháy, tiết kiệm năng lượng và bảo vệ môi trường đô thị bền vững.",
+      "en": "The construction and commissioning of the BFF Factory & Warehouse complex provide a vital boost to logistics infrastructure and industrial manufacturing capacity right at the heart of Vietnam's most dynamic economic hub. The facility optimizes goods circulation, attracts high-value investment into Tan Binh Industrial Park, and generates hundreds of stable employment opportunities within a safe, modern working environment for the local workforce in Ho Chi Minh City. Alongside its economic contributions, the development strictly adheres to fire safety regulations, energy efficiency practices, and sustainable urban environmental standards."
+    },
+    "customQuote": {
+      "vi": "Mỗi đại dự án trị giá hàng trăm tỷ đồng không chỉ là bài toán về quy mô kỹ thuật hay tiến độ thi công khắt khe, mà còn là lời cam kết danh dự về chất lượng bền vững theo thời gian. Tại VIKIcons, chúng tôi kết hợp tư duy quản trị chuẩn xác, công nghệ xây dựng tiên tiến và tinh thần tận tâm trên từng mét vuông công trường để kiến tạo nên những công trình biểu tượng, xứng đáng với sự kỳ vọng và niềm tin trọn vẹn của Quý Chủ đầu tư.",
+      "en": "Every multi-hundred-billion-VND flagship project represents more than just a test of engineering scale or strict construction timelines—it is a solemn pledge of enduring quality over time. At VIKIcons, we unite precision management, advanced construction technologies, and unwavering dedication across every square meter of the job site to deliver landmark facilities that fully honor the trust and vision of our valued investors."
+    },
     "gallery": [
       "/img/imgProjects/nha-may-kho-bff/nha-may-kho-bff-002.webp",
       "/img/imgProjects/nha-may-kho-bff/nha-may-kho-bff-003.webp",
@@ -30,16 +60,46 @@
     "id": 2,
     "slug": "nha-may-san-xuat-linh-kien-dien-tu-aac-vinh-phuc",
     "titleKey": "proj_aac_vp_title",
-    "title": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Vĩnh Phúc",
+    "title": {
+      "vi": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Vĩnh Phúc",
+      "en": "AAC Electronics Component Manufacturing Factory - Vinh Phuc"
+    },
     "category": "industrial",
     "region": "north",
     "featured": true,
     "image": "/img/imgProjects/aac-vinh-phuc/aac-vinh-phuc-001.webp",
-    "contractValue": "80 tỷ VNĐ",
-    "owner": "Tập đoàn AAC",
-    "location": "KCN Bá Thiện, Bình Xuyên, Vĩnh Phúc",
-    "duration": "6 tháng",
-    "desc": "Đại diện cho phân khúc xây dựng nhà máy linh kiện điện tử công nghệ cao, đòi hỏi tiêu chuẩn kỹ thuật cực kỳ khắt khe về độ phẳng sàn tuyệt đối, kết cấu thép nhịp lớn chịu lực cao và tiến độ hoàn thành thần tốc trong 6 tháng cho tập đoàn nước ngoài.",
+    "contractValue": {
+      "vi": "80 tỷ VND",
+      "en": "VND 80 billion"
+    },
+    "owner": {
+      "vi": "Tập đoàn AAC",
+      "en": "AAC Group"
+    },
+    "location": {
+      "vi": "KCN Bá Thiện, Bình Xuyên, Vĩnh Phúc",
+      "en": "Ba Thien Industrial Park, Binh Xuyen, Vinh Phuc"
+    },
+    "commencement": {
+      "vi": "2020",
+      "en": "2020"
+    },
+    "duration": {
+      "vi": "6 tháng",
+      "en": "6 months"
+    },
+    "overview": {
+      "vi": "Dự án <strong>Nhà máy sản xuất linh kiện điện tử AAC Vĩnh Phúc</strong> tọa lạc tại Khu công nghiệp Bá Thiện, huyện Bình Xuyên, tỉnh Vĩnh Phúc do Tập đoàn AAC làm chủ đầu tư. Với tổng giá trị hợp đồng lên tới <strong>80 tỷ VNĐ</strong>, công trình đòi hỏi tiêu chuẩn kỹ thuật khắt khe về kết cấu thép chịu lực lớn, độ phẳng sàn cao và giải pháp không gian công nghệ cao. Dưới vai trò tổng thầu thi công của <strong>VIKIcons</strong>, dự án đã được hoàn thành thần tốc trong thời gian ấn tượng chỉ <strong>6 tháng</strong> (đạt chuẩn 100% kế hoạch đề ra), khẳng định năng lực vượt trội của VIKIcons trong lĩnh vực tổng thầu công nghiệp quy mô lớn.",
+      "en": "The <strong>AAC Electronics Component Manufacturing Factory - Vinh Phuc</strong> project, located in Ba Thien Industrial Park, Binh Xuyen District, Vinh Phuc Province, is invested by AAC Group. With a total contract value of up to <strong>80 billion VND</strong>, the project demands strict technical standards regarding heavy-duty steel structures, high floor flatness, and high-tech spatial solutions. Under the general construction contractorship of <strong>VIKIcons</strong>, the project was completed rapidly in an impressive timeframe of just <strong>6 months</strong> (achieving 100% of the planned schedule), affirming VIKIcons' superior capability in large-scale industrial general contracting."
+    },
+    "communityValue": {
+      "vi": "Việc đưa Nhà máy linh kiện điện tử AAC Vĩnh Phúc đi vào hoạt động không chỉ góp phần gia tăng năng lực sản xuất công nghệ cao tại tỉnh Vĩnh Phúc mà còn tạo ra hàng ngàn việc làm chất lượng cho lao động địa phương, thúc đẩy dịch chuyển cơ cấu kinh tế khu vực theo hướng công nghiệp hóa, hiện đại hóa.",
+      "en": "Bringing the AAC Vinh Phuc Electronic Component Manufacturing Factory into operation not only contributes to increasing high-tech production capacity in Vinh Phuc province but also creates thousands of quality jobs for local workers, promoting the shift of the regional economic structure towards industrialization and modernization."
+    },
+    "customQuote": {
+      "vi": "Tốc độ thi công thần tốc cùng chất lượng kết cấu vững chãi chính là minh chứng rõ nét nhất cho uy tín của VIKIcons trong mỗi công trình công nghiệp trọng điểm.",
+      "en": "Rapid construction speed along with solid structural quality is the clearest proof of VIKIcons' prestige in every key industrial project."
+    },
     "gallery": [
       "/img/imgProjects/aac-vinh-phuc/aac-vinh-phuc-002.webp",
       "/img/imgProjects/aac-vinh-phuc/aac-vinh-phuc-003.webp",
@@ -58,16 +118,46 @@
     "id": 3,
     "slug": "trang-trai-chan-nuoi-vinh-tan-binh-duong",
     "titleKey": "proj_vinhtan_title",
-    "title": "Trang Trại Chăn Nuôi Vĩnh Tân 7, 8, 9 Bình Dương",
+    "title": {
+      "vi": "Trang Trại Chăn Nuôi Vĩnh Tân 7, 8, 9 Bình Dương",
+      "en": "Vinh Tan 7, 8, 9 Livestock Farm Project - Binh Duong"
+    },
     "category": "livestock",
     "region": "south",
     "featured": true,
     "image": "/img/imgProjects/trang-trai-789-vinh-tan/trang-trai-789-vinh-tan-001.webp",
-    "contractValue": "57,3 tỷ VNĐ",
-    "owner": "Vĩnh Tân Group",
-    "location": "Minh Thành, Dầu Tiếng, Bình Dương",
-    "duration": "6 tháng",
-    "desc": "Dự án tiêu biểu thuộc mảng chăn nuôi, thể hiện năng lực tổng thầu hạ tầng quy mô siêu lớn trên diện tích đất rộng hàng chục hécta, đồng bộ hóa hệ thống xử lý môi trường, chuồng trại khép kín và cơ điện tự động hóa tiên tiến.",
+    "contractValue": {
+      "vi": "57,3 tỷ VND",
+      "en": "VND 57.3 billion"
+    },
+    "owner": {
+      "vi": "Vĩnh Tân",
+      "en": "Vinh Tan"
+    },
+    "location": {
+      "vi": "Minh Thành, Dầu Tiếng, Bình Dương",
+      "en": "Minh Thanh, Dau Tieng, Binh Duong"
+    },
+    "commencement": {
+      "vi": "2020",
+      "en": "2020"
+    },
+    "duration": {
+      "vi": "6 tháng",
+      "en": "6 months"
+    },
+    "overview": {
+      "vi": "Dự án <strong>Trang trại chăn nuôi Vĩnh Tân 7, 8, 9 Bình Dương</strong> tọa lạc tại xã Minh Thành, huyện Dầu Tiếng, tỉnh Bình Dương do Chủ đầu tư Vĩnh Tân phát triển. Với tổng giá trị hợp đồng đạt <strong>57,3 tỷ VNĐ</strong>, đây là tổ hợp hạ tầng nông nghiệp quy mô siêu lớn được <strong>VIKIcons</strong> trực tiếp đảm nhận thi công đồng bộ trên diện tích rộng hàng chục hécta. Công trình bao gồm hệ thống chuồng trại khép kín hiện đại, hạ tầng giao thông nội bộ, khu xử lý chất thải và các công trình phụ trợ đạt chuẩn an toàn sinh học khắt khe. Bằng năng lực quản lý dự án chặt chẽ và nguồn lực cơ giới hóa dồi dào, <strong>VIKIcons</strong> đã hoàn tất toàn bộ hạng mục đúng cam kết chỉ trong <strong>6 tháng</strong> (năm 2020), khẳng định vị thế dẫn đầu trong phân khúc xây dựng trang trại chăn nuôi công nghiệp công nghệ cao.",
+      "en": "The <strong>Vinh Tan 7, 8, 9 Livestock Farm Project - Binh Duong</strong>, situated in Minh Thanh Commune, Dau Tieng District, Binh Duong Province, is developed by Vinh Tan Investor. With a total contract value reaching <strong>57.3 billion VND</strong>, this mega-scale agricultural infrastructure complex was directly executed by <strong>VIKIcons</strong> across dozens of hectares. The project encompasses modern closed-loop barn systems, internal transport networks, waste treatment zones, and auxiliary facilities meeting stringent biosecurity standards. Leveraging rigorous project management capabilities and robust mechanized resources, <strong>VIKIcons</strong> successfully delivered all project components strictly on schedule within just <strong>6 months</strong> (in 2020), solidifying its leading position in high-tech industrial livestock farm construction."
+    },
+    "communityValue": {
+      "vi": "Sự hình thành và vận hành của cụm trang trại chăn nuôi Vĩnh Tân 7, 8, 9 đóng vai trò động lực thúc đẩy quá trình công nghiệp hóa nông nghiệp và hiện đại hóa nông thôn tại huyện Dầu Tiếng, tỉnh Bình Dương. Dự án không chỉ góp phần chuyển dịch cơ cấu lao động địa phương theo hướng chuyên nghiệp, tạo ra hàng trăm việc làm ổn định và nâng cao thu nhập bền vững cho người dân, mà còn cung ứng nguồn thực phẩm sạch, đạt tiêu chuẩn chất lượng cao phục vụ thị trường trong nước và xuất khẩu, đồng thời đảm bảo các tiêu chuẩn bảo vệ môi trường sinh thái khu vực.",
+      "en": "The establishment and operation of the Vinh Tan 7, 8, 9 livestock farm cluster serve as a key driver for agricultural industrialization and rural modernization in Dau Tieng District, Binh Duong Province. Beyond shifting the local labor structure toward professionalism, creating hundreds of stable jobs, and sustainably improving community livelihoods, the project supplies clean, high-quality agricultural products for both domestic consumption and export, while strictly adhering to regional ecological and environmental protection standards."
+    },
+    "customQuote": {
+      "vi": "Kiến tạo những tổ hợp trang trại quy mô hàng chục hécta trong thời gian kỷ lục đòi hỏi sự kết hợp hoàn hảo giữa tư duy kỹ thuật chuẩn xác, năng lực tổ chức thi công đồng bộ và tâm huyết với sự phát triển bền vững của nền nông nghiệp hiện đại. VIKIcons tự hào đồng hành cùng các chủ đầu tư hiện thực hóa những công trình hạ tầng chăn nuôi chuẩn mực quốc tế, bền vững theo thời gian.",
+      "en": "Creating mega-farm complexes spanning dozens of hectares within a record timeframe requires a seamless combination of precise engineering mindset, synchronized construction organization, and deep dedication to the sustainable growth of modern agriculture. VIKIcons takes pride in partnering with investors to bring internationally standardized, enduring livestock infrastructure projects to life."
+    },
     "gallery": [
       "/img/imgProjects/trang-trai-789-vinh-tan/trang-trai-789-vinh-tan-002.webp",
       "/img/imgProjects/trang-trai-789-vinh-tan/trang-trai-789-vinh-tan-003.webp",
@@ -86,16 +176,46 @@
     "id": 4,
     "slug": "nha-may-giet-mo-cp-binh-dinh",
     "titleKey": "proj_cp_bd_title",
-    "title": "Nhà Máy Giết Mổ CP Bình Định",
+    "title": {
+      "vi": "Nhà Máy Giết Mổ CP Bình Định",
+      "en": "CP Slaughterhouse Factory - Binh Dinh"
+    },
     "category": "industrial",
     "region": "central",
     "featured": true,
     "image": "/img/imgProjects/nha-may-cp-binh-dinh/nha-may-cp-binh-dinh-001.webp",
-    "contractValue": "34,6 tỷ VNĐ",
-    "owner": "Công ty Cổ phần Chăn nuôi C.P. Việt Nam",
-    "location": "An Nhơn, Bình Định",
-    "duration": "10 tháng",
-    "desc": "Dự án đánh dấu mốc hợp tác chiến lược với C.P. Group. Công trình đòi hỏi tiêu chuẩn vệ sinh an toàn thực phẩm ngặt nghèo, quy trình xây dựng dây chuyền công nghiệp phức tạp và kiểm định chất lượng khắt khe từ các chuyên gia quốc tế.",
+    "contractValue": {
+      "vi": "34,6 tỷ VND",
+      "en": "VND 34.6 billion"
+    },
+    "owner": {
+      "vi": "Công ty Cổ phần Chăn nuôi C.P. Việt Nam",
+      "en": "C.P. Vietnam Corporation"
+    },
+    "location": {
+      "vi": "An Nhơn, Bình Định",
+      "en": "An Nhon, Binh Dinh"
+    },
+    "commencement": {
+      "vi": "2020",
+      "en": "2020"
+    },
+    "duration": {
+      "vi": "10 tháng",
+      "en": "10 months"
+    },
+    "overview": {
+      "vi": "Tọa lạc tại thị xã An Nhơn, tỉnh Bình Định, dự án <strong>Nhà máy giết mổ CP Bình Định</strong> do Công ty Cổ phần Chăn nuôi C.P. Việt Nam làm chủ đầu tư là một trong những công trình chế biến thực phẩm công nghiệp trọng điểm khu vực duyên hải Nam Trung Bộ. Với tổng giá trị hợp đồng đạt <strong>34,6 tỷ VNĐ</strong>, <strong>VIKIcons</strong> vinh dự được tập đoàn đa quốc gia hàng đầu lĩnh vực nông nghiệp – thực phẩm tin tưởng giao phó thi công trọn gói các hạng mục xây dựng cốt lõi. Khởi công từ năm <strong>2020</strong> và hoàn thành bàn giao đúng cam kết chỉ trong vòng <strong>10 tháng</strong>, tổ hợp nhà máy được thiết kế và thi công tuân thủ nghiêm ngặt các tiêu chuẩn quốc tế khắt khe về vệ sinh an toàn thực phẩm, kết cấu nhà xưởng công nghiệp chịu tải lớn, hệ thống kho lạnh và quy trình xử lý nước thải khép kín hiện đại. Công trình này là minh chứng rõ nét cho năng lực thi công chuẩn xác, an toàn và đáp ứng trọn vẹn những yêu cầu kỹ thuật phức tạp của các tập đoàn FDI lớn tại Việt Nam.",
+      "en": "Located in An Nhon Town, Binh Dinh Province, the <strong>CP Slaughterhouse Factory - Binh Dinh</strong> project, invested by C.P. Vietnam Corporation, stands as a premier industrial food-processing facility in the South Central Coast region. With a total contract value reaching <strong>34.6 billion VND</strong>, <strong>VIKIcons</strong> was honored to be entrusted by a leading multinational agro-industrial conglomerate to execute full-package core construction works. Commencing in <strong>2020</strong> and delivered strictly on schedule within <strong>10 months</strong>, the factory complex was engineered and built in strict compliance with stringent international food safety standards, featuring heavy-duty industrial steel structures, cold-storage infrastructure, and a modern closed-loop wastewater treatment system. This milestone clearly demonstrates VIKIcons' precision, safety, and ability to meet the complex technical demands of major FDI enterprises in Vietnam."
+    },
+    "communityValue": {
+      "vi": "Dự án Nhà máy giết mổ CP Bình Định đóng vai trò hạt nhân trong việc thúc đẩy quá trình chuyển dịch cơ cấu kinh tế và phân công lại lực lượng lao động tại khu vực nông thôn tỉnh Bình Định. Thông qua việc hình thành chuỗi giá trị sản xuất – chế biến khép kín hiện đại, công trình từng bước chuyển dịch lao động nông nghiệp truyền thống sang làm việc trong môi trường công nghiệp chuyên nghiệp, tạo ra hàng trăm việc làm ổn định với thu nhập cao cho người dân địa phương. Đồng thời, dự án góp phần đẩy nhanh tiến trình công nghiệp hóa nông nghiệp, kiểm soát dịch bệnh và cung ứng nguồn thực phẩm sạch, truy xuất nguồn gốc rõ ràng, đáp ứng tiêu chuẩn chất lượng cao cho thị trường trong nước lẫn xuất khẩu.",
+      "en": "The CP Slaughterhouse Factory - Binh Dinh project plays a pivotal role in driving economic restructuring and labor redistribution across rural areas of Binh Dinh Province. By establishing a modern, closed-loop production and processing value chain, the facility gradually transitions traditional agricultural workers into professional industrial roles, generating hundreds of stable, well-paying jobs for the local community. Simultaneously, the project accelerates agricultural industrialization, enhances biosecurity, and supplies clean, fully traceable food products that meet high quality standards for both domestic consumption and international export."
+    },
+    "customQuote": {
+      "vi": "Đồng hành cùng những tập đoàn hàng đầu thế giới như C.P. Group trong việc kiến tạo chuỗi hạ tầng chế biến thực phẩm chuẩn mực quốc tế là niềm tự hào và thước đo chuẩn xác nhất cho năng lực tổng thầu của VIKIcons. Chúng tôi không chỉ xây dựng nên những công trình kiên cố, an toàn và đúng tiến độ, mà còn đặt trọn tâm huyết vào từng chi tiết kỹ thuật để góp phần nâng tầm chuỗi giá trị nông nghiệp hiện đại và phát triển bền vững cùng cộng đồng địa phương.",
+      "en": "Partnering with world-leading conglomerates like C.P. Group to build internationally standardized food-processing infrastructure is both a source of pride and the truest measure of VIKIcons' general contracting capabilities. Beyond delivering resilient, safe, and on-schedule facilities, we pour our dedication into every engineering detail to elevate modern agricultural value chains and foster sustainable growth alongside local communities."
+    },
     "gallery": [
       "/img/imgProjects/nha-may-cp-binh-dinh/nha-may-cp-binh-dinh-002.webp",
       "/img/imgProjects/nha-may-cp-binh-dinh/nha-may-cp-binh-dinh-003.webp",
@@ -116,16 +236,46 @@
     "id": 5,
     "slug": "nha-may-ksp-hai-duong",
     "titleKey": "proj_ksp_title",
-    "title": "Nhà Máy KSP Việt Nam Chi Nhánh Hải Dương",
+    "title": {
+      "vi": "Dự Án Nhà Máy KSP Việt Nam Chi Nhánh Hải Dương",
+      "en": "KSP VSIP Factory Project - Hai Duong Branch"
+    },
     "category": "industrial",
     "region": "north",
     "featured": false,
     "image": "/img/imgProjects/nha-may-ksp-hai-duong/nha-may-ksp-hai-duong-001.webp",
-    "contractValue": "45,0 tỷ VNĐ",
-    "owner": "KSP Vietnam",
-    "location": "KCN Nam Sách, Hải Dương",
-    "duration": "8 tháng",
-    "desc": "Nhà máy sản xuất công nghiệp phụ trợ với hệ thống nhà xưởng kết cấu thép liên hợp, tiêu chuẩn cách nhiệt và chống thấm cao cấp.",
+    "contractValue": {
+      "vi": "32,3 tỷ VND",
+      "en": "VND 32.3 billion"
+    },
+    "owner": {
+      "vi": "Công ty TNHH KSP Việt Nam",
+      "en": "KSP Vietnam Co., Ltd"
+    },
+    "location": {
+      "vi": "KCN VSIP Hải Dương, Cẩm Giàng, Hải Dương",
+      "en": "VSIP Industrial Park, Cam Giang, Hai Duong"
+    },
+    "commencement": {
+      "vi": "2021",
+      "en": "2021"
+    },
+    "duration": {
+      "vi": "5 tháng",
+      "en": "5 months"
+    },
+    "overview": {
+      "vi": "Được xây dựng tại môi trường công nghiệp tiêu chuẩn quốc tế của Khu công nghiệp VSIP Hải Dương, huyện Cẩm Giàng, tỉnh Hải Dương, dự án <strong>Nhà máy KSP Việt Nam Chi nhánh Hải Dương</strong> do Công ty TNHH KSP Việt Nam làm chủ đầu tư là một trong những công trình xưởng sản xuất mang tính chiến lược tại khu vực miền Bắc. Với tổng giá trị hợp đồng đạt <strong>32,3 tỷ VNĐ</strong>, <strong>VIKIcons</strong> đã khẳng định mạnh mẽ năng lực tổng thầu thi công qua việc hoàn thành toàn bộ khối lượng công việc khắt khe chỉ trong vòng <strong>5 tháng</strong> ngắn ngủi (khởi công năm 2021). Dự án đòi hỏi yêu cầu kỹ thuật cao về xử lý nền móng vững chắc, kết cấu khung nhà xưởng chịu lực tối ưu và hệ thống hạ tầng phụ trợ đồng bộ, đáp ứng trọn vẹn tiêu chuẩn vận hành khắt khe của doanh nghiệp vốn đầu tư nước ngoài.",
+      "en": "Situated within the international-standard industrial environment of VSIP Hai Duong Industrial Park, Cam Giang District, Hai Duong Province, the <strong>KSP Vietnam Factory Project - Hai Duong Branch</strong>, invested by KSP Vietnam Co., Ltd., stands as a strategic production facility in Northern Vietnam. With a total contract value of <strong>32.3 billion VND</strong>, <strong>VIKIcons</strong> strongly reaffirmed its general contracting capabilities by completing all rigorous workloads within an impressive timeframe of just <strong>5 months</strong> (commencing in 2021). The project demanded high technical requirements regarding solid foundation treatment, optimal load-bearing structural frames, and synchronized auxiliary infrastructure, fully meeting the stringent operational standards of foreign-invested enterprises."
+    },
+    "communityValue": {
+      "vi": "Sự hiện diện của Nhà máy KSP Việt Nam tại KCN VSIP Hải Dương góp phần mạnh mẽ vào việc thúc đẩy chiến lược phát triển kinh tế công nghiệp của tỉnh Hải Dương, tạo động lực thu hút các dòng vốn FDI chất lượng cao. Công trình không chỉ gia tăng giá trị sản xuất công nghiệp địa phương mà còn giải quyết việc làm cho hàng trăm lao động kỹ thuật, đào tạo và nâng cao tay nghề cho lực lượng nhân sự vùng đồng bằng sông Hồng, đồng thời lan tỏa các tiêu chuẩn xây dựng xanh, an toàn và phát triển bền vững.",
+      "en": "The presence of the KSP Vietnam factory in VSIP Hai Duong Industrial Park strongly contributes to advancing Hai Duong Province's industrial economic development strategy, acting as a catalyst for attracting high-quality FDI capital flows. The facility not only enhances local industrial production value but also generates employment for hundreds of technical workers, trains and upgrades skills for the Red River Delta workforce, and promotes green, safe construction standards aligned with sustainable development."
+    },
+    "customQuote": {
+      "vi": "Hiệu quả vượt trội thể hiện qua tiến độ thi công thần tốc và chất lượng công trình bền vững chính là lời cam kết uy tín nhất mà VIKIcons gửi gắm đến mỗi chủ đầu tư. Chúng tôi luôn sẵn sàng đón đầu mọi thử thách kỹ thuật, tối ưu hóa nguồn lực để biến những bản vẽ thiết kế thành các không gian sản xuất hoàn mỹ, góp phần chắp cánh cho sự thành công vươn xa của cộng đồng doanh nghiệp toàn cầu.",
+      "en": "Exceptional efficiency demonstrated through rapid construction progress and enduring structural quality constitutes the most trusted commitment VIKIcons delivers to every investor. We stand ever-ready to embrace technical challenges and optimize resources, transforming architectural designs into flawless manufacturing spaces that propel the global business community toward greater success."
+    },
     "gallery": [
       "/img/imgProjects/nha-may-ksp-hai-duong/nha-may-ksp-hai-duong-002.webp",
       "/img/imgProjects/nha-may-ksp-hai-duong/nha-may-ksp-hai-duong-003.webp",
@@ -146,128 +296,430 @@
     "id": 6,
     "slug": "nha-may-aac-bac-giang",
     "titleKey": "proj_aac_bg_title",
-    "title": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Bắc Giang",
+    "title": {
+      "vi": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Bắc Giang",
+      "en": "AAC Electronics Component Manufacturing Factory - Bac Giang"
+    },
     "category": "industrial",
     "region": "north",
     "featured": false,
-    "image": "/img/nhaMayAacBacGiang001.png",
-    "contractValue": "62,0 tỷ VNĐ",
-    "owner": "Tập đoàn AAC",
-    "location": "KCN Quang Châu, Bắc Giang",
-    "duration": "7 tháng",
-    "desc": "Mở rộng chuỗi nhà máy điện tử của AAC tại miền Bắc với tiêu chuẩn phòng sạch và hệ thống cơ điện (M&E) độ chính xác cao.",
-    "gallery": ["/img/nhaMayAacBacGiang001.png"]
+    "image": "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-001.webp",
+    "contractValue": {
+      "vi": "30 tỷ VND",
+      "en": "VND 30 billion"
+    },
+    "owner": {
+      "vi": "Tập đoàn AAC",
+      "en": "AAC Group"
+    },
+    "location": {
+      "vi": "KCN Hòa Phú, Hiệp Hòa, Bắc Giang",
+      "en": "Hoa Phu Industrial Park, Hiep Hoa, Bac Giang"
+    },
+    "commencement": {
+      "vi": "2020",
+      "en": "2020"
+    },
+    "duration": {
+      "vi": "7 tháng",
+      "en": "7 months"
+    },
+    "overview": {
+      "vi": "Được triển khai tại môi trường công nghiệp năng động của Khu công nghiệp Hòa Phú, huyện Hiệp Hòa, tỉnh Bắc Giang, dự án <strong>Nhà máy sản xuất linh kiện điện tử AAC Bắc Giang</strong> do Tập đoàn AAC làm chủ đầu tư là một trong những công trình trọng điểm về công nghệ cao tại vùng kinh tế trọng điểm phía Bắc. Với tổng giá trị hợp đồng đạt <strong>30 tỷ VNĐ</strong>, <strong>VIKIcons</strong> đã đảm nhận vai trò tổng thầu thi công toàn diện, giải quyết trọn vẹn các yêu cầu kỹ thuật khắt khe về kết cấu nhà xưởng cao tầng, hệ thống kỹ thuật vô trùng và không gian lắp ráp linh kiện vi điện tử siêu sạch. Khởi công vào năm <strong>2020</strong>, toàn bộ dự án đã được đội ngũ kỹ sư và công nhân VIKIcons hoàn thành vượt tiến độ với thời gian thực tế ấn tượng chỉ vỏn vẹn <strong>7 tháng</strong>, khẳng định năng lực điều hành thi công linh hoạt, chuyên nghiệp và chuẩn xác đối với các dòng vốn đầu tư quốc tế.",
+      "en": "Implemented within the dynamic industrial environment of Hoa Phu Industrial Park, Hiep Hoa District, Bac Giang Province, the <strong>AAC Electronics Component Manufacturing Factory - Bac Giang</strong> project, invested by AAC Group, stands as a key high-tech facility in Northern Vietnam's strategic economic zone. With a total contract value of <strong>30 billion VND</strong>, <strong>VIKIcons</strong> served as the comprehensive general contractor, successfully addressing stringent technical requirements regarding multi-story industrial structures, sterile engineering systems, and ultra-clean microelectronic assembly spaces. Commencing in <strong>2020</strong>, the entire project was completed ahead of schedule by the VIKIcons engineering team within an impressive actual timeframe of just <strong>7 months</strong>, affirming flexible, professional, and precise construction management capabilities for international investment projects."
+    },
+    "communityValue": {
+      "vi": "Sự hiện diện của Nhà máy linh kiện điện tử AAC Bắc Giang tại Khu công nghiệp Hòa Phú đã tạo ra cú hích mạnh mẽ cho công cuộc phát triển kinh tế công nghiệp của tỉnh Bắc Giang, thu hút làn sóng đầu tư công nghệ cao vào địa bàn. Dự án tạo ra hàng nghìn việc làm ổn định với thu nhập cao cho lực lượng lao động trẻ tại địa phương và các vùng lân cận, thúc đẩy quá trình chuyển dịch cơ cấu nghề nghiệp nông thôn sang công nghiệp hiện đại. Bên cạnh đó, việc áp dụng các tiêu chuẩn xây dựng xanh, tiết kiệm năng lượng và kiểm soát môi trường nghiêm ngặt tại nhà máy còn góp phần định hình chuẩn mực phát triển hạ tầng bền vững cho toàn khu vực.",
+      "en": "The establishment of the AAC Bac Giang Electronic Component Manufacturing Factory in Hoa Phu Industrial Park has provided a powerful boost to Bac Giang Province's industrial economic development, attracting high-tech investments to the region. The project generates thousands of stable, well-paying jobs for young workers locally and from neighboring areas, accelerating the structural shift from rural occupations to modern industry. Furthermore, the implementation of green construction standards, energy efficiency practices, and rigorous environmental controls at the facility contributes to shaping sustainable infrastructure benchmarks for the entire region."
+    },
+    "customQuote": {
+      "vi": "Chinh phục những tiêu chuẩn kỹ thuật khắt khe của ngành công nghiệp điện tử đòi hỏi sự kết hợp đồng bộ giữa tầm nhìn chiến lược, năng lực kỹ thuật vững vàng và tinh thần trách nhiệm không thỏa hiệp. VIKIcons tự hào là đối tác chiến lược tin cậy, luôn sẵn sàng vượt qua mọi giới hạn về thời gian và không gian để hiện thực hóa những nhà máy công nghệ cao chuẩn mực, mang lại giá trị gia tăng tối ưu và bền vững cho các tập đoàn toàn cầu.",
+      "en": "Conquering the rigorous technical standards of the electronics industry requires a synchronized combination of strategic vision, robust engineering capabilities, and uncompromising responsibility. VIKIcons takes pride in being a trusted strategic partner, always ready to push past spatial and temporal boundaries to realize standardized high-tech manufacturing facilities that deliver optimal and sustainable value for global corporations."
+    },
+    "gallery": [
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-002.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-003.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-004.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-005.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-006.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-007.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-008.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-009.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-010.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-011.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-012.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-013.webp",
+      "/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-014.webp"
+    ]
   },
   {
     "id": 7,
     "slug": "toa-van-phong-nha-may-cp-binh-phuoc",
     "titleKey": "proj_cp_bp_title",
-    "title": "Toà Văn Phòng Nhà Máy CP Bình Phước",
+    "title": {
+      "vi": "Dự Án Tòa Văn Phòng Nhà Máy CP Bình Phước",
+      "en": "CP Factory Office Building Project - Binh Phuoc"
+    },
     "category": "industrial",
     "region": "south",
     "featured": false,
-    "image": "/img/trangTraiVinhTanBinhDuong001.png",
-    "contractValue": "28,5 tỷ VNĐ",
-    "owner": "C.P. Group",
-    "location": "Chơn Thành, Bình Phước",
-    "duration": "6 tháng",
-    "desc": "Tòa nhà văn phòng kết hợp trung tâm điều hành hiện đại, thiết kế không gian mở, sử dụng vật liệu xanh tiết kiệm năng lượng.",
-    "gallery": ["/img/trangTraiVinhTanBinhDuong001.png"]
+    "image": "/img/imgProjects/toa-van-phong-cp-binh-phuoc/toa-van-phong-cp-binh-phuoc-001.webp",
+    "contractValue": {
+      "vi": "16 tỷ VND",
+      "en": "VND 16 billion"
+    },
+    "owner": {
+      "vi": "Công ty Cổ phần CP Việt Nam",
+      "en": "CP Vietnam Joint Stock Company"
+    },
+    "location": {
+      "vi": "KCN Becamex Bình Phước, Chơn Thành, Bình Phước",
+      "en": "Becamex Industrial Park, Chon Thanh, Binh Phuoc"
+    },
+    "commencement": {
+      "vi": "2021",
+      "en": "2021"
+    },
+    "duration": {
+      "vi": "4 tháng",
+      "en": "4 months"
+    },
+    "overview": {
+      "vi": "Tọa lạc tại Khu công nghiệp Becamex Bình Phước, huyện Chơn Thành, tỉnh Bình Phước, dự án <strong>Tòa văn phòng Nhà máy CP Bình Phước</strong> do Công ty Cổ phần CP Việt Nam làm chủ đầu tư là công trình kiến trúc điều hành mang diện mạo hiện đại và tinh tế. Với tổng giá trị hợp đồng đạt <strong>16 tỷ VNĐ</strong>, <strong>VIKIcons</strong> trực tiếp đảm nhận thi công trọn gói từ phần kết cấu khung chịu lực, hệ mặt dựng kính cường lực lấy sáng tự nhiên cho đến hoàn thiện nội thất không gian làm việc tiêu chuẩn tập đoàn đa quốc gia. Khởi công vào năm <strong>2021</strong>, toàn bộ công trình đã được đội ngũ kỹ sư VIKIcons bàn giao hoàn thiện chỉ trong vòng <strong>4 tháng</strong> (đạt chuẩn 100% kế hoạch đề ra), khẳng định sự linh hoạt và năng lực thi công tinh gọn của nhà thầu trong phân khúc công trình văn phòng điều hành trong khu công nghiệp.",
+      "en": "Located in Becamex Industrial Park, Chon Thanh District, Binh Phuoc Province, the <strong>CP Factory Office Building Project - Binh Phuoc</strong>, invested by CP Vietnam Joint Stock Company, stands as a modern and refined administrative architectural landmark. With a total contract value reaching <strong>16 billion VND</strong>, <strong>VIKIcons</strong> directly executed the full-package construction—from load-bearing structural frameworks and natural-light tempered glass facades to interior fit-outs meeting multinational corporate standards. Commencing in <strong>2021</strong>, the entire building was handed over by the VIKIcons engineering team within just <strong>4 months</strong> (achieving 100% of the planned schedule), affirming the contractor's agility and streamlined execution capabilities in industrial administrative office developments."
+    },
+    "communityValue": {
+      "vi": "Sự hiện diện của Tòa văn phòng Nhà máy CP Bình Phước không chỉ hoàn thiện diện mạo kiến trúc hiện đại cho tổ hợp sản xuất của C.P. Việt Nam tại KCN Becamex, mà còn kiến tạo nên một môi trường làm việc văn minh, tiện nghi và truyền cảm hứng cho đội ngũ chuyên gia, kỹ sư và cán bộ quản lý cấp cao. Công trình góp phần nâng tầm chuẩn mực không gian điều hành doanh nghiệp trong các khu công nghiệp tại tỉnh Bình Phước, thu hút nguồn nhân lực chất lượng cao về địa phương làm việc lâu dài, đồng thời thúc đẩy hiệu quả quản trị và vận hành chuỗi sản xuất bền vững của doanh nghiệp.",
+      "en": "The establishment of the CP Factory Office Building in Binh Phuoc not only completes the modern architectural landscape for CP Vietnam's manufacturing complex at Becamex Industrial Park, but also fosters a civilized, comfortable, and inspiring workplace for experts, engineers, and senior management staff. The facility elevates corporate administrative space standards within Binh Phuoc's industrial zones, attracts high-quality human resources for long-term local employment, and enhances management efficiency across the enterprise's sustainable production chain."
+    },
+    "customQuote": {
+      "vi": "Một tòa nhà văn phòng điều hành trong khu công nghiệp không chỉ đơn thuần là nơi làm việc, mà còn là bộ mặt đại diện cho tầm vóc và văn hóa của cả một tập đoàn. Tại VIKIcons, chúng tôi chú trọng từng đường nét kiến trúc, tối ưu giải pháp không gian mở và kiểm soát chặt chẽ chất lượng hoàn thiện để mang đến cho Chủ đầu tư một công trình thẩm mỹ, tiện nghi và vận hành bền bỉ theo năm tháng.",
+      "en": "An administrative office building within an industrial park is more than just a workplace—it is the visual embodiment of a corporation's stature and culture. At VIKIcons, we pay meticulous attention to every architectural detail, optimize open-space solutions, and strictly control finishing quality to deliver an aesthetic, comfortable, and enduringly functional facility for our investors."
+    },
+    "gallery": [
+      "/img/imgProjects/toa-van-phong-cp-binh-phuoc/toa-van-phong-cp-binh-phuoc-002.webp",
+      "/img/imgProjects/toa-van-phong-cp-binh-phuoc/toa-van-phong-cp-binh-phuoc-003.webp",
+      "/img/imgProjects/toa-van-phong-cp-binh-phuoc/toa-van-phong-cp-binh-phuoc-004.webp",
+      "/img/imgProjects/toa-van-phong-cp-binh-phuoc/toa-van-phong-cp-binh-phuoc-005.webp",
+      "/img/imgProjects/toa-van-phong-cp-binh-phuoc/toa-van-phong-cp-binh-phuoc-006.webp",
+      "/img/imgProjects/toa-van-phong-cp-binh-phuoc/toa-van-phong-cp-binh-phuoc-007.webp"
+    ]
   },
   {
     "id": 8,
     "slug": "nha-may-chia-tai-long-an",
     "titleKey": "proj_chiatai_title",
-    "title": "Nhà Máy Chia Tải Long An",
+    "title": {
+      "vi": "Dự Án Nhà Máy Chia Tải",
+      "en": "Load Sharing Factory Project"
+    },
     "category": "industrial",
     "region": "south",
     "featured": false,
-    "image": "/img/nhaMayKspHaiDuong001.png",
-    "contractValue": "38,0 tỷ VNĐ",
-    "owner": "Chia Tai Company",
-    "location": "Đức Hòa, Long An",
-    "duration": "7 tháng",
-    "desc": "Trung tâm chia tải và phân phối hàng hóa chiến lược khu vực miền Nam với sân bãi container tải trọng lớn.",
-    "gallery": ["/img/nhaMayKspHaiDuong001.png"]
+    "image": "/img/imgProjects/nha-may-chia-tai-long-an/nha-may-chia-tai-001.webp",
+    "contractValue": {
+      "vi": "17 tỷ VND",
+      "en": "VND 17 billion"
+    },
+    "owner": {
+      "vi": "Công ty TNHH Chia Tải (Việt Nam)",
+      "en": "Load Sharing Co., Ltd. (Vietnam)"
+    },
+    "location": {
+      "vi": "KCN Phú An Thạnh, Huyện Bến Lức, Long An",
+      "en": "Phu An Thanh Industrial Park, Ben Luc District, Long An"
+    },
+    "commencement": {
+      "vi": "2022",
+      "en": "2022"
+    },
+    "duration": {
+      "vi": "4 tháng",
+      "en": "4 months"
+    },
+    "overview": {
+      "vi": "Góp mặt tại hệ sinh thái hạ tầng công nghiệp trọng điểm của vùng kinh tế trọng điểm phía Nam, dự án <strong>Nhà máy Chia Tải</strong> tại Khu công nghiệp Phú An Thạnh, huyện Bến Lức, tỉnh Long An do Công ty TNHH Chia Tải (Việt Nam) làm chủ đầu tư sở hữu tầm vóc của một công trình sản xuất và cơ khí hiện đại. Nắm giữ vai trò tổng thầu thi công toàn diện với ngân sách hợp đồng <strong>17 tỷ VNĐ</strong>, <strong>VIKIcons</strong> đã triển khai một chiến lược quản lý thi công tối ưu, giải quyết triệt để các bài toán kỹ thuật phức tạp về nền móng, hệ thống khung thép tiền chế nhịp lớn và các giải pháp chống thấm, chịu lực đặc thù cho nhà xưởng sản xuất kỹ thuật cao. Bắt đầu triển khai từ năm <strong>2022</strong>, toàn bộ các hạng mục từ phần ngầm cho đến mái che và hoàn thiện mặt dựng đã được đội ngũ kỹ sư, công nhân VIKIcons cất nóc và bàn giao thành công chỉ vỏn vẹn trong <strong>4 tháng</strong> thi công thực tế, minh chứng cho năng lực bứt phá tiến độ và chuẩn mực thi công tinh gọn.",
+      "en": "Contributing to the key industrial infrastructure ecosystem of Southern Vietnam's strategic economic zone, the <strong>Load Sharing Factory</strong> project in Phu An Thanh Industrial Park, Ben Luc District, Long An Province—invested by Load Sharing Co., Ltd. (Vietnam)—exemplifies a modern manufacturing and mechanical engineering facility. Serving as the comprehensive general contractor with a contract value of <strong>17 billion VND</strong>, <strong>VIKIcons</strong> deployed an optimized construction management strategy, thoroughly resolving complex engineering challenges regarding foundations, large-span pre-engineered steel frames, and specialized waterproof and load-bearing solutions for high-tech production plants. Initiated in <strong>2022</strong>, all components ranging from substructures to roofing and facade finishing were successfully topped out and handed over by the VIKIcons engineering team within an actual timeframe of just <strong>4 months</strong>, demonstrating our breakthrough scheduling efficiency and lean construction standards."
+    },
+    "communityValue": {
+      "vi": "Việc hoàn thành và đưa Nhà máy Chia Tải đi vào hoạt động ổn định đã bổ sung một mảnh ghép quan trọng vào bức tranh phát triển công nghiệp của huyện Bến Lức, tỉnh Long An, giúp gia tăng năng lực cung ứng chuỗi thiết bị và cơ khí phụ trợ cho khu vực miền Nam. Công trình tạo ra hàng trăm việc làm chuyên môn ổn định cho lực lượng lao động địa phương, góp phần thúc đẩy chuyển dịch cơ cấu kinh tế khu vực nông thôn theo hướng hiện đại. Thêm vào đó, dự án được đầu tư đồng bộ hệ thống thu gom nước mưa, xử lý nước thải tiên tiến và phòng cháy chữa cháy đạt chuẩn, bảo vệ an toàn môi trường sinh thái và định hình chuẩn mực phát triển bền vững cho các khu công nghiệp tại tỉnh Long An.",
+      "en": "The completion and stable commissioning of the Load Sharing Factory adds a vital piece to the industrial development landscape of Ben Luc District, Long An Province, enhancing the supply capacity of equipment and auxiliary mechanics in the southern region. The facility generates hundreds of stable, specialized jobs for the local workforce, helping accelerate the structural shift of the rural economy toward modernization. Furthermore, the project features integrated rainwater harvesting, advanced wastewater treatment, and standardized fire protection systems, safeguarding the ecological environment and establishing sustainable development benchmarks for industrial parks in Long An Province."
+    },
+    "customQuote": {
+      "vi": "Thành công của một dự án công nghiệp không chỉ nằm ở những con số tài chính hay quy mô diện tích, mà được định hình bằng sự chính xác trong từng mối hàn kết cấu, sự bền bỉ của từng khối bê tông và tốc độ triển khai thần tốc nhưng an toàn tuyệt đối. Tại VIKIcons, chúng tôi coi trọng chữ tín như kim chỉ nam, cam kết mang đến những công trình nhà xưởng vững chãi, tối ưu công năng vận hành, trở thành bệ phóng vững chắc cho sự phát triển hưng thịnh của mọi đối tác đầu tư.",
+      "en": "The success of an industrial project extends beyond financial figures or spatial scale; it is defined by structural precision at every joint, the enduring strength of every concrete block, and rapid yet unfailingly safe execution. At VIKIcons, we hold prestige as our guiding light, committing to deliver resilient factory facilities optimized for operational efficiency, serving as a solid launchpad for the prosperous growth of all our investment partners."
+    },
+    "gallery": [
+      "/img/imgProjects/nha-may-chia-tai-long-an/nha-may-chia-tai-002.webp",
+      "/img/imgProjects/nha-may-chia-tai-long-an/nha-may-chia-tai-003.webp",
+      "/img/imgProjects/nha-may-chia-tai-long-an/nha-may-chia-tai-004.webp",
+      "/img/imgProjects/nha-may-chia-tai-long-an/nha-may-chia-tai-005.webp",
+      "/img/imgProjects/nha-may-chia-tai-long-an/nha-may-chia-tai-006.webp"
+    ]
   },
   {
     "id": 9,
     "slug": "nha-xe-5-tang-ben-tre",
     "titleKey": "proj_nhaxe_bt_title",
-    "title": "Nhà Xe 5 Tầng Bến Tre",
+    "title": {
+      "vi": "Dự Án Nhà Xe 5 Tầng Bến Tre",
+      "en": "Ben Tre 5-Story Parking Facility Project"
+    },
     "category": "industrial",
     "region": "south",
     "featured": false,
-    "image": "/img/nhaMayAacVinhPhuc001.png",
-    "contractValue": "22,0 tỷ VNĐ",
-    "owner": "UBND Tỉnh Bến Tre",
-    "location": "TP. Bến Tre",
-    "duration": "5 tháng",
-    "desc": "Công trình hạ tầng giao thông tĩnh kết cấu bê tông cốt thép toàn khối, giải quyết triệt để nhu cầu đỗ xe khu vực trung tâm.",
-    "gallery": ["/img/nhaMayAacVinhPhuc001.png"]
+    "image": "/img/imgProjects/nha-xe-5-tang-ben-tre/nha-xe-5-tang-ben-tre-001.webp",
+    "contractValue": {
+      "vi": "9,9 tỷ VND",
+      "en": "VND 9.9 billion"
+    },
+    "owner": {
+      "vi": "Công Ty TNHH May mặc Alliance One",
+      "en": "Alliance One Apparel Co., Ltd."
+    },
+    "location": {
+      "vi": "KCN Giao Long, Huyện Châu Thành, Bến Tre",
+      "en": "Giao Long Industrial Park, Chau Thanh District, Ben Tre"
+    },
+    "commencement": {
+      "vi": "2022",
+      "en": "2022"
+    },
+    "duration": {
+      "vi": "4 tháng",
+      "en": "4 months"
+    },
+    "overview": {
+      "vi": "Nhằm giải quyết bài toán tối ưu quỹ đất và nâng cấp hạ tầng tiện ích phục vụ hàng nghìn công nhân viên tại Khu công nghiệp Giao Long, huyện Châu Thành, tỉnh Bến Tre, Dự án<strong> Nhà xe 5 tầng Bến Tre</strong> do Công ty TNHH May mặc Alliance One làm chủ đầu tư đã được <strong>VIKIcons</strong> trực tiếp đảm nhận thi công trọn gói với giá trị hợp đồng đạt <strong>9,9 tỷ VNĐ</strong>. Khác biệt với các công trình nhà xưởng một tầng truyền thống, dự án đòi hỏi giải pháp kỹ thuật kết cấu bê tông cốt thép nhiều tầng chịu tải trọng động cao, hệ thống đường dốc (ram dốc) lưu thông khoa học, kết cấu mái che thép tiền chế thông thoáng cùng mạng lưới phòng cháy chữa cháy và thoát nước đồng bộ. Bắt đầu triển khai vào năm <strong>2022</strong>, đội ngũ kỹ sư và giám sát công trường của VIKIcons đã tổ chức thi công liên tục, kiểm soát chặt chẽ độ võng sàn và chất lượng bê tông từng tầng để bàn giao công trình hoàn thiện đúng cam kết chỉ trong vòng <strong>4 tháng</strong>.",
+      "en": "Designed to optimize land utilization and upgrade welfare infrastructure for thousands of employees at Giao Long Industrial Park, Chau Thanh District, Ben Tre Province, the <strong>Ben Tre 5-Story Parking Facility Project</strong>—invested by Alliance One Apparel Co., Ltd.—was directly executed as a full-package build by <strong>VIKIcons</strong> with a contract value of <strong>9.9 billion VND</strong>. Unlike traditional single-story factory structures, this development required specialized multi-story reinforced concrete engineering capable of withstanding high dynamic loads, scientifically graded access ramps, a ventilated pre-engineered steel roof system, and integrated fire protection and drainage networks. Commencing in <strong>2022</strong>, VIKIcons' engineering and site supervision teams maintained continuous execution, strictly controlling slab deflection and concrete quality across every level to deliver the completed facility strictly on schedule within just <strong>4 months</strong>."
+    },
+    "communityValue": {
+      "vi": "Sự ra đời của Nhà xe 5 tầng Bến Tre mang lại giá trị phúc lợi thiết thực cho lực lượng lao động tại KCN Giao Long, giúp hàng nghìn công nhân viên của Công ty TNHH May mặc Alliance One có nơi gửi phương tiện an toàn, che nắng mưa thuận tiện mỗi ngày. Công trình không chỉ góp phần giảm thiểu tình trạng ùn tắc giao thông cục bộ trước cổng nhà máy vào giờ cao điểm mà còn nâng cao mỹ quan kiến trúc, thể hiện sự quan tâm sâu sắc của doanh nghiệp FDI đối với đời sống người lao động, từ đó giữ chân nhân sự gắn bó lâu dài và thúc đẩy môi trường làm việc văn minh tại tỉnh Bến Tre.",
+      "en": "The completion of the Ben Tre 5-Story Parking Facility delivers tangible welfare benefits to the workforce at Giao Long Industrial Park, providing thousands of Alliance One Apparel employees with safe, weather-protected daily vehicle parking. Beyond alleviating localized traffic congestion outside factory gates during peak hours, the structure elevates architectural aesthetics and demonstrates the FDI enterprise's deep commitment to worker well-being, thereby fostering long-term staff retention and promoting a civilized industrial working environment in Ben Tre Province."
+    },
+    "customQuote": {
+      "vi": "Dù là đại công trình hàng trăm tỷ hay những hạng mục hạ tầng phụ trợ nhiều tầng đòi hỏi kỹ thuật kết cấu chính xác, VIKIcons luôn đặt trọn tâm huyết và kỷ luật thi công lên hàng đầu. Chúng tôi tin rằng sự chỉn chu trong từng tầng sàn, từng đường dốc an toàn chính là cách thiết thực nhất để đồng hành cùng Chủ đầu tư chăm lo đời sống người lao động và kiến tạo nên những khu công nghiệp kiểu mẫu, hiện đại.",
+      "en": "Whether executing multi-hundred-billion-VND flagship complexes or multi-story auxiliary infrastructure requiring high structural precision, VIKIcons consistently places dedication and construction discipline at the forefront. We believe that meticulous craftsmanship across every floor slab and safety ramp is the most practical way to partner with investors in caring for workers' livelihoods and building modern, exemplary industrial parks."
+    },
+    "gallery": [
+      "/img/imgProjects/nha-xe-5-tang-ben-tre/nha-xe-5-tang-ben-tre-002.webp",
+      "/img/imgProjects/nha-xe-5-tang-ben-tre/nha-xe-5-tang-ben-tre-003.webp",
+      "/img/imgProjects/nha-xe-5-tang-ben-tre/nha-xe-5-tang-ben-tre-004.webp",
+      "/img/imgProjects/nha-xe-5-tang-ben-tre/nha-xe-5-tang-ben-tre-005.webp"
+    ]
   },
   {
     "id": 10,
     "slug": "thi-cong-xay-dung-soft-stock-greenfeed",
     "titleKey": "proj_greenfeed_title",
-    "title": "Thi Công Xây Dựng Soft Stock Greenfeed Bình Định",
+    "title": {
+      "vi": "Thi Công Xây Dựng Soft Stock Thuộc Dự Án Mở Rộng Nhà Máy GREENFEED Việt Nam - Chi Nhánh Bình Định",
+      "en": "Soft Stock Construction - GREENFEED Vietnam Factory Expansion Binh Dinh Branch"
+    },
     "category": "industrial",
     "region": "central",
     "featured": false,
-    "image": "/img/nhaMayAacBacGiang001.png",
-    "contractValue": "31,2 tỷ VNĐ",
-    "owner": "Greenfeed Việt Nam",
-    "location": "KCN Nhơn Hội, Bình Định",
-    "duration": "6 tháng",
-    "desc": "Hệ thống kho chứa nguyên liệu thức ăn chăn nuôi công nghệ cao, khả năng chống ẩm và thông gió tự động tối ưu.",
-    "gallery": ["/img/nhaMayAacBacGiang001.png"]
+    "image": "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-001.webp",
+    "contractValue": {
+      "vi": "27,8 tỷ VND",
+      "en": "VND 27.8 billion"
+    },
+    "owner": {
+      "vi": "Công ty Cổ phần GREENFEED Việt Nam - Chi nhánh Bình Định",
+      "en": "GREENFEED Vietnam Joint Stock Company - Binh Dinh Branch"
+    },
+    "location": {
+      "vi": "Khu công nghiệp Nhơn Hòa, phường An Nhơn Nam, tỉnh Gia Lai",
+      "en": "Nhon Hoa Industrial Park, An Nhon Nam Ward, Gia Lai Province"
+    },
+    "commencement": {
+      "vi": "15/08/2026",
+      "en": "August 15, 2026"
+    },
+    "duration": {
+      "vi": "180 ngày",
+      "en": "180 days"
+    },
+    "overview": {
+      "vi": "Đáp ứng chiến lược mở rộng quy mô sản xuất và tối ưu hóa chuỗi cung ứng nông nghiệp khu vực miền Trung - Tây Nguyên, <strong>Hạng mục Soft Stock thuộc dự án mở rộng Nhà máy GREENFEED Việt Nam - Chi nhánh Bình Định</strong> (triển khai tại Khu công nghiệp Nhơn Hòa, phường An Nhơn Nam, tỉnh Gia Lai) do Công ty Cổ phần GREENFEED Việt Nam làm chủ đầu tư đánh dấu một bước tiến công nghệ quan trọng. Nắm giữ vai trò tổng thầu thi công với tổng giá trị hợp đồng đạt <strong>27,8 tỷ VNĐ</strong>, <strong>VIKIcons</strong> đã huy động toàn diện nguồn lực kỹ thuật cao để giải quyết các bài toán phức tạp về kết cấu công nghiệp chuyên sâu, hệ thống silo chứa nguyên liệu khổng lồ, kết cấu khung thép nhịp lớn chịu lực đặc thù cùng hệ thống nền móng gia cố tải trọng nặng phục vụ dây chuyền sản xuất tự động hóa tiên tiến. Chính thức khởi công vào ngày <strong>15/08/2026</strong> với lộ trình thực hiện chuẩn mực trong <strong>180 ngày</strong>, đội ngũ kỹ sư và công nhân VIKIcons đang áp dụng hệ thống quản lý chất lượng nghiêm ngặt, kiểm soát từng hạng mục từ phần ngầm đến lắp dựng kết cấu siêu trọng, đảm bảo tiến độ bàn giao đúng cam kết và vận hành an toàn tuyệt đối.",
+      "en": "Addressing the production expansion strategy and supply chain optimization across the Central - Central Highlands region, the <strong>Soft Stock Construction within the GREENFEED Vietnam Factory Expansion - Binh Dinh Branch</strong> (implemented in Nhon Hoa Industrial Park, An Nhon Nam Ward, Gia Lai Province)—invested by GREENFEED Vietnam Joint Stock Company—marks a major technological milestone. Serving as the general contractor with a total contract value of <strong>27.8 billion VND</strong>, <strong>VIKIcons</strong> has comprehensively mobilized high-level technical resources to resolve complex industrial engineering challenges, including massive raw material storage silos, heavy-duty large-span structural steel framing, and reinforced high-load-bearing foundations designed to support advanced automated processing lines. Officially commencing on <strong>August 15, 2026</strong>, under a rigorous <strong>180-day</strong> execution schedule, VIKIcons' engineering and site teams are implementing strict quality management controls across every stage from substructures to super-heavy structural erection, ensuring committed delivery schedules and absolute operational safety."
+    },
+    "communityValue": {
+      "vi": "Việc đầu tư xây dựng và mở rộng hệ thống kho nguyên liệu Soft Stock tại Nhà máy GREENFEED Bình Định đóng vai trò cốt lõi trong việc nâng cao năng lực dự trữ, đảm bảo nguồn cung nguyên liệu ổn định cho chuỗi sản xuất thức ăn chăn nuôi chất lượng cao, từ đó hỗ trợ đắc lực cho cộng đồng chăn nuôi khu vực miền Trung và Tây Nguyên phát triển bền vững. Công trình không chỉ góp phần thúc đẩy kinh tế công nghiệp tại KCN Nhơn Hòa, tạo ra hàng trăm việc làm chuyên môn kỹ thuật ổn định cho lực lượng lao động địa phương mà còn lan tỏa các tiêu chuẩn xây dựng công nghiệp xanh, an toàn vệ sinh môi trường và áp dụng nghiêm ngặt các quy chuẩn phòng cháy chữa cháy tiên tiến nhất.",
+      "en": "The investment and expansion of the Soft Stock raw material storage system at the GREENFEED Binh Dinh Factory plays a pivotal role in enhancing reserve capacity and ensuring a stable supply of materials for high-quality animal feed production, thereby strongly supporting the sustainable development of farming communities across the Central and Central Highlands regions. The facility contributes to driving industrial economic growth in Nhon Hoa Industrial Park, generating hundreds of stable specialized technical jobs for the local workforce while promoting green industrial construction standards, strict environmental sanitation, and advanced fire safety compliance."
+    },
+    "customQuote": {
+      "vi": "Kiến tạo những hạng mục mở rộng nhà máy có yêu cầu kỹ thuật đặc thù và quy mô hàng chục tỷ đồng đòi hỏi nhà thầu không chỉ vững vàng về năng lực thi công kết cấu siêu trọng, mà còn cần sự tinh tế trong việc đồng bộ hóa hạ tầng với dây chuyền công nghệ lõi của nhà máy hiện hữu. Tại VIKIcons, chúng tôi biến mỗi thử thách kỹ thuật thành minh chứng cho năng lực thực chiến đỉnh cao, cam kết mang đến những công trình vững chãi theo thời gian, tối ưu hóa hiệu suất khai thác và đồng hành dài lâu cùng sự hưng thịnh của các tập đoàn sản xuất hàng đầu.",
+      "en": "Realizing factory expansion projects with specialized technical demands and multi-billion-VND scales requires contractors to possess not only robust expertise in super-heavy structural construction but also precision in synchronizing infrastructure with the core technological lines of existing facilities. At VIKIcons, we transform every engineering challenge into proof of peak operational capability, committing to deliver enduring structures that optimize operational performance and foster long-term prosperity alongside leading manufacturing corporations."
+    },
+    "gallery": [
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-002.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-003.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-004.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-005.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-006.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-007.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-008.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-009.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-010.webp"
+    ]
   },
   {
     "id": 11,
     "slug": "nha-may-aac-bac-giang-giai-doan-2",
     "titleKey": "proj_aac_bg2_title",
-    "title": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Bắc Giang (Giai đoạn II)",
+    "title": {
+      "vi": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Bắc Giang (Giai đoạn II)",
+      "en": "AAC Electronic Component Manufacturing Factory - Bac Giang (Phase II)"
+    },
     "category": "industrial",
     "region": "north",
     "featured": false,
-    "image": "/img/nhaMayKspHaiDuong001.png",
-    "contractValue": "55,0 tỷ VNĐ",
-    "owner": "Tập đoàn AAC",
-    "location": "KCN Quang Châu, Bắc Giang",
-    "duration": "6 tháng",
-    "desc": "Tiếp nối thành công giai đoạn I, VIKI tiếp tục được chủ đầu tư tín nhiệm giao phó tổng thầu giai đoạn mở rộng quy mô lớn.",
-    "gallery": ["/img/nhaMayKspHaiDuong001.png"]
+    "image": "/img/imgProjects/aac-bac-giang-gd2/aac-bac-giang-gd2-001.webp",
+    "contractValue": {
+      "vi": "31,4 tỷ VND",
+      "en": "VND 31.4 billion"
+    },
+    "owner": {
+      "vi": "Công ty TNHH AAC Technologies Bắc Giang",
+      "en": "AAC Technologies Bac Giang Company Limited"
+    },
+    "location": {
+      "vi": "Khu công nghiệp Hòa Phú, xã Xuân Cẩm, TP. Bắc Ninh",
+      "en": "Hoa Phu Industrial Park, Xuan Cam Commune, Bac Ninh City"
+    },
+    "commencement": {
+      "vi": "01/09/2026",
+      "en": "September 1, 2026"
+    },
+    "duration": {
+      "vi": "239 ngày",
+      "en": "239 days"
+    },
+    "overview": {
+      "vi": "Đánh dấu bước tiến chiến lược trong việc gia tăng năng lực khai thác và mở rộng dây chuyền sản xuất công nghệ cao, dự án <strong>Nhà máy sản xuất linh kiện điện tử AAC Bắc Giang (Giai đoạn II)</strong> do Công ty TNHH AAC Technologies Bắc Giang làm chủ đầu tư (xây dựng tại Khu công nghiệp Hòa Phú, xã Xuân Cẩm, TP. Bắc Ninh) là một trong những mảnh ghép trọng điểm tiếp theo tại vùng kinh tế năng động phía Bắc. Nắm giữ tổng giá trị hợp đồng trị giá <strong>31,4 tỷ VNĐ</strong>, <strong>VIKIcons</strong> tiếp tục được Chủ đầu tư tín nhiệm tuyệt đối để đảm nhận vai trò tổng thầu thi công toàn diện. Công trình đòi hỏi các tiêu chuẩn kỹ thuật khắt khe đặc thù của ngành vi điện tử như kết cấu khung thép chịu lực độ chính xác cao, hệ thống phòng sạch vô trùng, giải pháp chống tĩnh điện và hệ thống cơ điện (MEP) đồng bộ. Chính thức khởi công vào ngày <strong>01/09/2026</strong> với thời gian cam kết thực hiện trong <strong>239 ngày</strong>, đội ngũ kỹ sư và chuyên gia VIKIcons đang vận dụng triệt để các giải pháp quản lý thi công thông minh, kiểm soát ngặt nghèo dung sai kết cấu và tiến độ từng giai đoạn nhằm bàn giao một công trình hoàn mỹ, đáp ứng trọn vẹn các tiêu chuẩn kiểm định quốc tế khắt khe nhất.",
+      "en": "Marking a strategic milestone in scaling up operational capacity and expanding high-tech production lines, the <strong>AAC Electronic Component Manufacturing Factory - Bac Giang (Phase II)</strong> project—invested by AAC Technologies Bac Giang Company Limited and developed in Hoa Phu Industrial Park, Xuan Cam Commune, Bac Ninh City—serves as another key focal development within Northern Vietnam's dynamic economic zone. Backed by a total contract value of <strong>31.4 billion VND</strong>, <strong>VIKIcons</strong> has once again earned the Investor's absolute trust to act as the comprehensive general contractor. The project demands rigorous technical standards characteristic of the microelectronics sector, including high-precision structural steel framing, sterile cleanroom systems, anti-static engineering solutions, and synchronized mechanical and electrical (MEP) networks. Officially breaking ground on <strong>September 1, 2026</strong>, under a committed <strong>239-day</strong> execution schedule, VIKIcons' team of experts and engineers is vigorously applying smart construction management solutions and maintaining strict structural tolerance controls across every phase to deliver a flawless facility meeting the most stringent international inspection standards."
+    },
+    "communityValue": {
+      "vi": "Sự hiện diện tiếp nối của Giai đoạn II Nhà máy linh kiện điện tử AAC Bắc Giang tại KCN Hòa Phú góp phần kiến tạo nền tảng cơ sở vật chất vững chắc cho ngành công nghiệp điện tử và công nghệ thông tin địa phương, gia tăng sức hút đối với các dòng vốn đầu tư nước ngoài (FDI) thế hệ mới. Dự án tiếp tục mở ra hàng ngàn cơ hội việc làm chuyên môn cao với mức thu nhập ổn định cho lực lượng kỹ sư, lao động trẻ tại tỉnh Bắc Ninh, Bắc Giang và các vùng phụ cận, đẩy mạnh công cuộc chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hóa hiện đại. Hơn thế nữa, công trình còn tiên phong ứng dụng các giải pháp xây dựng xanh, vật liệu tiết kiệm năng lượng, công nghệ tuần hoàn tài nguyên và hệ thống xử lý môi trường đạt chuẩn cao, góp phần thiết thực vào mục tiêu phát triển kinh tế công nghiệp gắn liền với bảo vệ sinh thái bền vững.",
+      "en": "The successive presence of Phase II for the AAC Bac Giang Electronic Component Manufacturing Factory in Hoa Phu Industrial Park establishes a robust physical foundation for the local electronics and IT industries, amplifying the region's appeal to new-generation foreign direct investment (FDI) capital flows. The development continues to generate thousands of specialized, high-paying job opportunities for engineers and young workers across Bac Ninh, Bac Giang, and neighboring provinces, accelerating the structural economic transition toward modern industrialization. Furthermore, the project pioneers the application of green construction solutions, energy-efficient materials, resource circularity technologies, and high-standard environmental treatment systems, making a practical contribution to balancing industrial economic growth with sustainable ecological preservation."
+    },
+    "customQuote": {
+      "vi": "Việc một tập đoàn công nghệ toàn cầu tiếp tục trao gửi niềm tin trọn vẹn cho VIKIcons trong các dự án mở rộng quy mô lớn chính là minh chứng đanh thép nhất cho năng lực tổng thầu đỉnh cao, uy tín thương hiệu vững chãi và chất lượng thi công vượt thời gian. Đối với chúng tôi, mỗi mét vuông sàn nhà xưởng hay phòng sạch công nghệ cao không chỉ là bài toán kết cấu kỹ thuật hay tiến độ thi công chuẩn xác từng ngày, mà còn là tâm huyết kiến tạo nên một không gian vận hành tương lai – nơi sự giao thoa hoàn hảo giữa công nghệ hiện đại và sự chỉn chu trong từng chi tiết xây dựng sẽ trở thành bệ phóng vững chắc cho sự thịnh vượng trường tồn của đối tác trên thương trường quốc tế.",
+      "en": "Being continuously entrusted by a global technology conglomerate to execute large-scale expansion projects serves as the ultimate testament to VIKIcons' premier general contracting capabilities, steadfast brand reputation, and enduring construction quality. For us, every square meter of industrial flooring or high-tech cleanroom is more than just a structural engineering challenge or a daily-monitored construction schedule; it is our profound dedication to shaping future operational environments—where the seamless intersection of modern technology and meticulous construction detailing serves as a rock-solid launchpad for our partners' everlasting prosperity in the global arena."
+    },
+    "gallery": [
+      "/img/imgProjects/aac-bac-giang-gd2/aac-bac-giang-gd2-002.webp",
+      "/img/imgProjects/aac-bac-giang-gd2/aac-bac-giang-gd2-003.webp",
+      "/img/imgProjects/aac-bac-giang-gd2/aac-bac-giang-gd2-004.webp",
+      "/img/imgProjects/aac-bac-giang-gd2/aac-bac-giang-gd2-005.webp",
+      "/img/imgProjects/aac-bac-giang-gd2/aac-bac-giang-gd2-006.webp"
+    ]
   },
   {
     "id": 12,
     "slug": "trang-trai-chan-nuoi-hoa-phat-binh-phuoc",
     "titleKey": "proj_hoaphat_title",
-    "title": "Trang Trại Chăn Nuôi Hoà Phát Bình Phước",
+    "title": {
+      "vi": "Dự Án Trang Trại Chăn Nuôi Hoà Phát",
+      "en": "Hoa Phat Livestock Farm Project"
+    },
     "category": "livestock",
     "region": "south",
     "featured": false,
-    "image": "/img/nhaMayAacVinhPhuc001.png",
-    "contractValue": "48,5 tỷ VNĐ",
-    "owner": "Tập đoàn Hòa Phát",
-    "location": "Lộc Ninh, Bình Phước",
-    "duration": "8 tháng",
-    "desc": "Hạ tầng trang trại chăn nuôi công nghệ cao tích hợp năng lượng mặt trời áp mái và hệ thống xử lý khí thải sinh học khép kín.",
-    "gallery": ["/img/nhaMayAacVinhPhuc001.png"]
+    "image": "/img/imgProjects/trang-trai-hoa-phat/trang-trai-hoa-phat-001.webp",
+    "contractValue": {
+      "vi": "15 tỷ VND",
+      "en": "VND 15 billion"
+    },
+    "owner": {
+      "vi": "Công ty TNHH Chăn nuôi Hoà Phát",
+      "en": "Hoa Phat Livestock Co., Ltd."
+    },
+    "location": {
+      "vi": "Xã Long Hà, huyện Phú Riềng, Bình Phước",
+      "en": "Long Ha Commune, Phu Rieng District, Binh Phuoc"
+    },
+    "commencement": {
+      "vi": "2022",
+      "en": "2022"
+    },
+    "duration": {
+      "vi": "4 tháng",
+      "en": "4 months"
+    },
+    "overview": {
+      "vi": "Mở rộng hệ sinh thái hạ tầng nông nghiệp quy mô lớn tại khu vực miền Đông Nam Bộ, Dự án<strong> Trang trại chăn nuôi Hoà Phát</strong> do Công ty TNHH Chăn nuôi Hoà Phát làm chủ đầu tư (triển khai tại xã Long Hà, huyện Phú Riềng, tỉnh Bình Phước) là một trong những tổ hợp chăn nuôi sinh học hiện đại tiêu biểu. Nắm giữ tổng giá trị hợp đồng trị giá <strong>15 tỷ VNĐ</strong>, <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thi công toàn diện các hạng mục hạ tầng kỹ thuật và chuồng trại khép kín. Công trình đòi hỏi những tiêu chuẩn xây dựng kỹ thuật đặc thù khắt khe của ngành chăn nuôi công nghệ cao như hệ thống nền móng chịu lực bền vững, kết cấu khung thép tiền chế chống ăn mòn tối ưu trong môi trường sinh học đặc thù, cùng hệ thống xử lý chất thải và cấp thoát nước tự động hóa đồng bộ. Chính thức khởi công vào năm <strong>2022</strong> với tiến độ thực hiện được cam kết nghiêm ngặt trong vòng <strong>4 tháng</strong>, đội ngũ kỹ sư và công nhân VIKIcons đã phát huy tối đa năng lực điều phối thiết bị cơ giới, kiểm soát chặt chẽ chất lượng từng cấu kiện để bàn giao công trình vượt tiến độ, đáp ứng trọn vẹn các yêu cầu vận hành khắt khe của tập đoàn hàng đầu.",
+      "en": "Expanding large-scale agricultural infrastructure ecosystems across Southeastern Vietnam, the <strong>Hoa Phat Livestock Farm Project</strong>—invested by Hoa Phat Livestock Co., Ltd. and implemented in Long Ha Commune, Phu Rieng District, Binh Phuoc Province—stands as a premier modern biosecurity farming complex. Backed by a total contract value of <strong>15 billion VND</strong>, <strong>VIKIcons</strong> directly served as the comprehensive general contractor executing technical infrastructure and closed-loop barn systems. The project demands rigorous technical construction standards characteristic of high-tech livestock farming, including durable load-bearing foundations, pre-engineered steel framing optimally treated against corrosion within specialized biological environments, and synchronized automated waste treatment and drainage networks. Officially breaking ground in <strong>2022</strong> under a strictly committed <strong>4-month</strong> execution schedule, VIKIcons' engineering and site teams maximized mechanized equipment coordination and strictly monitored structural component quality to deliver the facility on schedule, fully satisfying the stringent operational demands of a leading corporate group."
+    },
+    "communityValue": {
+      "vi": "Sự hình thành và đi vào hoạt động của Trang trại chăn nuôi Hoà Phát tại huyện Phú Riềng đóng vai trò là động lực kinh tế quan trọng, thúc đẩy quá trình công nghiệp hóa nông nghiệp và hiện đại hóa khu vực nông thôn tỉnh Bình Phước. Dự án không chỉ tạo ra hàng trăm việc làm ổn định với chế độ phúc lợi tốt cho lực lượng lao động địa phương, góp phần chuyển dịch cơ cấu nghề nghiệp và nâng cao thu nhập bền vững cho người dân vùng sâu vùng xa, mà còn cung ứng nguồn sản phẩm chăn nuôi sạch, chất lượng cao đạt chuẩn an toàn sinh học cho thị trường. Hơn thế nữa, việc đầu tư đồng bộ hệ thống xử lý môi trường khép kín, công nghệ biogas tái tạo năng lượng và các tiêu chuẩn kiểm soát dịch bệnh nghiêm ngặt tại trang trại còn đóng góp thiết thực vào chiến lược phát triển kinh tế xanh, bảo vệ sinh thái bền vững và định hình chuẩn mực mới cho ngành chăn nuôi công nghiệp quy mô lớn tại Việt Nam.",
+      "en": "The establishment and operation of the Hoa Phat Livestock Farm in Phu Rieng District serves as a crucial economic driver, advancing agricultural industrialization and rural modernization across Binh Phuoc Province. The development not only generates hundreds of stable jobs with favorable welfare benefits for the local workforce—contributing to occupational restructuring and sustainable income enhancement for remote residents—but also supplies clean, high-biosecurity livestock products to the market. Furthermore, the project's synchronized investment in closed environmental treatment systems, energy-generating biogas technologies, and stringent disease control standards makes a practical contribution to green economic development strategies, sustainable ecological preservation, and the establishment of new benchmarks for large-scale industrial farming in Vietnam."
+    },
+    "customQuote": {
+      "vi": "Việc đồng hành cùng các tập đoàn kinh tế đa ngành hàng đầu như Hoà Phát trong việc hiện thực hóa các tổ hợp trang trại chăn nuôi quy mô lớn chính là minh chứng rõ nét cho năng lực thi công linh hoạt, chuyên sâu và uy tín vững chắc của VIKIcons trên thương trường xây dựng hạ tầng nông nghiệp công nghiệp. Chúng tôi hiểu rằng, mỗi công trình chuồng trại khép kín hay hệ thống phụ trợ sinh học không chỉ là bài toán về kết cấu bê tông cốt thép hay tốc độ hoàn thành trong vài tháng ngắn ngủi, mà còn là tâm huyết kiến tạo nên nền tảng vững chãi cho chuỗi giá trị thực phẩm sạch của quốc gia – nơi sự chỉn chu trong từng chi tiết kỹ thuật và cam kết chất lượng bền vững sẽ đồng hành cùng sự phát triển hưng thịnh lâu dài của đối tác.",
+      "en": "Partnering with leading multi-industry conglomerates like Hoa Phat to realize large-scale livestock farming complexes clearly demonstrates VIKIcons' versatile, specialized execution capabilities and steadfast reputation in agricultural and industrial infrastructure construction. We understand that every closed-loop barn system or biological auxiliary network represents more than just reinforced concrete engineering or rapid months-long delivery schedules; it embodies our deep dedication to building a solid foundation for the nation's clean food value chain—where meticulous engineering precision and enduring quality commitments march hand in hand with our partners' long-term prosperity."
+    },
+    "gallery": [
+      "/img/imgProjects/trang-trai-hoa-phat/trang-trai-hoa-phat-002.webp",
+      "/img/imgProjects/trang-trai-hoa-phat/trang-trai-hoa-phat-003.webp",
+      "/img/imgProjects/trang-trai-hoa-phat/trang-trai-hoa-phat-004.webp",
+      "/img/imgProjects/trang-trai-hoa-phat/trang-trai-hoa-phat-005.webp",
+      "/img/imgProjects/trang-trai-hoa-phat/trang-trai-hoa-phat-006.webp",
+      "/img/imgProjects/trang-trai-hoa-phat/trang-trai-hoa-phat-007.webp"
+    ]
   },
   {
     "id": 13,
     "slug": "trang-trai-chan-nuoi-viki-binh-phuoc",
     "titleKey": "proj_viki_farm_title",
-    "title": "Trang Trại Chăn Nuôi VIKI Bình Phước",
+    "title": {
+      "vi": "Dự Án Trang Trại Chăn Nuôi VIKI",
+      "en": "ViKi Livestock Farm Project"
+    },
     "category": "livestock",
     "region": "south",
     "featured": false,
-    "image": "/img/nhaMayAacBacGiang001.png",
-    "contractValue": "42,0 tỷ VNĐ",
-    "owner": "VIKI Agriculture",
-    "location": "Bù Đốp, Bình Phước",
-    "duration": "7 tháng",
-    "desc": "Mô hình kiểu mẫu do VIKI trực tiếp đầu tư và tổng thầu xây dựng, đạt chuẩn an toàn sinh học toàn diện.",
-    "gallery": ["/img/nhaMayAacBacGiang001.png"]
+    "image": "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-001.webp",
+    "contractValue": {
+      "vi": "25 tỷ VND",
+      "en": "VND 25 billion"
+    },
+    "owner": {
+      "vi": "Công ty cổ phần VIKI",
+      "en": "ViKi Joint Stock Company"
+    },
+    "location": {
+      "vi": "Đồng Phú, Bình Phước",
+      "en": "Dong Phu, Binh Phuoc"
+    },
+    "commencement": {
+      "vi": "2020",
+      "en": "2020"
+    },
+    "duration": {
+      "vi": "10 tháng",
+      "en": "10 months"
+    },
+    "overview": {
+      "vi": "Thiết lập nền móng vững chắc cho mô hình nông nghiệp sinh học quy mô lớn tại khu vực miền Đông Nam Bộ, <strong>Dự án Trang trại chăn nuôi ViKi</strong> do Công ty cổ phần VIKI làm chủ đầu tư (xây dựng tại huyện Đồng Phú, tỉnh Bình Phước) mang tầm vóc của một tổ hợp chăn nuôi khép kín hiện đại. Nắm giữ nguồn lực tài chính cam kết qua giá trị hợp đồng tổng thầu <strong>25 tỷ VNĐ</strong>, <strong>VIKIcons</strong> trực tiếp đảm nhận toàn bộ các hạng mục thiết kế và thi công xây dựng trọn gói. Dự án đòi hỏi tiêu chuẩn kỹ thuật khắt khe đặc trưng của hạ tầng chăn nuôi công nghệ cao như hệ thống móng cọc chịu tải trọng động lớn, kết cấu khung thép tiền chế được xử lý chống ăn mòn tối ưu trong môi trường sinh học đặc thù, cùng hệ thống xử lý chất thải, khí thải và cấp thoát nước tự động hóa đồng bộ. Chính thức khởi công vào năm <strong>2020</strong> với tiến độ thực hiện được kiểm soát nghiêm ngặt trong vòng <strong>10 tháng</strong>, đội ngũ kỹ sư và công nhân VIKIcons đã triển khai chiến lược quản lý thi công tối ưu, bàn giao công trình vượt tiến độ và đạt chuẩn 100% chất lượng kỹ thuật cam kết.",
+      "en": "Establishing a solid foundation for large-scale biological agricultural models in Southeastern Vietnam, the <strong>ViKi Livestock Farm Project</strong>—invested by ViKi Joint Stock Company and implemented in Dong Phu District, Binh Phuoc Province—embodies the stature of a modern closed-loop farming complex. Backed by financial commitments valued at a general contracting contract amount of <strong>25 billion VND</strong>, <strong>VIKIcons</strong> directly undertook all full-package design and construction scope. The project demands stringent technical standards characteristic of high-tech livestock infrastructure, including heavy dynamic load-bearing pile foundations, pre-engineered steel frames optimally treated against corrosion within specialized biological environments, and synchronized automated waste treatment, exhaust control, and drainage networks. Officially breaking ground in <strong>2020</strong> under a strictly monitored execution schedule of <strong>10 months</strong>, VIKIcons' engineering and site teams deployed optimized construction management strategies to deliver the facility on schedule while achieving 100% of committed engineering quality."
+    },
+    "communityValue": {
+      "vi": "Việc đưa tổ hợp Trang trại chăn nuôi ViKi tại huyện Đồng Phú đi vào vận hành ổn định đóng vai trò là hạt nhân chiến lược thúc đẩy quá trình công nghiệp hóa nông nghiệp và hiện đại hóa khu vực nông thôn tỉnh Bình Phước. Công trình tạo ra hàng trăm việc làm chuyên môn kỹ thuật với chế độ phúc lợi ổn định cho người dân địa phương, góp phần chuyển dịch cơ cấu nghề nghiệp và nâng cao thu nhập bền vững cho lực lượng lao động vùng sâu vùng xa, đồng thời cung ứng nguồn thực phẩm sạch đạt chuẩn an toàn sinh học cao cho thị trường. Hơn thế nữa, việc tích hợp đồng bộ công nghệ xử lý môi trường tiên tiến, hệ thống biogas tái tạo năng lượng và các tiêu chuẩn kiểm soát sinh học khắt khe tại trang trại còn đóng góp thiết thực vào chiến lược phát triển kinh tế xanh, bảo vệ sinh thái bền vững và định hình mô hình chăn nuôi công nghiệp thân thiện với môi trường.",
+      "en": "The commissioning and stable operation of the ViKi Livestock Farm complex in Dong Phu District serves as a strategic core catalyst driving agricultural industrialization and rural modernization across Binh Phuoc Province. The development generates hundreds of specialized technical jobs with stable welfare benefits for local residents, contributing to occupational restructuring and sustainable income enhancement for remote workforce communities, while supplying clean food products meeting high biosecurity standards to the market. Furthermore, the synchronized integration of advanced environmental treatment technologies, energy-generating biogas systems, and rigorous biosecurity controls makes a practical contribution to green economic development strategies, sustainable ecological preservation, and the establishment of eco-friendly industrial farming models."
+    },
+    "customQuote": {
+      "vi": "Việc hiện thực hóa những tổ hợp trang trại chăn nuôi quy mô lớn đòi hỏi nhà thầu không chỉ cần vững vàng về năng lực xử lý kết cấu kỹ thuật phức tạp, mà còn cần sự thấu hiểu sâu sắc về tiêu chuẩn vận hành sinh học khắt khe của ngành nông nghiệp hiện đại. Tại VIKIcons, chúng tôi đặt trọn tâm huyết vào từng khối bê tông nền móng, từng mối nối khung thép và hệ thống xử lý môi trường khép kín, biến mỗi công trình thành một cam kết vững chãi về chất lượng và hiệu quả khai thác dài lâu, đồng hành cùng sự thịnh vượng bền vững của các chủ đầu tư trên hành trình phát triển nông nghiệp xanh.",
+      "en": "Realizing large-scale livestock farming complexes requires contractors to possess not only robust capabilities in handling complex structural engineering, but also a profound understanding of the stringent biological operational standards inherent in modern agriculture. At VIKIcons, we pour our dedication into every foundation concrete block, steel frame joint, and closed-loop environmental treatment system, transforming each facility into a steadfast commitment to long-term quality and operational efficiency, marching hand in hand with our investors' sustainable prosperity along the path of green agricultural development."
+    },
+    "gallery": [
+      "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-002.webp",
+      "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-003.webp",
+      "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-004.webp",
+      "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-005.webp",
+      "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-006.webp",
+      "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-007.webp"
+    ]
   }
 ]

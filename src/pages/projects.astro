@@ -2,13 +2,15 @@
 import Layout from '../layouts/layout.astro';
 import projects from '../data/projects.json';
 
+// Lọc sẵn 4 dự án biểu tượng (featured: true) để đưa vào Banner Slider xoay vòng
+const featuredProjects = projects.filter(p => p.featured).slice(0, 4);
+
 // Khoá i18n cho tag trên card
 const SECTOR_KEYS = { industrial: 'tag_industrial_zone', livestock: 'tag_livestock' };
 const REGION_KEYS = { north: 'region_north', central: 'region_central', south: 'region_south' };
 
 // ============================================================
 // NẠP TỪ ĐIỂN vi.json / en.json NGAY LÚC BUILD (chỉ lấy các key trang này cần)
-// Tự tìm file vi.json, en.json ở bất kỳ thư mục nào trong /src
 // ============================================================
 const dictFiles = import.meta.glob('/src/**/{vi,en}.json', { eager: true, import: 'default' });
 const neededKeys = new Set([
@@ -35,86 +37,69 @@ for (const [path, json] of Object.entries(dictFiles)) {
                 <div class="w-16 h-1 bg-[#ED2424] mt-3"></div>
             </div>
 
-            <!-- FEATURED PROJECT BANNER SLIDER (Top 4 dự án biểu tượng xoay vòng) -->
+            <!-- FEATURED PROJECT BANNER SLIDER (Top 4 dự án biểu tượng xoay vòng từ projects.json) -->
             <div class="relative rounded-xl overflow-hidden shadow-2xl mb-12 bg-[#16315E] group" id="featured-slider">
                 <div class="h-[380px] sm:h-[480px] w-full overflow-hidden relative" id="featured-track-container">
                     <div id="featured-track" class="flex transition-transform duration-700 ease-in-out h-full">
                         
-                        <!-- Slide 1: Nhà máy BFF -->
-                        <div class="w-full h-full shrink-0 relative">
-                            <img src="/img/imgProjects/nha-may-kho-bff/nha-may-kho-bff-001.webp" alt="Nhà máy và Kho BFF" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
-                            <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-10 text-white flex flex-col md:flex-row md:items-end justify-between gap-6">
-                                <div>
-                                    <div class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#264ABC] mb-2" data-key="proj_featured_tag">Dự án biểu tượng — Trọng điểm 2025-2026</div>
-                                    <h2 class="text-2xl sm:text-4xl font-extrabold uppercase mb-2 tracking-wide" data-key="proj_bff_title">NHÀ MÁY VÀ KHO BFF</h2>
-                                    <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed m-0" data-key="proj_bff_desc">
-                                        KCN Tân Bình, TP.HCM | Giá trị hợp đồng: 242,5 tỷ VNĐ | Quy mô tổng thể đáp ứng không gian sản xuất và lưu trữ tiên tiến.
-                                    </p>
-                                </div>
-                                <a href="/projects/nha-may-va-kho-bff" class="inline-flex items-center justify-center gap-2 bg-[#264ABC] hover:bg-[#16315E] text-white px-6 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider transition no-underline border border-white/20 whitespace-nowrap shadow-lg">
-                                    <span data-key="btn_view_detail">XEM CHI TIẾT</span>
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                                </a>
-                            </div>
-                        </div>
+                        {featuredProjects.map((p, idx) => {
+                            // Các mô tả ngắn tùy chỉnh đi kèm phía sau cho từng dự án tiêu biểu
+                            const descViMap = {
+                                1: "Quy mô tổng thể đáp ứng không gian sản xuất và lưu trữ tiên tiến.",
+                                2: "Thi công thần tốc kết cấu thép chịu lực lớn trong 6 tháng.",
+                                3: "Hệ thống chuồng trại khép kín hàng chục hécta chuẩn sinh học.",
+                                4: "Dây chuyền công nghiệp thực phẩm tiêu chuẩn kiểm định quốc tế."
+                            };
+                            const descEnMap = {
+                                1: "Comprehensive scale meeting advanced manufacturing and storage spaces.",
+                                2: "Rapid construction of heavy load-bearing steel structures within 6 months.",
+                                3: "Closed-loop farming system spanning tens of hectares meeting biosecurity standards.",
+                                4: "Food processing industrial line meeting international inspection standards."
+                            };
 
-                        <!-- Slide 2: Nhà máy AAC Vĩnh Phúc -->
-                        <div class="w-full h-full shrink-0 relative">
-                            <img src="/img/nhaMayAacVinhPhuc001.png" alt="Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Vĩnh Phúc" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
-                            <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-10 text-white flex flex-col md:flex-row md:items-end justify-between gap-6">
-                                <div>
-                                    <div class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#264ABC] mb-2" data-key="proj_slide2_tag">Công nghệ cao — Tiêu chuẩn quốc tế</div>
-                                    <h2 class="text-2xl sm:text-4xl font-extrabold uppercase mb-2 tracking-wide" data-key="proj_slide2_title">NHÀ MÁY LINH KIỆN ĐIỆN TỬ AAC VĨNH PHÚC</h2>
-                                    <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed m-0" data-key="proj_slide2_desc">
-                                        KCN Bá Thiện, Vĩnh Phúc | Giá trị hợp đồng: 80 tỷ VNĐ | Thi công thần tốc kết cấu thép chịu lực lớn trong 6 tháng.
-                                    </p>
-                                </div>
-                                <a href="/projects/nha-may-san-xuat-linh-kien-dien-tu-aac-vinh-phuc" class="inline-flex items-center justify-center gap-2 bg-[#264ABC] hover:bg-[#16315E] text-white px-6 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider transition no-underline border border-white/20 whitespace-nowrap shadow-lg">
-                                    <span data-key="btn_view_detail">XEM CHI TIẾT</span>
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                                </a>
-                            </div>
-                        </div>
+                            const tagViMap = {
+                                1: "Dự án biểu tượng — Trọng điểm 2025-2026",
+                                2: "Công nghệ cao — Tiêu chuẩn quốc tế",
+                                3: "Hạ tầng nông nghiệp quy mô lớn",
+                                4: "Hợp tác chiến lược C.P. Group"
+                            };
+                            const tagEnMap = {
+                                1: "Iconic Project — Key 2025-2026",
+                                2: "High Technology — International Standards",
+                                3: "Large-scale Agricultural Infrastructure",
+                                4: "Strategic Partnership with C.P. Group"
+                            };
 
-                        <!-- Slide 3: Trang trại Vĩnh Tân -->
-                        <div class="w-full h-full shrink-0 relative">
-                            <img src="/img/trangTraiVinhTanBinhDuong001.png" alt="Trang Trại Chăn Nuôi Vĩnh Tân" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
-                            <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-10 text-white flex flex-col md:flex-row md:items-end justify-between gap-6">
-                                <div>
-                                    <div class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#264ABC] mb-2" data-key="proj_slide3_tag">Hạ tầng nông nghiệp quy mô lớn</div>
-                                    <h2 class="text-2xl sm:text-4xl font-extrabold uppercase mb-2 tracking-wide" data-key="proj_slide3_title">TRANG TRẠI CHĂN NUÔI VĨNH TÂN 7, 8, 9</h2>
-                                    <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed m-0" data-key="proj_slide3_desc">
-                                        Dầu Tiếng, Bình Dương | Giá trị hợp đồng: 57,3 tỷ VNĐ | Hệ thống chuồng trại khép kín hàng chục hécta chuẩn sinh học.
-                                    </p>
+                            return (
+                                <div class="w-full h-full shrink-0 relative">
+                                    <img src={p.image} alt={p.title.vi} class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                                    <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-10 text-white flex flex-col md:flex-row md:items-end justify-between gap-6">
+                                        <div>
+                                            <div class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#264ABC] mb-2 lang-text" data-vi={tagViMap[p.id]} data-en={tagEnMap[p.id]}>{tagViMap[p.id]}</div>
+                                            <h2 class="text-2xl sm:text-4xl font-extrabold uppercase mb-2 tracking-wide lang-text" data-vi={p.title.vi} data-en={p.title.en}>{p.title.vi}</h2>
+                                            <div class="flex flex-wrap items-center gap-2 mb-2">
+                                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-white/10 text-slate-200 text-xs backdrop-blur-sm border border-white/15">
+                                                    <svg class="w-3.5 h-3.5 text-[#264ABC]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                                    <span class="lang-text" data-vi={p.location.vi} data-en={p.location.en}>{p.location.vi}</span>
+                                                </span>
+                                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-[#264ABC]/80 text-white text-xs font-semibold backdrop-blur-sm">
+                                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                                    <span class="lang-text" data-vi={p.contractValue.vi} data-en={p.contractValue.en}>{p.contractValue.vi}</span>
+                                                </span>
+                                            </div>
+                                            <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed m-0 lang-text" data-vi={descViMap[p.id]} data-en={descEnMap[p.id]}>
+                                                {descViMap[p.id]}
+                                            </p>
+                                        </div>
+                                        <a href={`/projects/${p.slug}`} class="inline-flex items-center justify-center gap-2 bg-[#264ABC] hover:bg-[#16315E] text-white px-6 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider transition no-underline border border-white/20 whitespace-nowrap shadow-lg">
+                                            <span data-key="btn_view_detail">XEM CHI TIẾT</span>
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                                        </a>
+                                    </div>
                                 </div>
-                                <a href="/projects/trang-trai-chan-nuoi-vinh-tan-binh-duong" class="inline-flex items-center justify-center gap-2 bg-[#264ABC] hover:bg-[#16315E] text-white px-6 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider transition no-underline border border-white/20 whitespace-nowrap shadow-lg">
-                                    <span data-key="btn_view_detail">XEM CHI TIẾT</span>
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                                </a>
-                            </div>
-                        </div>
-
-                        <!-- Slide 4: Nhà máy giết mổ CP Bình Định -->
-                        <div class="w-full h-full shrink-0 relative">
-                            <img src="/img/nhaMayKspHaiDuong001.png" alt="Nhà Máy Giết Mổ CP Bình Định" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
-                            <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-10 text-white flex flex-col md:flex-row md:items-end justify-between gap-6">
-                                <div>
-                                    <div class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#264ABC] mb-2" data-key="proj_slide4_tag">Hợp tác chiến lược C.P. Group</div>
-                                    <h2 class="text-2xl sm:text-4xl font-extrabold uppercase mb-2 tracking-wide" data-key="proj_slide4_title">NHÀ MÁY GIẾT MỔ CP BÌNH ĐỊNH</h2>
-                                    <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed m-0" data-key="proj_slide4_desc">
-                                        An Nhơn, Bình Định | Giá trị hợp đồng: 34,6 tỷ VNĐ | Dây chuyền công nghiệp thực phẩm tiêu chuẩn kiểm định quốc tế.
-                                    </p>
-                                </div>
-                                <a href="/projects/nha-may-giet-mo-cp-binh-dinh" class="inline-flex items-center justify-center gap-2 bg-[#264ABC] hover:bg-[#16315E] text-white px-6 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider transition no-underline border border-white/20 whitespace-nowrap shadow-lg">
-                                    <span data-key="btn_view_detail">XEM CHI TIẾT</span>
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                                </a>
-                            </div>
-                        </div>
+                            );
+                        })}
 
                     </div>
                 </div>
@@ -365,10 +350,7 @@ for (const [path, json] of Object.entries(dictFiles)) {
 <!-- SCRIPT: BANNER SLIDER, LỌC, PHÂN TRANG VÀ ĐA NGÔN NGỮ -->
 <script define:vars={{ projectsData: projects, i18nDict, SECTOR_KEYS, REGION_KEYS }}>
     const ITEMS_PER_PAGE = 6;
-    const ACTIVE_CLASSES = ['font-bold', 'text-[#214080]', 'border-l-[3px]', 'border-solid', 'border-[#214080]', 'pl-3'];
-    const INACTIVE_CLASSES = ['text-[#5A6E85]'];
 
-    // Chữ tiếng Việt dự phòng khi không tìm thấy từ điển
     const FALLBACK_TEXT = {
         industrial: 'Khu công nghiệp', livestock: 'Hạ tầng chăn nuôi',
         north: 'Miền Bắc', central: 'Miền Trung', south: 'Miền Nam'
@@ -384,11 +366,6 @@ for (const [path, json] of Object.entries(dictFiles)) {
     const filterButtons = document.querySelectorAll('.filter-btn');
     const titleEl = document.getElementById('projects-page-title');
 
-    if (!Object.keys(i18nDict).length) {
-        console.warn('[projects] Không tìm thấy vi.json / en.json trong /src. Card sẽ hiển thị tiếng Việt.');
-    }
-
-    // ---------- Đa ngôn ngữ ----------
     function detectLang() {
         const text = (titleEl ? titleEl.textContent : '').trim();
         for (const [code, dict] of Object.entries(i18nDict)) {
@@ -407,14 +384,21 @@ for (const [path, json] of Object.entries(dictFiles)) {
         return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     }
 
-    // ---------- Lọc ----------
+    // Cập nhật ngôn ngữ cho các thành phần tĩnh trong Banner Slider theo lang hiện tại
+    function updateBannerLanguage(lang) {
+        document.querySelectorAll('#featured-track .lang-text').forEach(el => {
+            const translatedText = el.getAttribute(`data-${lang}`);
+            if (translatedText) {
+                el.textContent = translatedText;
+            }
+        });
+    }
+
     function getFiltered() {
         if (currentFilter === 'all') return projectsData;
-        if (currentFilter === 'featured') return projectsData.filter(p => p.featured); // Lọc các dự án trọng điểm (featured: true)
         return projectsData.filter(p => p.category === currentFilter || p.region === currentFilter);
     }
 
-    // ---------- Cuộn về đầu lưới ----------
     function getHeaderOffset() {
         const cssVar = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h'));
         if (!Number.isNaN(cssVar)) return cssVar;
@@ -428,7 +412,6 @@ for (const [path, json] of Object.entries(dictFiles)) {
         window.scrollTo({ top: Math.max(0, top), behavior: smooth ? 'smooth' : 'auto' });
     }
 
-    // ---------- Render Lưới Dự Án (Dùng slug dạng chữ cho URL) ----------
     function renderProjects() {
         const filtered = getFiltered();
         const totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
@@ -438,13 +421,11 @@ for (const [path, json] of Object.entries(dictFiles)) {
         const items = filtered.slice(start, start + ITEMS_PER_PAGE);
 
         gridEl.innerHTML = items.map(item => {
-            const title = escapeHtml(t(item.titleKey, item.title));
+            const title = escapeHtml(currentLang === 'en' ? item.title.en : item.title.vi);
             const sectorKey = SECTOR_KEYS[item.category];
             const regionKey = REGION_KEYS[item.region];
             const sectorText = escapeHtml(t(sectorKey, FALLBACK_TEXT[item.category]));
             const regionText = escapeHtml(t(regionKey, FALLBACK_TEXT[item.region]));
-            
-            // Đường dẫn chi tiết dự án dùng slug dạng chữ chuẩn SEO
             const detailUrl = `/projects/${item.slug}`;
 
             return `
@@ -453,15 +434,15 @@ for (const [path, json] of Object.entries(dictFiles)) {
                     <img src="${item.image}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='/img/slide001.webp';">
                 </div>
                 <div class="p-6 flex-1 flex flex-col justify-between">
-                    <h3 data-key="${item.titleKey}" class="text-base font-bold uppercase text-[#16315E] mb-3 line-clamp-2 overflow-hidden text-ellipsis group-hover:text-[#214080] transition" title="${title}">
+                    <h3 class="text-base font-bold uppercase text-[#16315E] mb-3 line-clamp-2 overflow-hidden text-ellipsis group-hover:text-[#214080] transition" title="${title}">
                         ${title}
                     </h3>
                     <div class="flex flex-wrap gap-2 pt-3 border-t border-gray-100">
                         <span class="inline-flex items-center gap-1 px-2.5 py-1 bg-[#FAF9F9] border border-[#E6EAF2] text-[11px] font-semibold text-[#214080]">
-                            <span data-key="${sectorKey}">${sectorText}</span>
+                            <span>${sectorText}</span>
                         </span>
                         <span class="inline-flex items-center gap-1 px-2.5 py-1 bg-[#FAF9F9] border border-[#E6EAF2] text-[11px] font-semibold text-[#214080]">
-                            <span data-key="${regionKey}">${regionText}</span>
+                            <span>${regionText}</span>
                         </span>
                     </div>
                 </div>
@@ -485,7 +466,6 @@ for (const [path, json] of Object.entries(dictFiles)) {
         paginationEl.innerHTML = html;
     }
 
-    // ---------- Phân trang ----------
     paginationEl.addEventListener('click', (e) => {
         const btn = e.target.closest('.page-btn');
         if (!btn) return;
@@ -498,7 +478,6 @@ for (const [path, json] of Object.entries(dictFiles)) {
         requestAnimationFrame(() => scrollToGridTop(true));
     });
 
-    // ---------- Bộ lọc & Trạng thái Active/Inactive ----------
     filterButtons.forEach(btn => {
         btn.addEventListener('click', (e) => {
             const clickedBtn = e.currentTarget;
@@ -534,18 +513,19 @@ for (const [path, json] of Object.entries(dictFiles)) {
         });
     });
 
-    // ---------- Theo dõi đổi ngôn ngữ ----------
     if (titleEl) {
         new MutationObserver(() => {
             const lang = detectLang();
             if (lang !== currentLang) {
                 currentLang = lang;
+                updateBannerLanguage(currentLang);
                 renderProjects();
             }
         }).observe(titleEl, { childList: true, characterData: true, subtree: true });
     }
 
     currentLang = detectLang();
+    updateBannerLanguage(currentLang);
     renderProjects();
 
     // ---------- 1. Slider Banner Top 4 Dự Án Trọng Điểm ----------
@@ -583,7 +563,7 @@ for (const [path, json] of Object.entries(dictFiles)) {
             stopBannerAuto();
             bannerTimer = setInterval(() => {
                 goToBannerSlide(currentSlide + 1);
-            }, 4000); // Chuyển đổi mỗi 6 giây
+            }, 6000);
         }
 
         function stopBannerAuto() {
@@ -600,83 +580,10 @@ for (const [path, json] of Object.entries(dictFiles)) {
             startBannerAuto();
         });
 
-        // Tạm dừng khi rê chuột vào banner
         const featuredSliderWrapper = document.getElementById('featured-slider');
         featuredSliderWrapper?.addEventListener('mouseenter', stopBannerAuto);
         featuredSliderWrapper?.addEventListener('mouseleave', startBannerAuto);
 
         startBannerAuto();
-    }
-
-    // ---------- 2. Slider Khách Hàng Tự Động Chạy (Phải -> Trái) ----------
-    const testimonialWrapper = document.getElementById('testimonial-slider-wrapper');
-    const testimonialTrack = document.getElementById('testimonial-track');
-    const prevTestimonialBtn = document.getElementById('testimonial-prev');
-    const nextTestimonialBtn = document.getElementById('testimonial-next');
-    const dotsContainer = document.getElementById('testimonial-dots');
-
-    if (testimonialTrack && testimonialTrack.children.length > 0) {
-        const totalSlides = testimonialTrack.children.length;
-        let slideIndex = 0;
-        let autoSlideTimer = null;
-
-        if (dotsContainer) {
-            dotsContainer.innerHTML = Array.from({ length: totalSlides }, (_, idx) =>
-                `<button type="button" data-slide="${idx}" aria-label="Slide ${idx + 1}" class="testimonial-dot h-2 rounded-full transition-all duration-300 cursor-pointer ${idx === 0 ? 'w-6 bg-[#214080]' : 'w-2 bg-gray-300 hover:bg-gray-400'}"></button>`
-            ).join('');
-        }
-
-        function updateTestimonialSlider(index) {
-            slideIndex = (index + totalSlides) % totalSlides;
-            testimonialTrack.style.transform = `translateX(-${slideIndex * 100}%)`;
-
-            if (dotsContainer) {
-                dotsContainer.querySelectorAll('.testimonial-dot').forEach((dot, idx) => {
-                    if (idx === slideIndex) {
-                        dot.classList.remove('w-2', 'bg-gray-300');
-                        dot.classList.add('w-6', 'bg-[#214080]');
-                    } else {
-                        dot.classList.remove('w-6', 'bg-[#214080]');
-                        dot.classList.add('w-2', 'bg-gray-300');
-                    }
-                });
-            }
-        }
-
-        function startAutoSlide() {
-            stopAutoSlide();
-            autoSlideTimer = setInterval(() => {
-                updateTestimonialSlider(slideIndex + 1);
-            }, 6000);
-        }
-
-        function stopAutoSlide() {
-            if (autoSlideTimer) {
-                clearInterval(autoSlideTimer);
-                autoSlideTimer = null;
-            }
-        }
-
-        prevTestimonialBtn?.addEventListener('click', () => {
-            updateTestimonialSlider(slideIndex - 1);
-            startAutoSlide();
-        });
-
-        nextTestimonialBtn?.addEventListener('click', () => {
-            updateTestimonialSlider(slideIndex + 1);
-            startAutoSlide();
-        });
-
-        dotsContainer?.addEventListener('click', (e) => {
-            const dot = e.target.closest('.testimonial-dot');
-            if (!dot) return;
-            updateTestimonialSlider(parseInt(dot.dataset.slide, 10));
-            startAutoSlide();
-        });
-
-        testimonialWrapper?.addEventListener('mouseenter', stopAutoSlide);
-        testimonialWrapper?.addEventListener('mouseleave', startAutoSlide);
-
-        startAutoSlide();
     }
 </script>

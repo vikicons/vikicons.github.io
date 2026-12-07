@@ -11,15 +11,54 @@ export async function getStaticPaths() {
 
 const { project } = Astro.props;
 
+const localized = (value, lang = 'vi', fallback = '') => {
+    if (value && typeof value === 'object' && !Array.isArray(value)) {
+        return value[lang] || value.vi || fallback;
+    }
+
+    return value || fallback;
+};
+
 const relatedProjects = projectsData
     .filter((p) => p.slug !== project.slug)
     .slice(0, 3);
 
-const sectorNames = { industrial: 'Khu công nghiệp & Nhà xưởng', livestock: 'Hạ tầng chăn nuôi công nghệ cao' };
-const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Miền Nam' };
+const sectorNames = {
+    industrial: {
+        vi: 'Khu công nghiệp & Nhà xưởng',
+        en: 'Industrial Parks & Factories'
+    },
+    livestock: {
+        vi: 'Hạ tầng chăn nuôi công nghệ cao',
+        en: 'High-Tech Livestock Infrastructure'
+    }
+};
+
+const regionNames = {
+    north: {
+        vi: 'Miền Bắc',
+        en: 'Northern Vietnam'
+    },
+    central: {
+        vi: 'Miền Trung',
+        en: 'Central Vietnam'
+    },
+    south: {
+        vi: 'Miền Nam',
+        en: 'Southern Vietnam'
+    }
+};
 ---
 
-<Layout title={`${project.title} | VIKIcons - Tổng Thầu Xây Dựng Uy Tín`}>
+<Layout title={`${localized(project.title, 'vi', 'Dự án')} | VIKIcons - Tổng Thầu Xây Dựng Uy Tín`}>
+    <!-- DỮ LIỆU TIÊU ĐỀ TRANG SONG NGỮ -->
+    <span
+        id="project-page-title"
+        class="hidden"
+        data-vi={`${localized(project.title, 'vi', 'Dự án')} | VIKIcons - Tổng Thầu Xây Dựng Uy Tín`}
+        data-en={`${localized(project.title, 'en', 'Project')} | VIKIcons - Trusted Construction Contractor`}
+    ></span>
+    
     <main class="bg-[#F8FAFC] min-h-screen py-10 w-full">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
             
@@ -29,7 +68,14 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
                 <span>/</span>
                 <a href="/projects" class="hover:text-[#214080] transition" data-key="proj_detail_all">Tất cả dự án</a>
                 <span>/</span>
-                <span class="text-[#16315E] font-semibold truncate">{project.title}</span>
+                <span
+                    class="text-[#16315E] font-semibold truncate"
+                    data-project-translation="true"
+                    data-vi={localized(project.title, 'vi', 'Dự án')}
+                    data-en={localized(project.title, 'en', 'Project')}
+                >
+                    {localized(project.title, 'vi', 'Dự án')}
+                </span>
             </nav>
 
             <!-- NÚT QUAY LẠI -->
@@ -47,69 +93,170 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
                 <div class="lg:col-span-8 space-y-8 w-full min-w-0">
                     
                     <div class="bg-white rounded-2xl p-6 sm:p-8 border border-[#E6EAF2] shadow-sm space-y-6 w-full">
+                        
+                        <!-- THÔNG TIN LĨNH VỰC VÀ VÙNG ĐỊA LÝ -->
                         <div class="flex flex-wrap items-center gap-3">
+
+                            <!-- LĨNH VỰC -->
                             <span class="px-3.5 py-1.5 bg-[#214080]/10 text-[#214080] text-xs font-bold uppercase tracking-wider rounded-full">
-                                {sectorNames[project.category] || 'Dự án công nghiệp'}
+                                <span
+                                    data-project-translation="true"
+                                    data-vi={localized(sectorNames[project.category], 'vi', 'Dự án công nghiệp')}
+                                    data-en={localized(sectorNames[project.category], 'en', 'Industrial Project')}
+                                >
+                                    {localized(sectorNames[project.category], 'vi', 'Dự án công nghiệp')}
+                                </span>
                             </span>
+
+                            <!-- VÙNG ĐỊA LÝ -->
                             <span class="px-3.5 py-1.5 bg-slate-100 text-[#5A6E85] text-xs font-semibold rounded-full flex items-center gap-1.5">
-                                <svg class="w-4 h-4 text-[#5FD1C1]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
-                                {regionNames[project.region]}
+
+                                <svg
+                                    class="w-4 h-4 text-[#5FD1C1] shrink-0"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                                    />
+                                </svg>
+
+                                <span
+                                    data-project-translation="true"
+                                    data-vi={localized(regionNames[project.region], 'vi', 'Đang cập nhật')}
+                                    data-en={localized(regionNames[project.region], 'en', 'Updating')}
+                                >
+                                    {localized(regionNames[project.region], 'vi', 'Đang cập nhật')}
+                                </span>
+
                             </span>
+
                         </div>
 
+
                         <div>
-                            <h1 data-key={project.titleKey} class="text-2xl sm:text-3xl lg:text-4xl font-extrabold uppercase text-[#16315E] leading-tight break-words">
-                                {project.title}
+                            <h1
+                                class="text-2xl sm:text-3xl lg:text-4xl font-extrabold uppercase text-[#16315E] leading-tight break-words dynamic-multilingual-text"
+                                data-project-translation="true"
+                                data-vi={localized(project.title, 'vi', 'Dự án')}
+                                data-en={localized(project.title, 'en', 'Project')}
+                            >
+                                {localized(project.title, 'vi', 'Dự án')}
                             </h1>
                         </div>
 
+                        
                         <!-- BẢNG THÔNG SỐ -->
                         <div class="border border-[#E6EAF2] rounded-xl overflow-hidden shadow-sm bg-white">
                             <table class="w-full text-left border-collapse">
                                 <tbody>
+                                    <!-- ĐỊA ĐIỂM -->
                                     <tr class="border-b border-gray-100 hover:bg-slate-50 transition">
-                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9] w-1/3" data-key="proj_detail_location">
+                                        <td
+                                            class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9] w-1/3"
+                                            data-key="proj_detail_location"
+                                        >
                                             Địa điểm
                                         </td>
                                         <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm text-[#5A6E85]">
-                                            <div class="font-semibold text-[#16315E]">{project.location || 'Đang cập nhật'}</div>
+                                            <div
+                                                class="font-semibold text-[#16315E] dynamic-multilingual-text"
+                                                data-project-translation="true"
+                                                data-vi={localized(project.location, 'vi', 'Đang cập nhật')}
+                                                data-en={localized(project.location, 'en', 'Updating')}
+                                            >
+                                                {localized(project.location, 'vi', 'Đang cập nhật')}
+                                            </div>
                                         </td>
                                     </tr>
+
+                                    <!-- CHỦ ĐẦU TƯ -->
                                     <tr class="border-b border-gray-100 hover:bg-slate-50 transition">
-                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]" data-key="proj_detail_owner">
+                                        <td
+                                            class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]"
+                                            data-key="proj_detail_owner"
+                                        >
                                             Chủ đầu tư
                                         </td>
                                         <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-semibold text-[#16315E]">
-                                            {project.owner || 'Tập đoàn & Đối tác chiến lược'}
+                                            <span
+                                                class="dynamic-multilingual-text"
+                                                data-project-translation="true"
+                                                data-vi={localized(project.owner, 'vi', 'Đang cập nhật')}
+                                                data-en={localized(project.owner, 'en', 'Updating')}
+                                            >
+                                                {localized(project.owner, 'vi', 'Đang cập nhật')}
+                                            </span>
                                         </td>
                                     </tr>
+
+                                    <!-- GIÁ TRỊ HỢP ĐỒNG -->
                                     <tr class="border-b border-gray-100 hover:bg-slate-50 transition">
-                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]" data-key="proj_detail_value">
+                                        <td
+                                            class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]"
+                                            data-key="proj_detail_value"
+                                        >
                                             Giá trị hợp đồng
                                         </td>
                                         <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-extrabold text-[#214080]">
-                                            {project.contractValue || 'Thỏa thuận bảo mật'}
+                                            <span
+                                                class="dynamic-multilingual-text"
+                                                data-project-translation="true"
+                                                data-vi={localized(project.contractValue, 'vi', 'Thỏa thuận bảo mật')}
+                                                data-en={localized(project.contractValue, 'en', 'Confidential')}
+                                            >
+                                                {localized(project.contractValue, 'vi', 'Thỏa thuận bảo mật')}
+                                            </span>
                                         </td>
                                     </tr>
+
+                                    <!-- KHỞI CÔNG -->
                                     <tr class="border-b border-gray-100 hover:bg-slate-50 transition">
-                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]" data-key="proj_detail_commence">
+                                        <td
+                                            class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]"
+                                            data-key="proj_detail_commence"
+                                        >
                                             Khởi công
                                         </td>
                                         <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-semibold text-[#16315E]">
-                                            {project.commencement || '2025 - 2026'}
+                                            <span
+                                                class="dynamic-multilingual-text"
+                                                data-project-translation="true"
+                                                data-vi={localized(project.commencement, 'vi', 'Đang cập nhật')}
+                                                data-en={localized(project.commencement, 'en', 'Updating')}
+                                            >
+                                                {localized(project.commencement, 'vi', 'Đang cập nhật')}
+                                            </span>
                                         </td>
                                     </tr>
+
+                                    <!-- THỜI GIAN THI CÔNG -->
                                     <tr class="hover:bg-slate-50 transition">
-                                        <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]" data-key="proj_detail_duration">
+                                        <td
+                                            class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-bold text-[#16315E] bg-[#FAF9F9]"
+                                            data-key="proj_detail_duration"
+                                        >
                                             Thời gian thi công
                                         </td>
                                         <td class="py-3.5 px-4 sm:px-6 text-xs sm:text-sm font-semibold text-[#16315E]">
-                                            {project.duration || 'Đúng tiến độ cam kết'}
+                                            <span
+                                                class="dynamic-multilingual-text"
+                                                data-project-translation="true"
+                                                data-vi={localized(project.duration, 'vi', 'Đúng tiến độ cam kết')}
+                                                data-en={localized(project.duration, 'en', 'As committed')}
+                                            >
+                                                {localized(project.duration, 'vi', 'Đúng tiến độ cam kết')}
+                                            </span>
                                         </td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
+
 
                         <!-- ẢNH ĐẠI DIỆN CHỈ PHÓNG TO ĐỘC LẬP -->
                         <div class="rounded-xl overflow-hidden shadow-md w-full h-[320px] sm:h-[450px] bg-slate-100 relative group cursor-pointer">
@@ -121,29 +268,49 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
                         </div>
                     </div>
 
-                    <!-- MÔ TẢ CHI TIẾT -->
+                    <!-- MÔ TẢ CHI TIẾT DỰ ÁN (ĐỘNG 100% TỪ JSON) -->
                     <div class="bg-white rounded-2xl p-6 sm:p-8 border border-[#E6EAF2] shadow-sm space-y-6 text-[#5A6E85] leading-relaxed text-justify w-full">
+                        
+                        <!-- 1. Tổng quan quy mô dự án -->
                         <h2 class="text-xl font-bold uppercase text-[#16315E] border-l-4 border-[#214080] pl-4" data-key="proj_detail_overview">
-                            Tổng quan quy mô & Giải pháp tổng thầu EPC
+                            Tổng quan quy mô dự án
                         </h2>
-                        <p class="m-0">
-                            Công trình <strong class="text-[#16315E]">{project.title}</strong> <span data-key="proj_detail_desc_1">được chủ đầu tư tín nhiệm giao phó cho VIKIcons đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói. Với bề dày kinh nghiệm trong lĩnh vực hạ tầng công nghiệp quy mô lớn, đội ngũ kỹ sư VIKI đã áp dụng các biện pháp thi công tối ưu, kiểm soát nghiêm ngặt từ khâu xử lý nền móng, kết cấu thép nhịp lớn đến hoàn thiện hệ thống cơ điện (M&E) tự động hóa.</span>
-                        </p>
-                        <p class="m-0" data-key="proj_detail_desc_2">
-                            Dự án không chỉ đáp ứng trọn vẹn các tiêu chuẩn quốc tế về an toàn lao động, phòng cháy chữa cháy mà còn tối ưu hóa không gian vận hành, giúp chủ đầu tư tiết kiệm chi phí bảo trì dài hạn và đưa nhà máy đi vào hoạt động vượt tiến độ cam kết.
+                        <p
+                            class="m-0 text-base sm:text-lg text-[#16315E] leading-relaxed dynamic-multilingual-text"
+                            data-project-translation="true"
+                            data-vi={project.overview?.vi || `Công trình <strong>${project.title}</strong> do <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói tại ${project.location}, đáp ứng các tiêu chuẩn kỹ thuật khắt khe nhất của chủ đầu tư.`}
+                            data-en={project.overview?.en || `The <strong>${project.title}</strong> project is undertaken by <strong>VIKIcons</strong> as the general contractor for design and build at ${project.location}, meeting the owner's highest technical standards.`}
+                            set:html={project.overview?.vi || `Công trình <strong>${project.title}</strong> do <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói tại ${project.location}, đáp ứng các tiêu chuẩn kỹ thuật khắt khe nhất của chủ đầu tư.`}
+                        >
                         </p>
 
-                        <div class="bg-[#214080]/5 p-5 sm:p-6 rounded-xl border-l-4 border-[#5FD1C1] text-sm sm:text-base text-[#16315E] italic font-medium" data-key="proj_detail_quote">
-                            "Lấy uy tín làm nền tảng và chất lượng công trình làm thước đo, VIKI tự hào là người đồng hành tin cậy kiến tạo nên các khu công nghiệp và hạ tầng quy mô hàng trăm tỷ đồng trên khắp cả nước."
+                        <!-- 2. Giá trị mang lại cho cộng đồng & doanh nghiệp (Lấy từ PDF Hồ sơ năng lực) -->
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] pt-4 border-t border-gray-100" data-key="proj_detail_community_title">
+                            Hiệu quả đầu tư và phát triển
+                        </h3>
+                        <div
+                            class="bg-slate-50 p-5 sm:p-6 rounded-xl border-l-4 border-[#214080] text-sm sm:text-base text-[#5A6E85] leading-relaxed dynamic-multilingual-text"
+                            data-project-translation="true"
+                            data-vi={project.communityValue?.vi || `Dự án ${project.title} góp phần gia tăng không gian hạ tầng công nghiệp hiện đại, tối ưu hóa năng lực vận hành và lưu trữ, đồng thời đóng góp tích cực vào sự phát triển hạ tầng kinh tế kỹ thuật chung tại khu vực dự án tọa lạc.`}
+                            data-en={project.communityValue?.en || `The ${project.title} project contributes to modern industrial infrastructure, optimizes operational and storage capacity, and supports the development of technical and economic infrastructure in the surrounding area.`}
+                            set:html={project.communityValue?.vi || `Dự án ${project.title} góp phần gia tăng không gian hạ tầng công nghiệp hiện đại, tối ưu hóa năng lực vận hành và lưu trữ, đồng thời đóng góp tích cực vào sự phát triển hạ tầng kinh tế kỹ thuật chung tại khu vực dự án tọa lạc.`}
+                        >
+                        </div>
+
+                        <!-- 3. Quote định hướng thương hiệu (Tùy biến riêng từng dự án, hỗ trợ song ngữ động) -->
+                        <div
+                            class="bg-[#214080]/5 p-5 sm:p-6 rounded-xl border-l-4 border-[#5FD1C1] text-sm sm:text-base text-[#16315E] italic font-medium dynamic-multilingual-text"
+                            data-project-translation="true"
+                            data-vi={project.customQuote?.vi || "Lấy uy tín làm nền tảng và chất lượng công trình làm thước đo, VIKIcons tự hào là người đồng hành tin cậy kiến tạo nên các công trình hạ tầng chất lượng cao."}
+                            data-en={project.customQuote?.en || "With trust as our foundation and construction quality as our benchmark, VIKIcons is proud to be a trusted partner in developing high-quality infrastructure projects."}
+                            set:html={project.customQuote?.vi || "Lấy uy tín làm nền tảng và chất lượng công trình làm thước đo, VIKIcons tự hào là người đồng hành tin cậy kiến tạo nên các công trình hạ tầng chất lượng cao."}
+                        >
                         </div>
 
                         <!-- THƯ VIỆN HÌNH ẢNH THỰC TẾ: Responsive (Slider ngang trên Mobile & Grid 2 cột trên Desktop) -->
                         <h3 class="text-lg font-bold uppercase text-[#16315E] pt-4 border-t border-gray-100" data-key="proj_detail_gallery_title">
                             Thư viện hình ảnh thực tế thi công tại công trường
                         </h3>
-                        <p class="text-xs sm:text-sm text-[#5A6E85] -mt-2" data-key="proj_detail_gallery_desc">
-                            Hình ảnh ghi nhận thực tế từ các giai đoạn ép cọc, lắp dựng kết cấu thép và hoàn thiện mặt bằng. Click vào ảnh để xem chi tiết kích thước lớn.
-                        </p>
 
                         {project.gallery && project.gallery.length > 0 ? (
                             <div class="relative w-full pt-2 group/slider">
@@ -213,17 +380,50 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
                             <span data-key="proj_sidebar_mgmt">Thông tin điều hành</span>
                         </h3>
                         <ul class="space-y-3 text-xs sm:text-sm">
+                            <!-- LĨNH VỰC CHÍNH -->
                             <li class="flex justify-between items-center pb-2 border-b border-gray-50">
-                                <span class="text-[#5A6E85]" data-key="proj_sidebar_sector">Lĩnh vực chính:</span>
-                                <span class="font-bold text-[#16315E]">{sectorNames[project.category]}</span>
+                                <span class="text-[#5A6E85]" data-key="proj_sidebar_sector">
+                                    Lĩnh vực chính:
+                                </span>
+
+                                <span
+                                    class="font-bold text-[#16315E] text-right ml-3 dynamic-multilingual-text"
+                                    data-project-translation="true"
+                                    data-vi={localized(sectorNames[project.category], 'vi', 'Dự án')}
+                                    data-en={localized(sectorNames[project.category], 'en', 'Project')}
+                                >
+                                    {localized(sectorNames[project.category], 'vi', 'Dự án')}
+                                </span>
                             </li>
+
+                            <!-- VÙNG ĐỊA LÝ -->
                             <li class="flex justify-between items-center pb-2 border-b border-gray-50">
-                                <span class="text-[#5A6E85]" data-key="proj_sidebar_region">Vùng địa lý:</span>
-                                <span class="font-bold text-[#16315E]">{regionNames[project.region]}</span>
+                                <span class="text-[#5A6E85]" data-key="proj_sidebar_region">
+                                    Vùng địa lý:
+                                </span>
+
+                                <span
+                                    class="font-bold text-[#16315E] text-right ml-3 dynamic-multilingual-text"
+                                    data-project-translation="true"
+                                    data-vi={localized(regionNames[project.region], 'vi', 'Đang cập nhật')}
+                                    data-en={localized(regionNames[project.region], 'en', 'Updating')}
+                                >
+                                    {localized(regionNames[project.region], 'vi', 'Đang cập nhật')}
+                                </span>
                             </li>
+
+                            <!-- VAI TRÒ TỔNG THẦU -->
                             <li class="flex justify-between items-center pb-2 border-b border-gray-50">
-                                <span class="text-[#5A6E85]" data-key="proj_sidebar_role">Vai trò tổng thầu:</span>
-                                <span class="font-bold text-[#214080]" data-key="proj_sidebar_role_val">Thiết kế & Thi công (EPC)</span>
+                                <span class="text-[#5A6E85]" data-key="proj_sidebar_role">
+                                    Vai trò tổng thầu:
+                                </span>
+
+                                <span
+                                    class="font-bold text-[#214080] text-right ml-3"
+                                    data-key="proj_sidebar_role_val"
+                                >
+                                    Thiết kế & Thi công (EPC)
+                                </span>
                             </li>
                             <li class="flex justify-between items-center">
                                 <span class="text-[#5A6E85]" data-key="proj_sidebar_status">Tiến độ dự án:</span>
@@ -246,26 +446,58 @@ const regionNames = { north: 'Miền Bắc', central: 'Miền Trung', south: 'Mi
 
                     <!-- DANH MỤC DỰ ÁN LIÊN QUAN -->
                     <div class="bg-white rounded-2xl p-6 border border-[#E6EAF2] shadow-sm space-y-4 w-full">
-                        <h3 class="text-sm font-bold uppercase text-[#16315E] border-b pb-3 border-gray-100" data-key="proj_sidebar_related">
+
+                        <h3
+                            class="text-sm font-bold uppercase text-[#16315E] border-b pb-3 border-gray-100"
+                            data-key="proj_sidebar_related"
+                        >
                             Dự án tiêu biểu khác
                         </h3>
+
                         <div class="space-y-4">
                             {relatedProjects.map((item) => (
-                                <a href={`/projects/${item.slug}`} class="flex items-center gap-3.5 group no-underline p-2 rounded-xl hover:bg-slate-50 transition">
+                                <a
+                                    href={`/projects/${item.slug}`}
+                                    class="flex items-center gap-3.5 group no-underline p-2 rounded-xl hover:bg-slate-50 transition"
+                                >
+                                    <!-- ẢNH DỰ ÁN -->
                                     <div class="w-16 h-16 rounded-lg overflow-hidden bg-slate-100 shrink-0 border border-gray-100">
-                                        <img src={item.image} alt={item.title} class="w-full h-full object-cover group-hover:scale-110 transition duration-300" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
+                                        <img
+                                            src={item.image}
+                                            alt={localized(item.title, 'vi', 'Dự án')}
+                                            class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+                                            onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                                        />
                                     </div>
+
+                                    <!-- THÔNG TIN DỰ ÁN -->
                                     <div class="flex-1 min-w-0">
-                                        <h4 class="text-xs font-bold text-[#16315E] group-hover:text-[#214080] transition line-clamp-2 uppercase m-0 leading-snug">
-                                            {item.title}
+
+                                        <!-- TÊN DỰ ÁN -->
+                                        <h4
+                                            class="text-[13px] font-bold text-[#16315E] group-hover:text-[#214080] transition line-clamp-2 uppercase m-0 leading-snug dynamic-multilingual-text"
+                                            data-project-translation="true"
+                                            data-vi={localized(item.title, 'vi', 'Dự án')}
+                                            data-en={localized(item.title, 'en', 'Project')}
+                                        >
+                                            {localized(item.title, 'vi', 'Dự án')}
                                         </h4>
-                                        <div class="text-[11px] font-semibold text-[#214080] mt-1">{item.contractValue || 'Hợp đồng trọng điểm'}</div>
+
+                                        <!-- GIÁ TRỊ HỢP ĐỒNG -->
+                                        <div
+                                            class="text-xs font-semibold text-[#214080] mt-1 dynamic-multilingual-text"
+                                            data-project-translation="true"
+                                            data-vi={localized(item.contractValue, 'vi', 'Hợp đồng trọng điểm')}
+                                            data-en={localized(item.contractValue, 'en', 'Key contract')}
+                                        >
+                                            {localized(item.contractValue, 'vi', 'Hợp đồng trọng điểm')}
+                                        </div>
+
                                     </div>
                                 </a>
                             ))}
                         </div>
                     </div>
-
                 </div>
 
             </div>

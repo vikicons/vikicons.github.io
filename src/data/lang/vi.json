@@ -48,7 +48,7 @@
   "region_south": "Miền Nam",
   "proj_ksp_title": "Nhà Máy KSP Việt Nam Chi Nhánh Hải Dương",
   "proj_aac_vp_title": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC - Vĩnh Phúc",
-  "proj_aac_bg_title": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC - Bắc Giang (Giai đoạn II)",
+  "proj_aac_bg_title": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC - Bắc Giang (Giai đoạn I)",
   "proj_vinhtan_title": "Dự án Trang Trại Chăn Nuôi Vĩnh Tân 7, 8, 9 Bình Dương",
   "tag_industrial_zone": "Khu công nghiệp",
   "tag_agri_infrastructure": "Hạ tầng nông nghiệp",
@@ -111,7 +111,7 @@
   "proj_detail_commence": "Khởi công",
   "proj_detail_duration": "Thời gian thi công",
   "proj_detail_lightbox": "Phóng to ảnh phối cảnh",
-  "proj_detail_overview": "Tổng quan quy mô & Giải pháp tổng thầu EPC",
+  "proj_detail_overview": "Tổng quan quy mô",
   "proj_detail_desc_1": "được chủ đầu tư tín nhiệm giao phó cho VIKIcons đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói. Với bề dày kinh nghiệm trong lĩnh vực hạ tầng công nghiệp quy mô lớn, đội ngũ kỹ sư VIKI đã áp dụng các biện pháp thi công tối ưu, kiểm soát nghiêm ngặt từ khâu xử lý nền móng, kết cấu thép nhịp lớn đến hoàn thiện hệ thống cơ điện (M&E) tự động hóa.",
   "proj_detail_desc_2": "Dự án không chỉ đáp ứng trọn vẹn các tiêu chuẩn quốc tế về an toàn lao động, phòng cháy chữa cháy mà còn tối ưu hóa không gian vận hành, giúp chủ đầu tư tiết kiệm chi phí bảo trì dài hạn và đưa nhà máy đi vào hoạt động vượt tiến độ cam kết.",
   "proj_detail_quote": "Lấy uy tín làm nền tảng và chất lượng công trình làm thước đo, VIKI tự hào là người đồng hành tin cậy kiến tạo nên các khu công nghiệp và hạ tầng quy mô hàng trăm tỷ đồng trên khắp cả nước.",
@@ -483,5 +483,6 @@
   "gas_product_1": "Xăng E10 RON 95-III",
   "gas_product_2": "Xăng E5 RON 92-II",
   "gas_product_3": "Dầu DO 0,05S-II",
-  "gas_product_4": "Dầu DO 0,001S-V"
+  "gas_product_4": "Dầu DO 0,001S-V",
+  "proj_detail_community_title": "Hiệu quả đầu tư và phát triển"
 }
