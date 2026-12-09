@@ -1,0 +1,457 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const pageTitle = "Điều Khoản Bảo Mật Thông Tin | Công Ty Cổ Phần Xây Dựng VIKI";
+const pageDescription =
+  "Chính sách và điều khoản bảo mật thông tin cá nhân, hồ sơ dự án, bản vẽ kỹ thuật và dữ liệu truy cập của Công ty Cổ phần Xây dựng VIKI (VIKIcons).";
+const canonicalUrl = "https://vikicons.com/privacy";
+const lastUpdated = "09/12/2026";
+
+const sections = [
+  { id: "sec-1", num: "01", key: "privacy_toc_1", title: "Phạm vi thông tin thu thập" },
+  { id: "sec-2", num: "02", key: "privacy_toc_2", title: "Mục đích sử dụng thông tin" },
+  { id: "sec-3", num: "03", key: "privacy_toc_3", title: "Bảo mật dữ liệu & bản vẽ dự án" },
+  { id: "sec-4", num: "04", key: "privacy_toc_4", title: "Chia sẻ thông tin với bên thứ ba" },
+  { id: "sec-5", num: "05", key: "privacy_toc_5", title: "Quyền sở hữu trí tuệ" },
+  { id: "sec-6", num: "06", key: "privacy_toc_6", title: "Thời gian lưu trữ thông tin" },
+  { id: "sec-7", num: "07", key: "privacy_toc_7", title: "Quyền và nghĩa vụ của Khách hàng" },
+  { id: "sec-8", num: "08", key: "privacy_toc_8", title: "Cookie & liên kết bên thứ ba" },
+  { id: "sec-9", num: "09", key: "privacy_toc_9", title: "Thông tin liên hệ bảo mật" },
+  { id: "sec-10", num: "10", key: "privacy_toc_10", title: "Sửa đổi và cập nhật điều khoản" },
+  { id: "sec-11", num: "11", key: "privacy_toc_11", title: "Phạm vi áp dụng & hợp đồng dự án" },
+];
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: pageTitle,
+  description: pageDescription,
+  url: canonicalUrl,
+  inLanguage: "vi-VN",
+  isPartOf: {
+    "@type": "WebSite",
+    name: "VIKI Construction Corporation",
+    url: "https://vikicons.com",
+  },
+  about: {
+    "@type": "Organization",
+    name: "Công Ty Cổ Phần Xây Dựng VIKI",
+    alternateName: "VIKI Construction Joint Stock Company",
+    url: "https://vikicons.com",
+    email: "viki.construction.co@gmail.com",
+    telephone: "+84814667501",
+    taxID: "0316297300",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Tầng 3 - Tòa nhà Văn Oanh - Số 54 Phan Đăng Lưu, phường Đức Nhuận",
+      addressLocality: "Thành phố Hồ Chí Minh",
+      addressCountry: "VN",
+    },
+  },
+};
+---
+
+<Layout title={pageTitle} description={pageDescription}>
+  <Fragment slot="head">
+    <link rel="canonical" href={canonicalUrl} />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
+  </Fragment>
+
+  <!-- Hero / Header trang chính sách -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#16315E] via-[#1A396E] to-[#102447] text-white py-12 md:py-16 border-b-4 border-[#214080]">
+    <!-- Họa tiết lưới kỹ thuật mờ chuẩn ngành xây dựng -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 opacity-[0.06]"
+      style="background-image: linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px); background-size: 36px 36px;"
+    ></div>
+
+    <div class="relative container mx-auto px-4 max-w-6xl">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="text-xs sm:text-sm text-slate-300 mb-6 flex flex-wrap items-center gap-2">
+        <a href="/" class="hover:text-white underline-offset-4 hover:underline transition" data-key="nav_home">
+          Trang chủ
+        </a>
+        <span class="text-slate-400">/</span>
+        <span class="text-white font-semibold" data-key="footer_privacy">Điều khoản bảo mật</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+        <!-- Cột trái: Tiêu đề SEO & mô tả ngắn gọn -->
+        <div class="lg:col-span-8 space-y-4">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-md bg-white/10 border border-white/15 text-[11px] sm:text-xs font-semibold tracking-wide text-sky-200">
+            <span class="uppercase" data-key="privacy_badge">Chính sách &amp; Tuân thủ dữ liệu</span>
+            <span class="text-white/40">|</span>
+            <span data-key="privacy_updated">Cập nhật: {lastUpdated}</span>
+          </div>
+
+          <h1 class="text-2xl sm:text-4xl md:text-[42px] font-extrabold tracking-tight leading-[1.2] text-white m-0" data-key="privacy_h1">
+            Điều Khoản Bảo Mật Thông Tin
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed m-0 max-w-3xl" data-key="privacy_hero_desc">
+            Quy định của <strong>Công ty Cổ phần Xây dựng VIKI</strong> về việc thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân, hồ sơ dự án và bản vẽ kỹ thuật trên website <strong class="text-white">vikicons.com</strong>.
+          </p>
+        </div>
+
+        <!-- Cột phải: Thẻ tóm tắt pháp nhân gọn gàng -->
+        <div class="lg:col-span-4">
+          <div class="rounded-xl bg-white/[0.07] backdrop-blur-xs border border-white/15 p-4 sm:p-5 space-y-2.5 text-xs sm:text-sm">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-sky-200" data-key="privacy_entity_label">
+              Đơn vị áp dụng
+            </div>
+            <div class="font-bold text-white text-sm sm:text-base leading-snug" data-key="privacy_company_name">
+              Công ty Cổ phần Xây dựng VIKI
+            </div>
+            <div class="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
+              <span>MST: <strong class="text-white font-semibold">0316297300</strong></span>
+              <span>Domain: <strong class="text-white font-semibold">vikicons.com</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nội dung chính + Mục lục điều hướng -->
+  <section class="py-12 md:py-16 bg-[#FAF9F9]">
+    <div class="container mx-auto px-4 max-w-6xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Mục lục bên trái trên desktop -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-32 bg-white border border-[#E6EAF2] rounded-xl p-5 shadow-sm">
+          <h2 class="text-sm font-extrabold uppercase tracking-wider text-[#16315E] pb-3 mb-3 border-b border-[#E6EAF2] m-0" data-key="privacy_toc_title">
+            Mục lục điều khoản
+          </h2>
+          <ul class="space-y-1.5 m-0 p-0 list-none text-xs sm:text-sm">
+            {sections.map((item) => (
+              <li>
+                <a
+                  href={`#${item.id}`}
+                  class="flex items-baseline gap-2.5 py-1.5 px-2 rounded text-[#5A6E85] hover:text-[#16315E] hover:bg-[#FAF9F9] transition no-underline"
+                >
+                  <span class="font-bold text-[#214080] shrink-0">{item.num}.</span>
+                  <span class="leading-snug" data-key={item.key}>{item.title}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </aside>
+
+        <!-- Nội dung chi tiết các điều khoản -->
+        <div class="lg:col-span-8 bg-white border border-[#E6EAF2] rounded-xl p-6 sm:p-8 md:p-10 shadow-sm space-y-10 text-[#16315E]">
+
+          <!-- Mục 1 -->
+          <article id="sec-1" class="scroll-mt-36 space-y-4">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">01</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec1privacy_title">
+                Phạm vi thông tin thu thập
+              </h2>
+            </div>
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec1_intro">
+              Tùy theo cách Quý khách sử dụng Website và dịch vụ của VIKI, Công ty có thể thu thập các nhóm thông tin sau:
+            </p>
+            <div class="space-y-3 text-sm text-[#5A6E85] leading-relaxed">
+              <div class="p-4 rounded-lg bg-[#FAF9F9] border border-[#E6EAF2]">
+                <h3 class="text-sm font-bold text-[#16315E] mb-1" data-key="sec1_1_title">1.1. Thông tin liên hệ &amp; định danh</h3>
+                <p class="m-0 text-justify" data-key="sec1_1_desc">
+                  Họ và tên, số điện thoại/Zalo, địa chỉ email, chức vụ, tên doanh nghiệp/tổ chức, địa chỉ liên hệ hoặc thông tin hồ sơ ứng tuyển khi Quý khách chủ động gửi qua biểu mẫu hoặc kênh liên hệ.
+                </p>
+              </div>
+              <div class="p-4 rounded-lg bg-[#FAF9F9] border border-[#E6EAF2]">
+                <h3 class="text-sm font-bold text-[#16315E] mb-1" data-key="sec1_2_title">1.2. Thông tin dự án &amp; yêu cầu xây dựng</h3>
+                <p class="m-0 text-justify" data-key="sec1_2_desc">
+                  Địa điểm khu đất/công trình, loại hình công trình (nhà xưởng, nhà kho, công trình công nghiệp, công trình dân dụng, trang trại chăn nuôi, cải tạo – mở rộng), diện tích dự kiến, quy mô/số tầng, ngân sách dự kiến, tiến độ mong muốn và nội dung trao đổi.
+                </p>
+              </div>
+              <div class="p-4 rounded-lg bg-[#FAF9F9] border border-[#E6EAF2]">
+                <h3 class="text-sm font-bold text-[#16315E] mb-1" data-key="sec1_3_title">1.3. Hồ sơ, bản vẽ &amp; tài liệu dự án (nếu có)</h3>
+                <p class="m-0 text-justify" data-key="sec1_3_desc">
+                  Bản vẽ hiện trạng, bản vẽ mặt bằng/kiến trúc/kết cấu/MEP, hồ sơ khảo sát địa chất/trắc địa, giấy tờ pháp lý liên quan đến khu đất hoặc công trình, hồ sơ mời thầu, bảng khối lượng/dự toán hoặc thông số kỹ thuật do Khách hàng tự nguyện cung cấp.
+                </p>
+              </div>
+              <div class="p-4 rounded-lg bg-[#FAF9F9] border border-[#E6EAF2]">
+                <h3 class="text-sm font-bold text-[#16315E] mb-1" data-key="sec1_4_title">1.4. Dữ liệu kỹ thuật &amp; nhật ký truy cập</h3>
+                <p class="m-0 text-justify" data-key="sec1_4_desc">
+                  Địa chỉ IP, loại và phiên bản trình duyệt, hệ điều hành/thiết bị truy cập, thời điểm và thời lượng truy cập, trang đã xem, nguồn giới thiệu (referrer) và dữ liệu từ cookie hoặc công cụ đo lường lưu lượng.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mục 2 -->
+          <article id="sec-2" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">02</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec2pivacy_title">
+                Mục đích sử dụng thông tin
+              </h2>
+            </div>
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec2_intro">
+              Công ty sử dụng thông tin và tài liệu thu thập được cho các mục đích hợp pháp sau:
+            </p>
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec2_b1_bold">Tư vấn, khảo sát và lập báo giá:</strong>{" "}
+                <span data-key="sec2_b1_text">Liên hệ xác nhận nhu cầu, trao đổi phương án thiết kế – thi công, sắp xếp khảo sát thực địa, bóc tách khối lượng, lập dự toán và gửi báo giá theo yêu cầu của Khách hàng.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec2_b2_bold">Triển khai hợp đồng và quản lý dự án:</strong>{" "}
+                <span data-key="sec2_b2_text">Phục vụ thương thảo, ký kết hợp đồng, lập hồ sơ kỹ thuật, hỗ trợ thủ tục pháp lý/xin phép xây dựng (nếu thuộc phạm vi dịch vụ), giám sát thi công, nghiệm thu, bàn giao và bảo hành công trình.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec2_b3_bold">Quản lý và bảo mật hồ sơ dự án:</strong>{" "}
+                <span data-key="sec2_b3_text">Lưu trữ, đối chiếu và sử dụng bản vẽ, số liệu kỹ thuật và thông tin công trình đúng phạm vi công việc đã trao đổi hoặc thỏa thuận.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec2_b4_bold">Vận hành, tối ưu Website và nâng cao chất lượng dịch vụ:</strong>{" "}
+                <span data-key="sec2_b4_text">Duy trì sự ổn định, an toàn thông tin của Website; phân tích dữ liệu truy cập tổng hợp để cải thiện tốc độ tải trang, trải nghiệm sử dụng và chất lượng nội dung.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec2_b5_bold">Tuân thủ quy định pháp luật:</strong>{" "}
+                <span data-key="sec2_b5_text">Thực hiện nghĩa vụ báo cáo, cung cấp thông tin hoặc phối hợp theo yêu cầu hợp pháp bằng văn bản của cơ quan nhà nước có thẩm quyền theo pháp luật Việt Nam.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Mục 3 -->
+          <article id="sec-3" class="scroll-mt-36 space-y-4">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">03</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec3pivacy_title">
+                Bảo mật thông tin cá nhân, bản vẽ và dữ liệu dự án
+              </h2>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-lg bg-[#16315E]/5 border-l-4 border-[#214080] space-y-2">
+              <h3 class="text-sm font-bold text-[#16315E] m-0" data-key="sec3_box_title">Tính bảo mật của bản vẽ &amp; hồ sơ công trình</h3>
+              <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec3_box_text">
+                Các bản vẽ, hồ sơ kỹ thuật, dự toán, thông tin vị trí/quy mô dự án và tài liệu do Khách hàng gửi được xem là thông tin nhạy cảm phục vụ công việc. Công ty chỉ cấp quyền truy cập cho nhân sự chuyên môn trực tiếp xử lý hồ sơ hoặc các đơn vị tư vấn/cộng tác/nhà thầu phụ tham gia vào quá trình khảo sát, thiết kế, báo giá hoặc thi công khi cần thiết và có nghĩa vụ bảo mật tương ứng.
+              </p>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec3_b1_bold">Biện pháp bảo vệ:</strong>{" "}
+                <span data-key="sec3_b1_text">Công ty áp dụng các biện pháp kỹ thuật và tổ chức phù hợp với mức độ rủi ro, bao gồm truyền tải qua giao thức HTTPS, kiểm soát và phân quyền truy cập nội bộ theo nguyên tắc tối thiểu cần thiết, sao lưu dữ liệu định kỳ và giám sát an toàn hệ thống.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec3_b2_bold">Trách nhiệm của Khách hàng khi gửi tài liệu:</strong>{" "}
+                <span data-key="sec3_b2_text">Khách hàng cam kết thông tin cá nhân và tài liệu dự án (bản vẽ, hồ sơ đất đai, hồ sơ mời thầu, BOQ) cung cấp cho Công ty là chính xác, hợp pháp và thuộc quyền sử dụng/cung cấp hợp lệ của Khách hàng; không gửi nội dung vi phạm pháp luật, mã độc hoặc thông tin bí mật của bên thứ ba trái phép.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec3_b3_bold">Cam kết không bán dữ liệu:</strong>{" "}
+                <span data-key="sec3_b3_text">Công ty không bán, cho thuê hoặc trao đổi trái phép thông tin cá nhân và dữ liệu dự án của Khách hàng cho bên thứ ba vì mục đích thương mại.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Mục 4 -->
+          <article id="sec-4" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">04</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec4pivacy_title">
+                Chia sẻ thông tin với bên thứ ba
+              </h2>
+            </div>
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec4_intro">
+              Công ty chỉ chia sẻ thông tin trong các trường hợp sau:
+            </p>
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec4_b1_bold">Có sự đồng ý của Khách hàng:</strong>{" "}
+                <span data-key="sec4_b1_text">Khi Khách hàng đồng ý cho từng mục đích chia sẻ cụ thể theo yêu cầu của Khách hàng.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec4_b2_bold">Nhà cung cấp hạ tầng, công cụ vận hành &amp; đối tác chuyên môn:</strong>{" "}
+                <span data-key="sec4_b2_text">Các đơn vị cung cấp dịch vụ máy chủ/hosting, tên miền, email doanh nghiệp, công cụ hỗ trợ trao đổi/chăm sóc khách hàng, công cụ phân tích lưu lượng truy cập hoặc đơn vị tư vấn/nhà thầu phụ hỗ trợ triển khai dự án. Các bên này chỉ xử lý dữ liệu trong phạm vi công việc được giao và chịu ràng buộc bảo mật.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec4_b3_bold">Cơ quan nhà nước có thẩm quyền:</strong>{" "}
+                <span data-key="sec4_b3_text">Khi có yêu cầu hợp pháp theo quy định pháp luật Việt Nam hoặc để bảo vệ quyền, tài sản và an toàn hợp pháp của Công ty, Khách hàng và cộng đồng.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Mục 5 -->
+          <article id="sec-5" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">05</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec5pivacy_title">
+                Quyền sở hữu trí tuệ đối với bản vẽ, hồ sơ và nội dung Website
+              </h2>
+            </div>
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec5_b1_bold">Nội dung thuộc quyền sở hữu của Công ty:</strong>{" "}
+                <span data-key="sec5_b1_text">Toàn bộ thiết kế giao diện Website, mã nguồn, bài viết, hình ảnh công trình/dự án do Công ty thực hiện, hồ sơ năng lực, bản vẽ phương án/thiết kế, bảng dự toán và tài liệu chuyên môn do Công ty xây dựng thuộc quyền sở hữu trí tuệ của Công ty hoặc đối tác cấp phép hợp pháp (trừ khi có thỏa thuận chuyển giao quyền sở hữu khác bằng văn bản theo hợp đồng).</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec5_b2_bold">Bản vẽ &amp; tài liệu do Khách hàng cung cấp:</strong>{" "}
+                <span data-key="sec5_b2_text">Quyền sở hữu đối với bản vẽ, hồ sơ gốc do Khách hàng cung cấp vẫn thuộc về chủ sở hữu hợp pháp ban đầu; việc Công ty sử dụng chỉ nhằm mục đích khảo sát, tư vấn, báo giá hoặc thực hiện dịch vụ theo thỏa thuận.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec5_b3_bold">Hạn chế sử dụng:</strong>{" "}
+                <span data-key="sec5_b3_text">Người dùng không được sao chép, trích xuất, chỉnh sửa, phát tán, đăng tải lại hoặc sử dụng bản vẽ, báo giá, hình ảnh và nội dung của Công ty cho mục đích thương mại hoặc cạnh tranh khi chưa có sự chấp thuận bằng văn bản của Công ty.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Mục 6 -->
+          <article id="sec-6" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">06</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec6pivacy_title">
+                Thời gian lưu trữ thông tin
+              </h2>
+            </div>
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec6_b1_bold">Dữ liệu tư vấn, báo giá, khách hàng và hồ sơ dự án:</strong>{" "}
+                <span data-key="sec6_b1_text">Được lưu trữ trong suốt thời gian trao đổi, thực hiện hợp đồng, bảo hành/bảo trì công trình và theo thời hạn lưu trữ hồ sơ kế toán, thuế, xây dựng hoặc pháp lý bắt buộc theo quy định pháp luật Việt Nam, trừ khi có yêu cầu xử lý hợp lệ từ Khách hàng trong phạm vi pháp luật cho phép.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec6_b2_bold">Dữ liệu kỹ thuật, nhật ký truy cập và cookie:</strong>{" "}
+                <span data-key="sec6_b2_text">Được lưu trữ theo cấu hình kỹ thuật của hệ thống, thời hạn của từng loại cookie hoặc cho đến khi Người dùng xóa/chặn cookie trên trình duyệt.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Mục 7 -->
+          <article id="sec-7" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">07</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec7pivacy_title">
+                Quyền và nghĩa vụ của Khách hàng đối với dữ liệu cá nhân
+              </h2>
+            </div>
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec7_intro">
+              Khách hàng có các quyền theo quy định của pháp luật hiện hành, bao gồm:
+            </p>
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec7_b1_bold">Quyền được biết và truy cập:</strong>{" "}
+                <span data-key="sec7_b1_text">Được cung cấp thông tin về việc xử lý dữ liệu cá nhân của mình; yêu cầu xem, kiểm tra hoặc xác nhận thông tin cá nhân đã cung cấp.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec7_b2_bold">Quyền chỉnh sửa, cập nhật:</strong>{" "}
+                <span data-key="sec7_b2_text">Yêu cầu cập nhật hoặc điều chỉnh thông tin cá nhân khi phát hiện thông tin chưa đầy đủ hoặc sai lệch.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec7_b3_bold">Quyền rút lại sự đồng ý, hạn chế xử lý hoặc yêu cầu xóa dữ liệu:</strong>{" "}
+                <span data-key="sec7_b3_text">Có thể rút lại sự đồng ý hoặc đề nghị hạn chế xử lý / xóa dữ liệu cá nhân trong các trường hợp pháp luật cho phép; lưu ý rằng việc rút lại đồng ý hoặc xóa dữ liệu có thể ảnh hưởng đến khả năng tiếp tục tư vấn, báo giá, thực hiện hợp đồng hoặc nghĩa vụ bảo hành.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec7_b4_bold">Quyền khiếu nại, tố cáo và yêu cầu bồi thường thiệt hại:</strong>{" "}
+                <span data-key="sec7_b4_text">Gửi phản ánh, khiếu nại hoặc thực hiện quyền theo quy định pháp luật nếu phát hiện hành vi xâm phạm dữ liệu cá nhân hoặc sử dụng thông tin sai mục đích.</span>
+              </li>
+            </ul>
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec7_outro">
+              Để gửi yêu cầu liên quan đến dữ liệu cá nhân, vui lòng liên hệ với Công ty qua đầu mối tại Mục 9. Công ty sẽ tiếp nhận, xác minh danh tính người yêu cầu và phản hồi trong thời hạn phù hợp với quy định pháp luật.
+            </p>
+          </article>
+
+          <!-- Mục 8 -->
+          <article id="sec-8" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">08</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec8privacy_title">
+                Cookie, công cụ phân tích và liên kết bên thứ ba
+              </h2>
+            </div>
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec8_b1_bold">Cookie &amp; công cụ thống kê:</strong>{" "}
+                <span data-key="sec8_b1_text">Website có thể sử dụng cookie hoặc công nghệ lưu trữ tương tự để ghi nhớ tùy chọn hiển thị, duy trì phiên làm việc và đo lường lưu lượng truy cập nhằm cải thiện chất lượng Website. Quý khách có thể chủ động chặn hoặc xóa cookie trong cài đặt trình duyệt; tuy nhiên, việc này có thể làm một số tính năng hoặc trang hiển thị kém ổn định hơn.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="sec8_b2_bold">Liên kết và tiện ích bên thứ ba:</strong>{" "}
+                <span data-key="sec8_b2_text">Website có thể chứa liên kết hoặc nhúng tiện ích dẫn tới nền tảng mạng xã hội, ứng dụng nhắn tin (như Zalo, Messenger), bản đồ số hoặc trang web của bên thứ ba. Công ty không kiểm soát và không chịu trách nhiệm về nội dung hay chính sách bảo mật của các trang/nền tảng ngoài hệ thống của Công ty.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Mục 9 -->
+          <article id="sec-9" class="scroll-mt-36 space-y-4">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">09</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec9privacy_title">
+                Thông tin liên hệ về bảo mật thông tin
+              </h2>
+            </div>
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec9_intro">
+              Mọi câu hỏi, đề nghị hỗ trợ, yêu cầu thực hiện quyền dữ liệu hoặc phản ánh liên quan đến Điều khoản bảo mật này, vui lòng liên hệ:
+            </p>
+            <div class="p-5 rounded-xl bg-[#FAF9F9] border border-[#E6EAF2] grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+              <div>
+                <div class="text-xs uppercase tracking-wider text-[#5A6E85] font-semibold" data-key="sec9_lbl_company">Đơn vị</div>
+                <div class="font-bold text-[#16315E] mt-0.5" data-key="privacy_company_name">Công ty Cổ phần Xây dựng VIKI</div>
+              </div>
+              <div>
+                <div class="text-xs uppercase tracking-wider text-[#5A6E85] font-semibold" data-key="sec9_lbl_tax">Mã số thuế</div>
+                <div class="font-bold text-[#16315E] mt-0.5">0316297300</div>
+              </div>
+              <div class="sm:col-span-2">
+                <div class="text-xs uppercase tracking-wider text-[#5A6E85] font-semibold" data-key="sec9_lbl_address">Địa chỉ trụ sở</div>
+                <div class="font-semibold text-[#16315E] mt-0.5">Tầng 3 - Tòa nhà Văn Oanh - Số 54 Phan Đăng Lưu, phường Đức Nhuận, Thành phố Hồ Chí Minh</div>
+              </div>
+              <div>
+                <div class="text-xs uppercase tracking-wider text-[#5A6E85] font-semibold" data-key="sec9_lbl_email">Email tiếp nhận thông tin &amp; bảo mật</div>
+                <div class="font-semibold text-[#214080] mt-0.5 break-all">
+                  <a href="mailto:viki.construction.co@gmail.com" class="hover:underline">viki.construction.co@gmail.com</a>
+                </div>
+              </div>
+              <div>
+                <div class="text-xs uppercase tracking-wider text-[#5A6E85] font-semibold" data-key="sec9_lbl_phone">Số điện thoại / Hotline</div>
+                <div class="font-semibold text-[#214080] mt-0.5">
+                  <a href="tel:0814667501" class="hover:underline">0814 667 501</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mục 10 -->
+          <article id="sec-10" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">10</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec1privacy_title">
+                Sửa đổi và cập nhật Điều khoản bảo mật
+              </h2>
+            </div>
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec10_text">
+              Công ty có quyền sửa đổi, bổ sung Điều khoản bảo mật này bất kỳ lúc nào để phù hợp với sự thay đổi của tính năng Website, quy trình hoạt động, cơ cấu tổ chức hoặc quy định pháp luật hiện hành. Phiên bản cập nhật sẽ có hiệu lực kể từ thời điểm được đăng tải công khai trên Website kèm theo thông tin “Cập nhật lần cuối”. Việc Khách hàng tiếp tục sử dụng Website hoặc gửi thông tin sau khi bản cập nhật được công bố đồng nghĩa với việc Khách hàng đã đọc và nắm rõ nội dung cập nhật đó.
+            </p>
+          </article>
+
+          <!-- Mục 11: Mục kết ngắn gọn chuẩn mực doanh nghiệp xây dựng -->
+          <article id="sec-11" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">11</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="sec11privacy_title">
+                Phạm vi áp dụng &amp; ràng buộc hợp đồng dự án
+              </h2>
+            </div>
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="sec11_text">
+              Điều khoản này điều chỉnh việc tiếp nhận và bảo vệ thông tin trong quá trình truy cập Website, trao đổi sơ bộ, khảo sát và gửi hồ sơ ban đầu cho Công ty Cổ phần Xây dựng VIKI. Đối với các dự án bước vào giai đoạn thương thảo, thiết kế hoặc thi công chính thức, quy định chi tiết về bảo mật thông tin dự án, hồ sơ kỹ thuật và quyền sở hữu trí tuệ sẽ được lập thành điều khoản riêng trong hợp đồng hoặc thỏa thuận bảo mật (NDA) ký kết giữa các bên, tuân thủ quy định pháp luật hiện hành của Việt Nam.
+            </p>
+          </article>
+
+          <!-- Footer điều hướng nhanh trong trang -->
+          <div class="pt-6 border-t border-[#E6EAF2] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs sm:text-sm">
+            <a href="/terms" class="font-bold text-[#214080] hover:underline" data-key="privacy_link_terms">
+              &larr; Xem Chính sách chất lượng VIKI
+            </a>
+            <div class="flex items-center gap-4">
+              <a href="/contact" class="font-semibold text-[#5A6E85] hover:text-[#16315E]" data-key="privacy_cta_contact">Liên hệ</a>
+              <a href="/quote" class="px-4 py-2 rounded bg-[#214080] text-white font-semibold hover:bg-[#16315E] transition no-underline" data-key="privacy_cta_quote">
+                Yêu cầu báo giá
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

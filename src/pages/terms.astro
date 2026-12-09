@@ -1,0 +1,570 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const pageTitle = "Chính Sách Chất Lượng & An Toàn Thi Công | Công Ty Cổ Phần Xây Dựng VIKI";
+const pageDescription =
+    "Chính sách chất lượng, quy trình kiểm soát QA/QC 5 giai đoạn, tiêu chuẩn TCVN/QCVN và cam kết an toàn lao động HSE của Công ty Cổ phần Xây dựng VIKI (VIKIcons).";
+const canonicalUrl = "https://vikicons.com/terms";
+const effectiveDate = "09/12/2026";
+
+const sections = [
+  { id: "sec-1", num: "01", key: "terms_toc_1", title: "Tuyên ngôn chất lượng Ban Lãnh đạo" },
+  { id: "sec-2", num: "02", key: "terms_toc_2", title: "5 Trụ cột cam kết chất lượng VIKI" },
+  { id: "sec-3", num: "03", key: "terms_toc_3", title: "Quy trình kiểm soát QA/QC 5 giai đoạn" },
+  { id: "sec-4", num: "04", key: "terms_toc_4", title: "Tiêu chuẩn kỹ thuật & Kiểm định vật tư" },
+  { id: "sec-5", num: "05", key: "terms_toc_5", title: "An toàn lao động & Môi trường (HSE)" },
+  { id: "sec-6", num: "06", key: "terms_toc_6", title: "Chính sách bảo hành & Hậu mãi công trình" },
+  { id: "sec-7", num: "07", key: "terms_toc_7", title: "Hồ sơ năng lực & Xác nhận pháp nhân" },
+];
+
+const kpis = [
+  {
+    numKey: "terms_kpi_1_num",
+    num: "100%",
+    labelKey: "terms_kpi_1_label",
+    label: "Dự án hoàn thành đúng tiến độ hợp đồng",
+    subKey: "terms_kpi_1_sub",
+    sub: "Kiểm chứng từ các dự án 10 – 242,5 tỷ VNĐ",
+  },
+  {
+    numKey: "terms_kpi_2_num",
+    num: "0",
+    labelKey: "terms_kpi_2_label",
+    label: "Sự cố mất an toàn lao động nghiêm trọng",
+    subKey: "terms_kpi_2_sub",
+    sub: "Giám sát HSE nghiêm ngặt tại công trường",
+  },
+  {
+    numKey: "terms_kpi_3_num",
+    num: "5 Bước",
+    labelKey: "terms_kpi_3_label",
+    label: "Kiểm soát QA/QC khép kín",
+    subKey: "terms_kpi_3_sub",
+    sub: "Từ vật tư đầu vào đến nghiệm thu bàn giao",
+  },
+  {
+    numKey: "terms_kpi_4_num",
+    num: "TCVN / QCVN",
+    labelKey: "terms_kpi_4_label",
+    label: "Tuân thủ tiêu chuẩn kỹ thuật",
+    subKey: "terms_kpi_4_sub",
+    sub: "Thí nghiệm LAS-XD & hồ sơ CO/CQ đầy đủ",
+  },
+];
+
+const pillars = [
+  {
+    tagKey: "t_sec2_c1_tag",
+    tag: "TRỤ CỘT 01",
+    titleKey: "t_sec2_c1_title",
+    title: "Đúng thiết kế & Chuẩn mực kỹ thuật",
+    descKey: "t_sec2_c1_desc",
+    desc: "Triển khai bản vẽ Shopdrawing chi tiết trước khi thi công. Mọi thông số kết cấu bê tông cốt thép, kết cấu thép tiền chế, nền nhà xưởng và hệ thống M&E đều được kiểm tra sai số nghiêm ngặt theo TCVN.",
+  },
+  {
+    tagKey: "t_sec2_c2_tag",
+    tag: "TRỤ CỘT 02",
+    titleKey: "t_sec2_c2_title",
+    title: "Kiểm soát chặt vật tư & Thiết bị đầu vào",
+    descKey: "t_sec2_c2_desc",
+    desc: "100% vật tư chính (thép hình, thép cốt bê tông, bê tông thương phẩm, cọc ly tâm, tôn vách, vật liệu hoàn thiện) phải có chứng chỉ xuất xứ (CO), chứng nhận chất lượng (CQ) và kết quả thí nghiệm tại phòng LAS-XD hợp chuẩn trước khi đưa vào lắp đặt.",
+  },
+  {
+    tagKey: "t_sec2_c3_tag",
+    tag: "TRỤ CỘT 03",
+    titleKey: "t_sec2_c3_title",
+    title: "Đảm bảo tiến độ & Tối ưu tổng mức đầu tư",
+    descKey: "t_sec2_c3_desc",
+    desc: "Quản lý tiến độ bằng đường găng kỹ thuật (CPM), chủ động nguồn nhân lực biên chế và thiết bị thi công chuyên dụng (xe lu rung, cẩu tháp, máy ép cọc, xưởng kết cấu) giúp hoàn thành 100% dự án đúng hoặc vượt thời hạn hợp đồng.",
+  },
+  {
+    tagKey: "t_sec2_c4_tag",
+    tag: "TRỤ CỘT 04",
+    titleKey: "t_sec2_c4_title",
+    title: "An toàn lao động & Bảo vệ môi trường (HSE)",
+    descKey: "t_sec2_c4_desc",
+    desc: "Thiết lập hàng rào bảo vệ, lưới chống rơi, biển báo an toàn, huấn luyện đầu giờ (Toolbox Meeting) và kiểm soát bụi, tiếng ồn, chất thải xây dựng trong suốt quá trình thi công tại các khu công nghiệp và khu trang trại.",
+  },
+  {
+    tagKey: "t_sec2_c5_tag",
+    tag: "TRỤ CỘT 05",
+    titleKey: "t_sec2_c5_title",
+    title: "Đội ngũ chuyên môn cao & Cải tiến liên tục",
+    descKey: "t_sec2_c5_desc",
+    desc: "Kết hợp kinh nghiệm thực chiến của đội ngũ quản lý thâm niên với tinh thần năng động, ứng dụng công nghệ ghi nhận nhật ký hình ảnh xác thực thời gian thực (Timemark) và quy trình kiểm tra chéo giữa Khối Kỹ thuật – Đấu thầu và Ban Chỉ huy công trường.",
+  },
+];
+
+const qaqcSteps = [
+  {
+    numKey: "t_step1_num",
+    num: "GIAI ĐOẠN 01",
+    titleKey: "t_step1_title",
+    title: "Khảo sát hiện trường & Lập biện pháp thi công",
+    descKey: "t_step1_desc",
+    desc: "Kiểm tra mốc trắc địa, địa chất khu đất, rà soát xung đột bản vẽ thiết kế, lập tổng mặt bằng công trường và trình duyệt Biện pháp thi công (Method Statement) kèm kế hoạch kiểm tra thử nghiệm (ITP) với Chủ đầu tư / Tư vấn giám sát.",
+  },
+  {
+    numKey: "t_step2_num",
+    num: "GIAI ĐOẠN 02",
+    titleKey: "t_step2_title",
+    title: "Trình mẫu, kiểm định vật tư & Gia công tại xưởng",
+    descKey: "t_step2_desc",
+    desc: "Trình duyệt mẫu vật tư, kiểm tra hồ sơ CO/CQ. Đối với kết cấu thép, kiểm tra siêu âm mối hàn, độ dày sơn chống gỉ và nghiệm thu cấu kiện tại nhà máy trước khi vận chuyển ra công trường.",
+  },
+  {
+    numKey: "t_step3_num",
+    num: "GIAI ĐOẠN 03",
+    titleKey: "t_step3_title",
+    title: "Giám sát thi công & Kiểm tra hiện trường",
+    descKey: "t_step3_desc",
+    desc: "Kỹ sư QA/QC trực tiếp giám sát các công tác trọng yếu: ép cọc/thử tải, cốp pha – cốt thép, đổ bê tông (lấy mẫu nén tại hiện trường), độ chặt nền K95/K98 và lắp dựng khung kèo thép.",
+  },
+  {
+    numKey: "t_step4_num",
+    num: "GIAI ĐOẠN 04",
+    titleKey: "t_step4_title",
+    title: "Nghiệm thu nội bộ, nghiệm thu A-B & Bàn giao",
+    descKey: "t_step4_desc",
+    desc: "Tổ chức nghiệm thu nội bộ khắc phục toàn bộ lỗi kỹ thuật (Punch-list) trước khi mời Tư vấn giám sát và Chủ đầu tư nghiệm thu chuyển giai đoạn, nghiệm thu hoàn thành công trình và bàn giao hồ sơ hoàn công đầy đủ.",
+  },
+  {
+    numKey: "t_step5_num",
+    num: "GIAI ĐOẠN 05",
+    titleKey: "t_step5_title",
+    title: "Bảo hành công trình & Đồng hành vận hành",
+    descKey: "t_step5_desc",
+    desc: "Thực hiện nghĩa vụ bảo hành kết cấu và chống thấm theo đúng cam kết hợp đồng; cử đội ngũ kỹ thuật phản hồi trong vòng 24 giờ khi phát sinh yêu cầu kiểm tra, bảo trì từ Chủ đầu tư.",
+  },
+];
+
+const standardsTable = [
+  {
+    c1Key: "t_sec4_r1_c1",
+    c1: "Nền móng, cọc & công tác đất",
+    c2Key: "t_sec4_r1_c2",
+    c2: "TCVN 4447:2012, TCVN 9394:2012, TCVN 9393:2012",
+    c3Key: "t_sec4_r1_c3",
+    c3: "Nhật ký ép cọc, thí nghiệm nén tĩnh/PDA, thí nghiệm độ chặt nền",
+  },
+  {
+    c1Key: "t_sec4_r2_c1",
+    c1: "Kết cấu bê tông & cốt thép",
+    c2Key: "t_sec4_r2_c2",
+    c2: "TCVN 4453:1995, TCVN 5574:2018, TCVN 1651:2018",
+    c3Key: "t_sec4_r2_c3",
+    c3: "Phiếu xuất xưởng bê tông, thí nghiệm kéo thép & nén mẫu 7/28 ngày",
+  },
+  {
+    c1Key: "t_sec4_r3_c1",
+    c1: "Kết cấu thép & nhà công nghiệp",
+    c2Key: "t_sec4_r3_c2",
+    c2: "TCVN 5575:2012, TCVN 170:2007, AWS D1.1",
+    c3Key: "t_sec4_r3_c3",
+    c3: "Chứng chỉ thép tấm/hình, kiểm tra siêu âm (UT) mối hàn & chiều dày sơn",
+  },
+  {
+    c1Key: "t_sec4_r4_c1",
+    c1: "Hoàn thiện, M&E & Phòng cháy chữa cháy",
+    c2Key: "t_sec4_r4_c2",
+    c2: "QCVN 06:2022/BXD, TCVN 9377, TCVN 9206",
+    c3Key: "t_sec4_r4_c3",
+    c3: "Biên bản thử áp đường ống, đo điện trở tiếp địa, nghiệm thu PCCC",
+  },
+  {
+    c1Key: "t_sec4_r5_c1",
+    c1: "An toàn lao động & Vệ sinh công trường",
+    c2Key: "t_sec4_r5_c2",
+    c2: "QCVN 18:2021/BXD",
+    c3Key: "t_sec4_r5_c3",
+    c3: "Hồ sơ huấn luyện ATLD, kiểm định thiết bị nâng hạ & giàn giáo",
+  },
+];
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: pageTitle,
+  description: pageDescription,
+  url: canonicalUrl,
+  inLanguage: "vi-VN",
+  isPartOf: {
+    "@type": "WebSite",
+    name: "VIKI Construction Corporation",
+    url: "https://vikicons.com",
+  },
+  about: {
+    "@type": "Organization",
+    name: "Công Ty Cổ Phần Xây Dựng VIKI",
+    alternateName: "VIKI Construction Joint Stock Company",
+    url: "https://vikicons.com",
+    email: "viki.construction.co@gmail.com",
+    telephone: "+84814667501",
+    taxID: "0316297300",
+    foundingDate: "2020-06-01",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Tầng 3 - Tòa nhà Văn Oanh - Số 54 Phan Đăng Lưu, phường Đức Nhuận",
+      addressLocality: "Thành phố Hồ Chí Minh",
+      addressCountry: "VN",
+    },
+  },
+};
+---
+
+<Layout title={pageTitle} description={pageDescription}>
+  <Fragment slot="head">
+    <link rel="canonical" href={canonicalUrl} />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
+  </Fragment>
+
+  <!-- Hero / Header trang chính sách chất lượng -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#16315E] via-[#1A396E] to-[#102447] text-white py-12 md:py-16 border-b-4 border-[#214080]">
+    <!-- Họa tiết lưới kỹ thuật mờ chuẩn ngành xây dựng -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 opacity-[0.06]"
+      style="background-image: linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px); background-size: 36px 36px;"
+    ></div>
+
+    <div class="relative container mx-auto px-4 max-w-6xl">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="text-xs sm:text-sm text-slate-300 mb-6 flex flex-wrap items-center gap-2">
+        <a href="/" class="hover:text-white underline-offset-4 hover:underline transition" data-key="nav_home">
+          Trang chủ
+        </a>
+        <span class="text-slate-400">/</span>
+        <span class="text-white font-semibold" data-key="footer_terms">Chính sách chất lượng</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+        <!-- Cột trái: Tiêu đề SEO & mô tả ngắn gọn -->
+        <div class="lg:col-span-8 space-y-4">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-md bg-white/10 border border-white/15 text-[11px] sm:text-xs font-semibold tracking-wide text-sky-200">
+            <span class="uppercase" data-key="terms_badge">Hệ thống Quản lý Chất lượng &amp; An toàn</span>
+            <span class="text-white/40">|</span>
+            <span data-key="terms_updated">Hiệu lực: {effectiveDate}</span>
+          </div>
+
+          <h1 class="text-2xl sm:text-4xl md:text-[42px] font-extrabold tracking-tight leading-[1.2] text-white m-0" data-key="terms_h1">
+            Chính Sách Chất Lượng &amp; Cam Kết Thi Công
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed m-0 max-w-3xl" data-key="terms_hero_desc">
+            Chuẩn mực kiểm soát kỹ thuật, vật tư, tiến độ và an toàn lao động của <strong>Công ty Cổ phần Xây dựng VIKI</strong> trên mọi công trình công nghiệp, dân dụng và trang trại quy mô lớn.
+          </p>
+        </div>
+
+        <!-- Cột phải: Thẻ tóm tắt quy chuẩn & pháp nhân gọn gàng -->
+        <div class="lg:col-span-4">
+          <div class="rounded-xl bg-white/[0.07] backdrop-blur-xs border border-white/15 p-4 sm:p-5 space-y-2.5 text-xs sm:text-sm">
+            <div class="flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-wider text-sky-200">
+              <span data-key="terms_doc_code">Mã tài liệu: VIKI-QAQC-01</span>
+              <span>REV 2026</span>
+            </div>
+            <div class="font-bold text-white text-sm sm:text-base leading-snug" data-key="terms_motto_value">
+              Uy tín – Chất lượng – Sức trẻ
+            </div>
+            <div class="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
+              <span>MST: <strong class="text-white font-semibold">0316297300</strong></span>
+              <span>Tiêu chuẩn: <strong class="text-white font-semibold">TCVN / QCVN</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nội dung chính + Mục lục điều hướng -->
+  <section class="py-12 md:py-16 bg-[#FAF9F9]">
+    <div class="container mx-auto px-4 max-w-6xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Sidebar trái: Mục lục + Tải Hồ sơ năng lực PDF -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-32 space-y-6">
+          <div class="bg-white border border-[#E6EAF2] rounded-xl p-5 shadow-sm">
+            <h2 class="text-sm font-extrabold uppercase tracking-wider text-[#16315E] pb-3 mb-3 border-b border-[#E6EAF2] m-0" data-key="terms_toc_title">
+              Nội dung chính sách
+            </h2>
+            <ul class="space-y-1.5 m-0 p-0 list-none text-xs sm:text-sm">
+              {sections.map((item) => (
+                <li>
+                  <a
+                    href={`#${item.id}`}
+                    class="flex items-baseline gap-2.5 py-1.5 px-2 rounded text-[#5A6E85] hover:text-[#16315E] hover:bg-[#FAF9F9] transition no-underline"
+                  >
+                    <span class="font-bold text-[#214080] shrink-0">{item.num}.</span>
+                    <span class="leading-snug" data-key={item.key}>{item.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+            <!-- Thẻ tải Hồ sơ năng lực VIKI 2026 -->
+          <div class="bg-[#16315E] text-white rounded-xl p-5 shadow-sm space-y-3 border border-[#214080]">
+            <div class="text-xs font-mono uppercase tracking-wider text-sky-200">COMPANY PROFILE 2026</div>
+            <h3 class="text-base font-extrabold text-white m-0" data-key="terms_aside_profile_title">
+              Hồ sơ năng lực VIKI 2026
+            </h3>
+            <p class="text-xs text-slate-200 leading-relaxed mt-0 mb-4" data-key="terms_aside_profile_desc">
+                Xem chi tiết năng lực nhân sự, thiết bị thi công và danh mục dự án đã triển khai.
+            </p>
+            <a
+              href="https://drive.google.com/file/d/1cxkXAJ90zEEOfl1jduVt6gi3GFYggogX/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-key="terms_aside_profile_btn"
+              style="display: flex; align-items: center; justify-content: center; width: 100%; padding: 10px 16px; border-radius: 8px; background-color: #ffffff; border: 1px solid #ffffff; color: #16315E; font-weight: 700; font-size: 14px; text-decoration: none; transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;"
+              onmouseenter="this.style.backgroundColor='#dc2626'; this.style.borderColor='#dc2626'; this.style.color='#ffffff';"
+              onmouseleave="this.style.backgroundColor='#ffffff'; this.style.borderColor='#ffffff'; this.style.color='#16315E';"
+            >
+              Tải Hồ sơ năng lực (PDF)
+            </a>
+          </div>
+        </aside>
+
+        <!-- Cột phải: Nội dung chuyên sâu -->
+        <div class="lg:col-span-8 bg-white border border-[#E6EAF2] rounded-xl p-6 sm:p-8 md:p-10 shadow-sm space-y-11 text-[#16315E]">
+
+          <!-- Mục 01: Tuyên ngôn chất lượng -->
+          <article id="sec-1" class="scroll-mt-36 space-y-4">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">01</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="t_sec1_title">
+                Tuyên ngôn chính sách chất lượng
+              </h2>
+            </div>
+
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="t_sec1_p1">
+              Thành lập từ ngày 01/06/2020 với định hướng trở thành Top 100 doanh nghiệp xây dựng quy mô và uy tín hàng đầu Việt Nam vào năm 2030, Công ty Cổ phần Xây dựng VIKI xác định Chất lượng chính là lợi thế cạnh tranh cốt lõi và là thước đo danh dự của từng kỹ sư, cán bộ trên công trường.
+            </p>
+
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="t_sec1_p2">
+              Ban Lãnh đạo cùng toàn thể đội ngũ kiến trúc sư, kỹ sư và chỉ huy trưởng VIKI cam kết tổ chức thi công khoa học, tuân thủ tuyệt đối hồ sơ thiết kế được duyệt, Quy chuẩn kỹ thuật quốc gia (QCVN), Tiêu chuẩn Việt Nam (TCVN) và các yêu cầu khắt khe nhất của Chủ đầu tư trong nước lẫn các tập đoàn FDI.
+            </p>
+
+            <blockquote class="p-4 sm:p-5 rounded-lg bg-[#FAF9F9] border-l-4 border-[#214080] text-sm font-semibold italic text-[#16315E] leading-relaxed m-0" data-key="t_sec1_quote">
+              “Không đánh đổi chất lượng kỹ thuật và an toàn con người để chạy theo tiến độ hay lợi nhuận ngắn hạn. Mỗi hạng mục bàn giao phải bền vững cùng hoạt động sản xuất của Chủ đầu tư.”
+            </blockquote>
+          </article>
+
+          <!-- Mục 02: 5 Trụ cột cam kết -->
+          <article id="sec-2" class="scroll-mt-36 space-y-4">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">02</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="t_sec2_title">
+                5 Trụ cột cam kết chất lượng cốt lõi
+              </h2>
+            </div>
+
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="t_sec2_intro">
+              Chính sách chất lượng của VIKI được cụ thể hóa thành 5 nguyên tắc bắt buộc tại văn phòng thiết kế, xưởng gia công kết cấu thép và toàn bộ ban chỉ huy công trường:
+            </p>
+
+            <div class="grid grid-cols-1 gap-3.5">
+              {pillars.map((item) => (
+                <div class="p-4 sm:p-5 rounded-xl bg-[#FAF9F9] border border-[#E6EAF2] hover:border-[#214080]/40 transition space-y-1.5">
+                  <div class="text-[11px] font-mono font-bold uppercase tracking-wider text-[#214080]" data-key={item.tagKey}>
+                    {item.tag}
+                  </div>
+                  <h3 class="text-base font-extrabold text-[#16315E] m-0" data-key={item.titleKey}>
+                    {item.title}
+                  </h3>
+                  <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key={item.descKey}>
+                    {item.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </article>
+
+          <!-- Mục 03: Quy trình QA/QC 5 giai đoạn -->
+          <article id="sec-3" class="scroll-mt-36 space-y-4">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">03</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="t_sec3_title">
+                Quy trình kiểm soát chất lượng (QA/QC) 5 giai đoạn
+              </h2>
+            </div>
+
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="t_sec3_intro">
+              Mỗi dự án do VIKI tổng thầu đều vận hành theo quy trình kiểm soát chất lượng khép kín với biên bản nghiệm thu từng bước:
+            </p>
+
+            <div class="relative pl-6 border-l-2 border-[#214080]/30 space-y-6">
+              {qaqcSteps.map((step) => (
+                <div class="relative">
+                  <span
+                    aria-hidden="true"
+                    class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-[#214080] ring-4 ring-white"
+                  ></span>
+                  <div class="text-[11px] font-mono font-bold uppercase tracking-wider text-[#214080]" data-key={step.numKey}>
+                    {step.num}
+                  </div>
+                  <h3 class="text-base font-extrabold text-[#16315E] mt-0.5 mb-1" data-key={step.titleKey}>
+                    {step.title}
+                  </h3>
+                  <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key={step.descKey}>
+                    {step.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </article>
+
+          <!-- Mục 04: Bảng tiêu chuẩn & kiểm định -->
+          <article id="sec-4" class="scroll-mt-36 space-y-4">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">04</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="t_sec4_title">
+                Hệ thống tiêu chuẩn &amp; Kiểm định áp dụng
+              </h2>
+            </div>
+
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="t_sec4_intro">
+              Toàn bộ hoạt động thiết kế, gia công và thi công của VIKI tuân thủ nghiêm ngặt khung pháp lý và tiêu chuẩn xây dựng Việt Nam hiện hành:
+            </p>
+
+            <div class="overflow-x-auto rounded-xl border border-[#E6EAF2]">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr class="bg-[#16315E] text-white">
+                    <th class="py-3 px-4 font-bold" data-key="t_sec4_th1">Nhóm công tác</th>
+                    <th class="py-3 px-4 font-bold" data-key="t_sec4_th2">Tiêu chuẩn | Quy chuẩn tham chiếu</th>
+                    <th class="py-3 px-4 font-bold" data-key="t_sec4_th3">Hồ sơ kiểm soát bắt buộc</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#E6EAF2] text-[#5A6E85]">
+                  {standardsTable.map((row, idx) => (
+                    <tr class={idx % 2 === 1 ? "bg-[#FAF9F9]" : "bg-white"}>
+                      <td class="py-3 px-4 font-bold text-[#16315E] align-top" data-key={row.c1Key}>
+                        {row.c1}
+                      </td>
+                      <td class="py-3 px-4 font-mono text-xs text-[#214080] align-top" data-key={row.c2Key}>
+                        {row.c2}
+                      </td>
+                      <td class="py-3 px-4 align-top" data-key={row.c3Key}>
+                        {row.c3}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Mục 05: An toàn lao động HSE -->
+          <article id="sec-5" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">05</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="t_sec5_title">
+                Cam kết An toàn lao động, Sức khỏe &amp; Môi trường (HSE)
+              </h2>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="t_sec5_b1_bold">Kiểm định thiết bị nghiêm ngặt:</strong>{" "}
+                <span data-key="t_sec5_b1_text">100% cẩu tháp, xe cẩu tự hành, máy ép cọc, vận thăng và hệ giàn giáo bao che đều có tem kiểm định an toàn kỹ thuật còn hiệu lực trước khi đưa vào vận hành.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="t_sec5_b2_bold">Trang bị bảo hộ chuẩn hóa:</strong>{" "}
+                <span data-key="t_sec5_b2_text">Toàn bộ kỹ sư, công nhân và khách tham quan công trường bắt buộc trang bị đầy đủ mũ bảo hộ, giày mũi thép, áo phản quang và dây đai an toàn toàn thân khi làm việc trên cao.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="t_sec5_b3_bold">Kiểm soát môi trường khu công nghiệp &amp; trang trại:</strong>{" "}
+                <span data-key="t_sec5_b3_text">Tuân thủ nghiêm quy định quản lý chất thải rắn, rửa xe trước khi rời công trường, che chắn bụi và hạn chế tiếng ồn theo nội quy của Ban Quản lý các Khu công nghiệp.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Mục 06: Bảo hành & Hậu mãi -->
+          <article id="sec-6" class="scroll-mt-36 space-y-3">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">06</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="t_sec6_title">
+                Chính sách bảo hành &amp; Trách nhiệm sau bàn giao
+              </h2>
+            </div>
+
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="t_sec6_p1">
+              Chất lượng công trình của VIKI không kết thúc ở biên bản bàn giao. Công ty duy trì chế độ bảo hành minh bạch theo quy định của Luật Xây dựng và điều khoản hợp đồng kinh tế:
+            </p>
+
+            <ul class="space-y-2.5 text-sm text-[#5A6E85] leading-relaxed pl-5 list-disc m-0">
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="t_sec6_b1_bold">Thời hạn bảo hành rõ ràng:</strong>{" "}
+                <span data-key="t_sec6_b1_text">Từ 12 đến 24 tháng đối với các hạng mục công trình công nghiệp, dân dụng và trang trại (hoặc theo thỏa thuận cụ thể trong hợp đồng tổng thầu).</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="t_sec6_b2_bold">Phản hồi kỹ thuật nhanh chóng:</strong>{" "}
+                <span data-key="t_sec6_b2_text">Tiếp nhận thông tin trong vòng 02 giờ và cử kỹ sư đến hiện trường khảo sát, lập phương án xử lý trong vòng 24 – 48 giờ kể từ khi nhận thông báo từ Chủ đầu tư.</span>
+              </li>
+              <li class="text-justify">
+                <strong class="text-[#16315E]" data-key="t_sec6_b3_bold">Bảo trì định kỳ:</strong>{" "}
+                <span data-key="t_sec6_b3_text">Hỗ trợ kiểm tra định kỳ hệ mái tôn, thoát nước mưa, kết cấu thép và nền nhà xưởng sau 06 tháng và 12 tháng đưa vào vận hành.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Mục 07: Xác nhận Ban Lãnh Đạo -->
+          <article id="sec-7" class="scroll-mt-36 space-y-4">
+            <div class="flex items-center gap-3 pb-2 border-b border-[#E6EAF2]">
+              <span class="text-xs font-extrabold px-2.5 py-1 rounded bg-[#16315E] text-white">07</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-[#16315E] m-0" data-key="t_sec7_title">
+                Xác nhận của Ban Lãnh Đạo &amp; Hồ sơ năng lực
+              </h2>
+            </div>
+
+            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify m-0" data-key="t_sec7_p1">
+              Chính sách chất lượng này được phổ biến đến toàn thể cán bộ nhân viên, công nhân trực tiếp thi công và các đối tác thầu phụ của Công ty Cổ phần Xây dựng VIKI, có hiệu lực áp dụng trên toàn hệ thống.
+            </p>
+
+            <!-- Khung chữ ký / xác nhận chuẩn doanh nghiệp -->
+            <div class="p-5 sm:p-6 rounded-xl bg-[#FAF9F9] border border-[#E6EAF2] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+              <div class="space-y-1 text-xs text-[#5A6E85]">
+                <div class="font-bold text-[#16315E] text-sm" data-key= "lead_company">Công ty Cổ phần Xây dựng VIKI</div>
+                <div data-key= "terms-mst">Mã số thuế: 0316297300</div>
+                <div data-key= "terms-address">Tầng 3 - Tòa nhà Văn Oanh - Số 54 Phan Đăng Lưu, P. Đức Nhuận, TP.HCM</div>
+                <div>Hotline: 0814 667 501 </div>
+                <div>Email: viki.construction.co@gmail.com</div>
+              </div>
+
+              <div class="sm:text-right shrink-0 space-y-1">
+                <div class="text-xs italic text-[#5A6E85]" data-key="t_sign_date">
+                  TP. Hồ Chí Minh, ngày 09 tháng 12 năm 2026
+                </div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-[#16315E]" data-key="t_sign_role">
+                  ĐẠI DIỆN BAN LÃNH ĐẠO
+                </div>
+                <div class="text-sm font-extrabold text-[#214080]" data-key="t_sign_company">
+                  CÔNG TY CỔ PHẦN XÂY DỰNG VIKI
+                </div>
+                <div class="text-[11px] text-[#5A6E85] pt-2" data-key="t_sign_note">
+                  (Đã ban hành &amp; áp dụng toàn hệ thống)
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Footer điều hướng nhanh trong trang -->
+          <div class="pt-6 border-t border-[#E6EAF2] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs sm:text-sm">
+            <a href="/privacy" class="font-bold text-[#214080] hover:underline" data-key="terms_link_privacy">
+              &larr; Xem Điều khoản bảo mật thông tin
+            </a>
+            <div class="flex items-center gap-4">
+              <a href="/projects" class="font-semibold text-[#5A6E85] hover:text-[#16315E]" data-key="terms_cta_projects">
+                Dự án tiêu biểu
+              </a>
+              <a href="/quote" class="px-4 py-2 rounded bg-[#214080] text-white font-semibold hover:bg-[#16315E] transition no-underline" data-key="terms_cta_quote">
+                Yêu cầu tư vấn &amp; báo giá
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

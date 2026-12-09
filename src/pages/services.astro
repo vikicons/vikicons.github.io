@@ -143,143 +143,426 @@ import Layout from '../layouts/layout.astro';
     </section>
 
     <!-- SECTION 3: ĐỊNH HƯỚNG PHÁT TRIỂN & CAM KẾT DỊCH VỤ -->
-    <section class="py-20 bg-white border-b border-[#E6EAF2]">
+    <section class="py-20 bg-white border-b border-[#E6EAF2]" id="service-orientation">
         <div class="container mx-auto px-4">
-            <div class="flex items-center gap-3 mb-12 pb-4 border-b-2 border-[#16315E]">
-                <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
-                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide" data-key="sec3_title">
+            <div class="flex items-center gap-3 mb-8 pb-4 border-b-2 border-[#16315E]">
+                <img
+                    src="/icon-hamburger-blue.png"
+                    alt="Biểu tượng định hướng phát triển dịch vụ VIKIcons"
+                    data-key="sec3_icon_alt"
+                    data-key-attr="alt"
+                    class="w-8 h-8 object-contain"
+                    onerror="this.style.display='none';"
+                >
+                <h2
+                    class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide"
+                    data-key="sec3_title"
+                >
                     ĐỊNH HƯỚNG PHÁT TRIỂN DỊCH VỤ
                 </h2>
-            </div> 
-
-            <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
-                
-                <div class="p-6 bg-[#FAF9F9] border-t-4 border-[#214080] shadow-sm">
-                    <div class="text-3xl font-black text-[#214080] mb-3">1</div>
-                    <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="dir_1_title">GIẢI PHÁP TOÀN DIỆN</h3>
-                    <p class="text-xs text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_1_desc">
-                        Cung cấp dịch vụ trọn gói từ khâu lập dự án, xin phép, thiết kế đến thi công hoàn thiện bàn giao đưa vào sử dụng.
-                    </p>
-                </div>
-
-                <div class="p-6 bg-[#FAF9F9] border-t-4 border-[#264ABC] shadow-sm">
-                    <div class="text-3xl font-black text-[#264ABC] mb-3">2</div>
-                    <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="dir_2_title">ĐA DẠNG HỆ SINH THÁI</h3>
-                    <p class="text-xs text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_2_desc">
-                        Mở rộng danh mục dịch vụ phục vụ đa ngành từ nhà xưởng công nghiệp nhẹ đến các tổ hợp kho vận và trang trại lớn.
-                    </p>
-                </div>
-
-                <div class="p-6 bg-[#FAF9F9] border-t-4 border-[#38B6FF] shadow-sm">
-                    <div class="text-3xl font-black text-[#38B6FF] mb-3">3</div>
-                    <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="dir_3_title">ĐỀ CAO SỰ HÀI LÒNG</h3>
-                    <p class="text-xs text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_3_desc">
-                        Lấy sự hài lòng và tín nhiệm của khách hàng làm thước đo cao nhất cho mọi thành công của tập thể VIKI.
-                    </p>
-                </div>
-
-                <div class="p-6 bg-[#FAF9F9] border-t-4 border-[#ED2424] shadow-sm">
-                    <div class="text-3xl font-black text-[#ED2424] mb-3">4</div>
-                    <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="dir_4_title">GIÁ TRỊ GIA TĂNG</h3>
-                    <p class="text-xs text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_4_desc">
-                        Không ngừng gia tăng các giá trị về mỹ thuật, độ bền và tính kinh tế vượt trội cho từng công trình dự án.
-                    </p>
-                </div>
-
             </div>
 
+            <!-- Đoạn mở đầu đi thẳng vào cách tiếp cận dịch vụ -->
+            <div class="max-w-4xl space-y-4 mb-12 text-sm sm:text-base text-[#5A6E85] leading-relaxed text-justify">
+                <p class="m-0" data-key="sec3_intro_1">
+                    Trong thực tế triển khai xây dựng công nghiệp và hạ tầng, rủi ro lớn nhất của chủ đầu tư thường nằm ở sự đứt gãy giữa khâu chuẩn bị hồ sơ, thiết kế, thi công và vận hành bàn giao. Định hướng phát triển dịch vụ của VIKI tập trung thu hẹp khoảng cách đó bằng cách tổ chức quy trình chặt chẽ, rõ trách nhiệm từ đầu đến cuối.
+                </p>
+                <p class="m-0 text-[#16315E]/90 font-medium" data-key="sec3_intro_2">
+                    Mỗi bước mở rộng dịch vụ đều bám sát nhu cầu sản xuất, lưu trữ và khai thác thực tế của doanh nghiệp, bảo đảm công trình đưa vào sử dụng ổn định và hiệu quả lâu dài.
+                </p>
+            </div>
+
+            <!-- 4 trụ cột mở rộng có màu viền phân tách rõ ràng -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Khung 01: Xanh dương (#214080) -->
+                <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#214080] border-x border-b border-[#214080]/30 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="text-3xl font-black text-[#214080] leading-none">01</div>
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0" data-key="dir_1_title">
+                            GIẢI PHÁP TOÀN DIỆN
+                        </h3>
+                        <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_1_desc">
+                            Cung cấp dịch vụ trọn gói từ khâu lập dự án, xin phép, thiết kế đến thi công hoàn thiện bàn giao đưa vào sử dụng.
+                        </p>
+                        <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_1_sub">
+                            Việc đồng bộ đầu mối giúp giảm chồng chéo khi xử lý hồ sơ kỹ thuật, điều chỉnh bản vẽ theo mặt bằng thực tế và kiểm soát tiến độ xuyên suốt các giai đoạn.
+                        </p>
+                    </div>
+                    <ul class="space-y-1.5 text-[12px] text-[#16315E] pt-4 m-0 pl-4 list-disc">
+                        <li data-key="dir_1_b1">Rà soát đồng bộ thiết kế và biện pháp thi công</li>
+                        <li data-key="dir_1_b2">Bàn giao gọn gàng, sẵn sàng vận hành</li>
+                    </ul>
+                </article>
+
+                <!-- Khung 02: Vàng (#EAB308) -->
+                <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#EAB308] border-x border-b border-[#EAB308]/40 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="text-3xl font-black text-[#CA8A04] leading-none">02</div>
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0" data-key="dir_2_title">
+                            ĐA DẠNG HỆ SINH THÁI
+                        </h3>
+                        <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_2_desc">
+                            Mở rộng danh mục dịch vụ phục vụ đa ngành từ nhà xưởng công nghiệp nhẹ đến các tổ hợp kho vận và trang trại lớn.
+                        </p>
+                        <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_2_sub">
+                            Mỗi loại hình công trình có đặc thù riêng về tải trọng nền, kết cấu khung, thoát nước và an toàn vận hành; VIKI điều chỉnh giải pháp thi công phù hợp từng bài toán cụ thể.
+                        </p>
+                    </div>
+                    <ul class="space-y-1.5 text-[12px] text-[#16315E] pt-4 m-0 pl-4 list-disc">
+                        <li data-key="dir_2_b1">Nhà xưởng sản xuất &amp; trung tâm kho vận</li>
+                        <li data-key="dir_2_b2">Hạ tầng nông nghiệp &amp; chăn nuôi quy mô lớn</li>
+                    </ul>
+                </article>
+
+                <!-- Khung 03: Xanh ngọc/lam sáng (#0EA5E9) -->
+                <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#0EA5E9] border-x border-b border-[#0EA5E9]/35 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="text-3xl font-black text-[#0284C7] leading-none">03</div>
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0" data-key="dir_3_title">
+                            ĐỀ CAO SỰ HÀI LÒNG
+                        </h3>
+                        <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_3_desc">
+                            Lấy sự hài lòng và tín nhiệm của khách hàng làm thước đo cao nhất cho mọi thành công của tập thể VIKI.
+                        </p>
+                        <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_3_sub">
+                            Sự tin cậy không đến từ lời hứa suông mà từ cách đội ngũ phản hồi nhanh trên công trường, trao đổi minh bạch khi có phát sinh và giữ vững cam kết chất lượng.
+                        </p>
+                    </div>
+                    <ul class="space-y-1.5 text-[12px] text-[#16315E] pt-4 m-0 pl-4 list-disc">
+                        <li data-key="dir_3_b1">Phối hợp sát sao với chủ đầu tư và tư vấn</li>
+                        <li data-key="dir_3_b2">Minh bạch tiến độ và chất lượng từng hạng mục</li>
+                    </ul>
+                </article>
+
+                <!-- Khung 04: Đỏ (#ED2424) -->
+                <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#ED2424] border-x border-b border-[#ED2424]/35 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="text-3xl font-black text-[#ED2424] leading-none">04</div>
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0" data-key="dir_4_title">
+                            GIÁ TRỊ GIA TĂNG
+                        </h3>
+                        <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_4_desc">
+                            Không ngừng gia tăng các giá trị về mỹ thuật, độ bền và tính kinh tế vượt trội cho từng công trình dự án.
+                        </p>
+                        <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_4_sub">
+                            Tối ưu giải pháp ngay từ giai đoạn thi công giúp cân bằng chi phí đầu tư ban đầu với chi phí bảo trì, sửa chữa về sau, giữ công trình bền vững theo thời gian.
+                        </p>
+                    </div>
+                    <ul class="space-y-1.5 text-[12px] text-[#16315E] pt-4 m-0 pl-4 list-disc">
+                        <li data-key="dir_4_b1">Tối ưu chi phí vòng đời khai thác công trình</li>
+                        <li data-key="dir_4_b2">Chú trọng công năng, thẩm mỹ và độ bền kết cấu</li>
+                    </ul>
+                </article>
+
+            </div>
         </div>
     </section>
 
     <!-- SECTION 4: AN TOÀN & CHẤT LƯỢNG THI CÔNG -->
     <section class="py-20 bg-[#16315E] text-white border-b border-[#E6EAF2]" id="safety-quality">
         <div class="container mx-auto px-4">
-            <div class="flex items-center gap-3 mb-12 pb-4 border-b-2 border-[#FAF9F9]">
-                <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
-                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF9F9] m-0 uppercase tracking-wide" data-key="sec4_title">
+            <!-- Tiêu đề section -->
+            <div class="flex items-center gap-3 mb-10 pb-4 border-b-2 border-[#FAF9F9]">
+                <img
+                    src="/icon-hamburger-blue.png"
+                    alt="Biểu tượng an toàn và chất lượng thi công VIKIcons"
+                    data-key="sec4_icon_alt"
+                    data-key-attr="alt"
+                    class="w-8 h-8 object-contain"
+                    onerror="this.style.display='none';"
+                >
+                <h2
+                    class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF9F9] m-0 uppercase tracking-wide"
+                    data-key="sec4_title"
+                >
                     AN TOÀN &amp; CHẤT LƯỢNG
                 </h2>
-            </div> 
+            </div>
 
-            <p class="text-slate-200 text-sm sm:text-base max-w-3xl mb-12 leading-relaxed text-justify" data-key="sec4_desc">
-                Tại VIKI, an toàn và chất lượng là hai yếu tố hàng đầu không thể thỏa hiệp. Chúng tôi áp dụng nghiêm ngặt các quy trình kiểm định an toàn lao động và tiêu chuẩn kỹ thuật xây dựng tiên tiến nhất vào từng hạng mục thi công thực tế.
-            </p>
+            <!-- Đoạn giới thiệu mở rộng -->
+            <div class="max-w-4xl space-y-4 mb-12 text-slate-200 text-sm sm:text-base leading-relaxed text-justify">
+                <p class="m-0" data-key="sec4_desc_1">
+                    Tại VIKI, an toàn và chất lượng là hai yếu tố hàng đầu không thể thỏa hiệp. Chúng tôi áp dụng nghiêm ngặt các quy trình kiểm định an toàn lao động và tiêu chuẩn kỹ thuật xây dựng tiên tiến nhất vào từng hạng mục thi công thực tế, từ giai đoạn chuẩn bị mặt bằng, xử lý nền móng, lắp dựng kết cấu thép nhịp lớn đến hoàn thiện hạ tầng kỹ thuật và hệ thống cơ điện (M&amp;E).
+                </p>
+                <p class="m-0 text-slate-300" data-key="sec4_desc_2">
+                    Mỗi công trường do VIKI triển khai đều vận hành theo kỷ luật kiểm tra liên tục giữa chỉ huy trưởng, kỹ sư HSE, đội ngũ QA/QC và tư vấn giám sát, nhằm bảo đảm an toàn cho con người, giữ vững tiến độ cam kết và mang lại công trình bền vững lâu dài cho chủ đầu tư.
+                </p>
+            </div>
 
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
-                    <img src="/img/anToanChatLuong001.png" alt="Thi công an toàn VIKI" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+            <!-- Khối trụ cột trọng tâm mở rộng -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="rounded-xl bg-white/5 border border-white/15 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-[#5FD1C1] mb-2" data-key="sec4_p1_tag">01 / HSE</div>
+                        <h3 class="text-base sm:text-lg font-bold text-white mb-3" data-key="sec4_p1_title">An toàn lao động tuyệt đối</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-key="sec4_p1_desc">
+                            Tuân thủ đầy đủ trang bị bảo hộ cá nhân, che chắn an toàn trên cao, an toàn điện và huấn luyện định kỳ cho toàn bộ nhân sự trên công trường.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-200 border-t border-white/10 pt-4 m-0 pl-4 list-disc">
+                        <li data-key="sec4_p1_b1">Kiểm tra trang bị bảo hộ cá nhân (nón, giày, dây an toàn) trước mỗi ca làm việc.</li>
+                        <li data-key="sec4_p1_b2">Rào chắn cảnh báo, lan can an toàn tại khu vực thi công trên cao, hố đào và thiết bị nâng.</li>
+                        <li data-key="sec4_p1_b3">Họp giao ban an toàn đầu ngày, đánh giá rủi ro theo từng công việc đặc thù.</li>
+                    </ul>
                 </div>
-                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
-                    <img src="/img/anToanChatLuong002.png" alt="Kiểm tra kỹ thuật công trình" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+
+                <div class="rounded-xl bg-white/5 border border-white/15 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-[#5FD1C1] mb-2" data-key="sec4_p2_tag">02 / QA &amp; QC</div>
+                        <h3 class="text-base sm:text-lg font-bold text-white mb-3" data-key="sec4_p2_title">Kiểm soát chất lượng chặt chẽ</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-key="sec4_p2_desc">
+                            Kiểm định vật tư đầu vào, giám sát chặt chẽ từng công đoạn kết cấu, hoàn thiện và hệ thống cơ điện (M&amp;E) theo tiêu chuẩn kỹ thuật.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-200 border-t border-white/10 pt-4 m-0 pl-4 list-disc">
+                        <li data-key="sec4_p2_b1">Đối chiếu chứng chỉ xuất xứ, thí nghiệm vật liệu trước khi đưa vào công trình.</li>
+                        <li data-key="sec4_p2_b2">Nghiệm thu nội bộ từng bước chuyển giai đoạn trước khi nghiệm thu với chủ đầu tư.</li>
+                        <li data-key="sec4_p2_b3">Lưu trữ đầy đủ hồ sơ chất lượng, nhật ký thi công và biên bản kiểm định rõ ràng.</li>
+                    </ul>
                 </div>
-                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
-                    <img src="/img/anToanChatLuong003.png" alt="Kỹ sư giám sát thi công" class="w-full h-full object-cover hover:scale-105 transition duration-300">
-                </div>
-                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
-                    <img src="/img/anToanChatLuong004.png" alt="Dự án hoàn thành VIKI" class="w-full h-full object-cover hover:scale-105 transition duration-300">
-                </div>
-                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800 hidden sm:block">
-                    <img src="/img/nhaMayKspHaiDuong001.png" alt="Hạ tầng khu công nghiệp" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+
+                <div class="rounded-xl bg-white/5 border border-white/15 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-[#5FD1C1] mb-2" data-key="sec4_p3_tag">03 / COMPLIANCE</div>
+                        <h3 class="text-base sm:text-lg font-bold text-white mb-3" data-key="sec4_p3_title">PCCC &amp; Môi trường bền vững</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-key="sec4_p3_desc">
+                            Vận hành công trường gọn gàng, kiểm soát tiếng ồn, bụi bẩn, thoát nước và đáp ứng các quy định về phòng cháy chữa cháy.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-200 border-t border-white/10 pt-4 m-0 pl-4 list-disc">
+                        <li data-key="sec4_p3_b1">Bố trí phương tiện chữa cháy tại chỗ, quản lý vật liệu dễ cháy và công tác hàn cắt.</li>
+                        <li data-key="sec4_p3_b2">Phun ẩm giảm bụi, che chắn xe vận chuyển và tổ chức thu gom chất thải đúng quy định.</li>
+                        <li data-key="sec4_p3_b3">Giữ gìn trật tự, vệ sinh công trường và hạn chế tác động đến khu vực lân cận.</li>
+                    </ul>
                 </div>
             </div>
 
+            <!-- Khối cam kết bàn giao & vận hành -->
+            <div class="rounded-xl bg-white/5 border border-white/15 p-6 mb-12 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-8 space-y-2">
+                    <div class="text-xs font-bold uppercase tracking-wider text-[#5FD1C1]" data-key="sec4_commit_tag">CAM KẾT THỰC THI TẠI CÔNG TRƯỜNG</div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white m-0" data-key="sec4_commit_title">Minh bạch quy trình — Bền vững từng hạng mục bàn giao</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed m-0 text-justify" data-key="sec4_commit_desc">
+                        Mọi hạng mục thi công đều được lập kế hoạch tiến độ chi tiết, theo dõi sát sao điểm nghẽn kỹ thuật và phối hợp đồng bộ giữa các tổ đội để bàn giao công trình đúng chuẩn thiết kế, an toàn khi đưa vào khai thác và tối ưu chi phí vận hành dài hạn.
+                    </p>
+                </div>
+                <div class="lg:col-span-4 grid grid-cols-2 gap-3 text-center">
+                    <div class="rounded-lg bg-[#16315E]/80 border border-white/15 p-3.5">
+                        <div class="text-lg sm:text-xl font-extrabold text-[#5FD1C1]" data-key="sec4_stat1_val">100%</div>
+                        <div class="text-[11px] text-slate-300 mt-0.5" data-key="sec4_stat1_label">Tuân thủ quy trình kiểm tra</div>
+                    </div>
+                    <div class="rounded-lg bg-[#16315E]/80 border border-white/15 p-3.5">
+                        <div class="text-lg sm:text-xl font-extrabold text-[#5FD1C1]" data-key="sec4_stat2_val">24/7</div>
+                        <div class="text-[11px] text-slate-300 mt-0.5" data-key="sec4_stat2_label">Giám sát kỹ thuật &amp; hiện trường</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tiêu đề thư viện ảnh -->
+            <h3 class="text-sm sm:text-base font-bold uppercase tracking-wider text-[#FAF9F9] mb-4" data-key="sec4_gallery_title">
+                Hình ảnh thực tế tại công trường
+            </h3>
+
+            <!-- Lưới ảnh -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
+                    <img
+                        src="/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-007.webp"
+                        alt="Thi công an toàn tại công trường VIKI"
+                        data-key="sec4_img1_alt"
+                        data-key-attr="alt"
+                        class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                    >
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
+                    <img
+                        src="/img/imgProjects/nha-may-kho-bff/nha-may-kho-bff-007.webp"
+                        alt="Kiểm tra kỹ thuật công trình VIKI"
+                        data-key="sec4_img2_alt"
+                        data-key-attr="alt"
+                        class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                    >
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
+                    <img
+                        src="/img/imgProjects/aac-bac-giang-gd2/aac-bac-giang-gd2-005.webp"
+                        alt="Kỹ sư giám sát thi công công trình VIKI"
+                        data-key="sec4_img3_alt"
+                        data-key-attr="alt"
+                        class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                    >
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
+                    <img
+                        src="/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-005.webp"
+                        alt="Hạng mục công trình thực tế của VIKI"
+                        data-key="sec4_img4_alt"
+                        data-key-attr="alt"
+                        class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                    >
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800 hidden sm:block">
+                    <img
+                        src="/img/imgProjects/aac-bac-giang-gd1/aac-bac-giang-gd1-007.webp"
+                        alt="Hạ tầng công nghiệp thi công bởi VIKI"
+                        data-key="sec4_img5_alt"
+                        data-key-attr="alt"
+                        class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                    >
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- SECTION 5: THIẾT BỊ THI CÔNG -->
-    <section class="py-20 bg-white" id="equipment">
+    <section class="py-20 bg-white border-b border-[#E6EAF2]" id="equipment">
         <div class="container mx-auto px-4">
-            <div class="flex items-center gap-3 mb-12 pb-4 border-b-2 border-[#16315E]">
-                <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
-                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide" data-key="sec5_title">
+            <!-- Tiêu đề section -->
+            <div class="flex items-center gap-3 mb-8 pb-4 border-b-2 border-[#16315E]">
+                <img
+                    src="/icon-hamburger-blue.png"
+                    alt="Biểu tượng hạng mục thiết bị thi công VIKIcons"
+                    data-key="sec5_icon_alt"
+                    data-key-attr="alt"
+                    class="w-8 h-8 object-contain"
+                    onerror="this.style.display='none';"
+                >
+                <h2
+                    class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide"
+                    data-key="sec5_title"
+                >
                     THIẾT BỊ THI CÔNG
                 </h2>
             </div>
 
-            <p class="text-[#5A6E85] text-sm sm:text-base max-w-3xl mb-12 leading-relaxed text-justify" data-key="sec5_desc">
-                Với hệ thống thiết bị thi công hiện đại, đồng bộ và luôn được bảo dưỡng định kỳ, VIKI tự chủ hoàn toàn tiến độ triển khai các dự án quy mô lớn trên toàn quốc.
-            </p>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
-                <div class="bg-[#FAF9F9] border border-[#E6EAF2] rounded-lg overflow-hidden shadow-sm">
-                    <div class="h-56 bg-slate-100 overflow-hidden">
-                        <img src="/img/thietBiThiCong001.png" alt="Cẩu tháp thi công" class="w-full h-full object-cover hover:scale-105 transition duration-300">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="eq_1_title">Hệ Thống Cẩu Tháp</h3>
-                        <p class="text-xs text-[#5A6E85] leading-relaxed m-0" data-key="eq_1_desc">
-                            Trang bị các dòng cẩu tháp công suất lớn đáp ứng hoạt động nâng hạ vật liệu xây dựng ở độ cao phức tạp.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="bg-[#FAF9F9] border border-[#E6EAF2] rounded-lg overflow-hidden shadow-sm">
-                    <div class="h-56 bg-slate-100 overflow-hidden">
-                        <img src="/img/thietBiThiCong002.png" alt="Cẩu tháp Poma MR 438" class="w-full h-full object-cover hover:scale-105 transition duration-300">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="eq_2_title">Cẩu Tháp Poma MR 438 (24T)</h3>
-                        <p class="text-xs text-[#5A6E85] leading-relaxed m-0" data-key="eq_2_desc">
-                            Thiết bị chuyên dụng tải trọng cao, vận hành ổn định trong các điều kiện thi công công nghiệp nặng.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="bg-white border border-[#E6EAF2] rounded-lg overflow-hidden shadow-sm">
-                    <div class="h-56 bg-slate-100 overflow-hidden">
-                        <img src="/img/thietBiThiCong003.png" alt="Vận thăng HOIST" class="w-full h-full object-cover hover:scale-105 transition duration-300">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="eq_3_title">Vận Thăng (HOIST)</h3>
-                        <p class="text-xs text-[#5A6E85] leading-relaxed m-0" data-key="eq_3_desc">
-                            Hệ thống vận thăng chở vật tư và nhân sự an toàn, linh hoạt trên các tầng cao của công trình.
-                        </p>
-                    </div>
-                </div>
-
+            <!-- Đoạn giới thiệu tổng quan -->
+            <div class="max-w-4xl mb-12 space-y-3">
+                <p
+                    class="text-[#5A6E85] text-sm sm:text-base leading-relaxed text-justify m-0"
+                    data-key="sec5_desc"
+                >
+                    Với hệ thống thiết bị thi công hiện đại, đồng bộ và luôn được bảo dưỡng định kỳ, VIKI tự chủ hoàn toàn tiến độ triển khai các dự án quy mô lớn trên toàn quốc.
+                </p>
+                <p
+                    class="text-xs sm:text-sm text-[#5A6E85] leading-relaxed text-justify m-0"
+                    data-key="sec5_desc_2"
+                >
+                    Việc chủ động lực lượng máy móc nâng hạ, thiết bị chuyên dụng và kiểm định an toàn định kỳ giúp công trường vận hành liền mạch, giảm phụ thuộc thuê ngoài và kiểm soát chặt chẽ tiến độ ở các hạng mục nhà xưởng, kho vận và hạ tầng quy mô lớn.
+                </p>
             </div>
 
+            <!-- Danh sách thiết bị chủ lực (3 cột đồng bộ, khung ảnh lớn hơn) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Thiết bị 1 -->
+                <article class="bg-[#FAF9F9] border border-[#E6EAF2] rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <div class="h-64 sm:h-72 lg:h-80 bg-slate-100 overflow-hidden relative">
+                        <img
+                            src="/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-010.webp"
+                            alt="Hệ thống cẩu tháp nâng hạ vật liệu thi công dự án công nghiệp VIKIcons"
+                            data-key="eq_1_img_alt"
+                            data-key-attr="alt"
+                            class="w-full h-full object-cover object-center hover:scale-105 transition duration-300"
+                            onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                        >
+                        <span
+                            class="absolute top-3 left-3 bg-[#16315E]/90 text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded"
+                            data-key="eq_1_badge"
+                        >
+                            Nâng hạ trọng tải lớn
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="eq_1_title">
+                                Hệ Thống Cẩu Tháp
+                            </h3>
+                            <p class="text-xs sm:text-sm text-[#5A6E85] leading-relaxed m-0" data-key="eq_1_desc">
+                                Trang bị các dòng cẩu tháp công suất lớn đáp ứng hoạt động nâng hạ vật liệu xây dựng ở độ cao phức tạp.
+                            </p>
+                        </div>
+                        <ul class="space-y-1.5 text-xs text-[#5A6E85] border-t border-[#E6EAF2] pt-3 m-0 pl-4 list-disc">
+                            <li data-key="eq_1_b1">Vận hành ổn định cho vật tư kết cấu, thép và vật liệu hoàn thiện.</li>
+                            <li data-key="eq_1_b2">Kiểm định kỹ thuật định kỳ, đảm bảo an toàn trong suốt vòng đời dự án.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Thiết bị 2 -->
+                <article class="bg-[#FAF9F9] border border-[#E6EAF2] rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <div class="h-64 sm:h-72 lg:h-80 bg-slate-100 overflow-hidden relative">
+                        <img
+                            src="/img/cau-thap-Potain-mr418.webp"
+                            alt="Cẩu tháp Potain MR 418 tải trọng 24 tấn thi công công nghiệp nặng VIKIcons"
+                            data-key="eq_2_img_alt"
+                            data-key-attr="alt"
+                            class="w-full h-full object-cover object-center hover:scale-105 transition duration-300"
+                            onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                        >
+                        <span
+                            class="absolute top-3 left-3 bg-[#214080]/95 text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded"
+                            data-key="eq_2_badge"
+                        >
+                            Tải trọng 24T
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="eq_2_title">
+                                Cẩu Tháp Potain MR 418 (24T)
+                            </h3>
+                            <p class="text-xs sm:text-sm text-[#5A6E85] leading-relaxed m-0" data-key="eq_2_desc">
+                                Thiết bị chuyên dụng tải trọng cao, vận hành ổn định trong các điều kiện thi công công nghiệp nặng.
+                            </p>
+                        </div>
+                        <ul class="space-y-1.5 text-xs text-[#5A6E85] border-t border-[#E6EAF2] pt-3 m-0 pl-4 list-disc">
+                            <li data-key="eq_2_b1">Đáp ứng các cấu kiện nặng và nhịp thi công đòi hỏi độ chính xác cao.</li>
+                            <li data-key="eq_2_b2">Tối ưu thời gian trung chuyển vật liệu trên mặt bằng công trường lớn.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Thiết bị 3 -->
+                <article class="bg-[#FAF9F9] border border-[#E6EAF2] rounded-xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <div class="h-64 sm:h-72 lg:h-80 bg-slate-100 overflow-hidden relative">
+                        <img
+                            src="/img/van-thang-hoist.webp"
+                            alt="Hệ thống vận thăng Hoist chở vật tư và nhân sự thi công công trình VIKIcons"
+                            data-key="eq_3_img_alt"
+                            data-key-attr="alt"
+                            class="w-full h-full object-cover object-center hover:scale-105 transition duration-300"
+                            onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                        >
+                        <span
+                            class="absolute top-3 left-3 bg-[#16315E]/90 text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded"
+                            data-key="eq_3_badge"
+                        >
+                            Vận chuyển dọc linh hoạt
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-lg font-bold uppercase text-[#16315E] mb-2" data-key="eq_3_title">
+                                Vận Thăng (HOIST)
+                            </h3>
+                            <p class="text-xs sm:text-sm text-[#5A6E85] leading-relaxed m-0" data-key="eq_3_desc">
+                                Hệ thống vận thăng chở vật tư và nhân sự an toàn, linh hoạt trên các tầng cao của công trình.
+                            </p>
+                        </div>
+                        <ul class="space-y-1.5 text-xs text-[#5A6E85] border-t border-[#E6EAF2] pt-3 m-0 pl-4 list-disc">
+                            <li data-key="eq_3_b1">Rút ngắn thời gian di chuyển vật tư nhẹ và đội ngũ kỹ thuật/thi công.</li>
+                            <li data-key="eq_3_b2">Trang bị cơ cấu phanh hãm an toàn và kiểm soát tải trọng chặt chẽ.</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
         </div>
     </section>
 
