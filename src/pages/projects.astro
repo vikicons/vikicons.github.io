@@ -114,14 +114,14 @@ for (const [path, json] of Object.entries(dictFiles)) {
                 <div class="lg:col-span-3">
 
                     <!-- 1. GIAO DIỆN MOBILE, FOLDABLES & IPAD (Dưới màn hình lg: < 1024px) -->
-                    <div class="block lg:hidden bg-white p-3 sm:p-4 rounded-xl border border-[#E6EAF2] shadow-sm space-y-2">
+                    <div class="block lg:hidden bg-white p-3 sm:p-4 rounded-xl border border-[#E6EAF2] shadow-sm space-y-2.5">
                         
-                        <!-- Tiêu đề Dự án biểu tượng (Không phải nút chọn trạng thái lọc) -->
+                        <!-- Tiêu đề Dự án biểu tượng -->
                         <div class="pb-2 border-b border-[#E6EAF2]">
                             <div class="text-xs font-extrabold uppercase tracking-wider text-[#16315E]" data-key="proj_sidebar_featured">Featured Project</div>
                         </div>
 
-                        <!-- Nhóm 1: Nút chọn trạng thái (Mặc định "All Projects" được chọn nền xanh chữ trắng) -->
+                        <!-- Nhóm 1: Tất cả dự án -->
                         <div class="flex items-center gap-1.5 overflow-x-auto scrollbar-none pt-1">
                             <button type="button" data-filter="all" class="filter-btn shrink-0 text-xs font-bold px-3 py-1.5 rounded-lg bg-[#214080] text-white transition shadow-sm border border-[#214080]" data-key="proj_sidebar_all">All Projects</button>
                         </div>
@@ -145,6 +145,21 @@ for (const [path, json] of Object.entries(dictFiles)) {
                             </div>
                         </div>
 
+                        <!-- Nhóm 4: Listbox Sắp xếp theo thời gian -->
+                        <div class="pt-2 border-t border-[#E6EAF2]">
+                            <label for="mobile-sort-select" class="block text-[11px] font-bold text-[#16315E] uppercase tracking-wider mb-1.5 sort-label">
+                                Sắp xếp thời gian
+                            </label>
+                            <select
+                                id="mobile-sort-select"
+                                aria-label="Sắp xếp dự án"
+                                class="sort-select w-full rounded-lg border border-[#E6EAF2] bg-[#FAF9F9] px-3 py-2 text-xs font-semibold text-[#16315E] focus:border-[#214080] focus:bg-white focus:outline-none cursor-pointer"
+                            >
+                                <option value="newest" style="text-align: center;">Mới nhất</option>
+                                <option value="oldest" style="text-align: center;">Cũ nhất</option>
+                            </select>
+                        </div>
+
                     </div>
 
                     <!-- 2. GIAO DIỆN DESKTOP / LAPTOP (Từ màn hình lg: >= 1024px trở lên) -->
@@ -154,7 +169,6 @@ for (const [path, json] of Object.entries(dictFiles)) {
                             
                             <ul class="space-y-3 font-medium list-none p-0 m-0">
                                 <li>
-                                    <!-- Nút All Projects mặc định khi vào trang -->
                                     <button type="button" data-filter="all" class="filter-btn text-[#214080] font-bold transition text-left w-full bg-transparent p-0 cursor-pointer border-0 border-l-[3px] border-solid border-[#214080] pl-3 text-sm" data-key="proj_sidebar_all">All Projects</button>
                                 </li>
                             </ul>
@@ -175,6 +189,26 @@ for (const [path, json] of Object.entries(dictFiles)) {
                                 <li><button type="button" data-filter="central" class="filter-btn text-[#5A6E85] hover:text-[#214080] transition text-left w-full bg-transparent border-0 p-0 cursor-pointer text-sm" data-key="region_central">Central Region</button></li>
                                 <li><button type="button" data-filter="south" class="filter-btn text-[#5A6E85] hover:text-[#214080] transition text-left w-full bg-transparent border-0 p-0 cursor-pointer text-sm" data-key="region_south">Southern Region</button></li>
                             </ul>
+                        </div>
+
+                        <!-- Listbox Sắp xếp theo thời gian -->
+                        <div class="pt-4 border-t border-[#E6EAF2]">
+                            <label for="desktop-sort-select" class="block text-sm font-bold text-[#16315E] uppercase tracking-wider mb-3 sort-label">
+                                Sắp xếp dự án
+                            </label>
+                            <div class="relative">
+                                <select
+                                    id="desktop-sort-select"
+                                    aria-label="Sắp xếp dự án"
+                                    class="sort-select w-full appearance-none rounded-lg border border-[#E6EAF2] bg-[#FAF9F9] px-3.5 py-2.5 pr-9 text-sm font-semibold text-[#16315E] hover:border-[#214080] focus:border-[#214080] focus:bg-white focus:outline-none transition cursor-pointer"
+                                >
+                                    <option value="newest" style="text-align: center;">Mới nhất</option>
+                                    <option value="oldest" style="text-align: center;">Cũ nhất</option>
+                                </select>
+                                <svg class="pointer-events-none w-4 h-4 text-[#214080] absolute right-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </div>
                         </div>
                     </aside>
 
@@ -209,22 +243,22 @@ for (const [path, json] of Object.entries(dictFiles)) {
                 <div id="testimonial-slider-wrapper" class="overflow-hidden relative my-10 sm:my-4">
                     <div id="testimonial-track" class="flex transition-transform duration-700 ease-in-out">
 
-                        <!-- KHÁCH HÀNG 1 (Gốc) -->
+                        <!-- KHÁCH HÀNG 1 -->
                         <div class="w-full shrink-0 px-2 sm:px-4">
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
                                     <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/khachHang.png" alt="Đại diện Ban Quản lý Dự án Đầu tư" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                        <img src="/img/client01.webp" alt="Đại diện Ban Quản lý Dự án Đầu tư" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
                                 <div class="lg:col-span-9 space-y-4">
                                     <blockquote class="text-base text-[#5A6E85] italic text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_1">
-                                        "Chất lượng xây dựng và năng lực điều hành dự án của VIKI được thể hiện rất rõ ràng ở các công trình thực tế. Đội ngũ kỹ sư làm việc tận tâm, chuyên nghiệp, giữ vững cam kết về tiến độ và tiêu chuẩn kỹ thuật khắt khe. Chúng tôi vô cùng hài lòng và mong muốn tiếp tục hợp tác trong các dự án quy mô lớn tiếp theo."
+                                        "VIKI bám sát tiến độ từng hạng mục ngay từ giai đoạn triển khai ban đầu, phối hợp rõ ràng và minh bạch với chủ đầu tư. Các giải pháp thi công được đề xuất thực tế, giúp công trình vận hành ổn định và đáp ứng đúng kỳ vọng."
                                     </blockquote>
                                     <div class="pt-2">
                                         <div class="text-sm font-bold text-[#16315E] uppercase" data-key="testimonial_pos_1">ĐẠI DIỆN BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ</div>
-                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_1">Đối tác chiến lược & Chủ đầu tư các khu công nghiệp trọng điểm</div>
+                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_1">Chủ đầu tư Dự án Công nghiệp & Kho vận</div>
                                     </div>
                                 </div>
                             </div>
@@ -235,17 +269,17 @@ for (const [path, json] of Object.entries(dictFiles)) {
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
                                     <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/khachHang2.png" alt="Giám đốc Khối Hạ tầng Công nghiệp" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                        <img src="/img/client02.webp" alt="Giám đốc Khối Hạ tầng & Xây dựng" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
                                 <div class="lg:col-span-9 space-y-4">
-                                    <blockquote class="text-base text-[#5A6E85] italic   text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_2">
-                                        "VIKI đã chứng minh năng lực thi công tổng thầu vượt trội trong gói thầu mở rộng nhà xưởng sản xuất linh kiện điện tử của chúng tôi. Công tác an toàn lao động và kiểm soát chất lượng vật tư được thực hiện bài bản, giúp nhà máy đi vào vận hành đúng kế hoạch."
+                                    <blockquote class="text-base text-[#5A6E85] italic text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_2">
+                                        "Với đặc thù nhà xưởng sản xuất linh kiện điện tử yêu cầu độ chính xác cao và an toàn nghiêm ngặt, đội ngũ VIKI duy trì kỷ luật công trường tốt và kiểm soát chất lượng vật tư bài bản, giúp nhà máy đưa vào sử dụng đúng kế hoạch."
                                     </blockquote>
                                     <div class="pt-2">
                                         <div class="text-sm font-bold text-[#16315E] uppercase" data-key="testimonial_pos_2">GIÁM ĐỐC KHỐI HẠ TẦNG & XÂY DỰNG</div>
-                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_2">Tập đoàn Sản xuất Linh kiện Điện tử Công nghệ cao</div>
+                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_2">Doanh nghiệp Sản xuất Linh kiện Điện tử</div>
                                     </div>
                                 </div>
                             </div>
@@ -256,17 +290,17 @@ for (const [path, json] of Object.entries(dictFiles)) {
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
                                     <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/khachHang3.png" alt="Trưởng ban Phát triển Trang trại Chăn nuôi" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                        <img src="/img/client03.webp" alt="Trưởng ban Phát triển Dự án Nông nghiệp" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
                                 <div class="lg:col-span-9 space-y-4">
-                                    <blockquote class="text-base text-[#5A6E85] italic   text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_3">
-                                        "Với đặc thù khắt khe về an toàn sinh học và kết cấu hạ tầng nông nghiệp công nghệ cao, VIKI đã đưa ra các giải pháp kỹ thuật tối ưu, tiết kiệm chi phí vận hành dài hạn. Sự phối hợp nhịp nhàng giữa ban chỉ huy công trường và chủ đầu tư là điểm cộng rất lớn."
+                                    <blockquote class="text-base text-[#5A6E85] italic text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_3">
+                                        "Hạng mục trang trại chăn nuôi đòi hỏi sự chặt chẽ về kết cấu, thoát nước và tiêu chuẩn an toàn sinh học. VIKI xử lý linh hoạt các yêu cầu kỹ thuật ngoài hiện trường và giữ nhịp thi công đều đặn cho toàn dự án."
                                     </blockquote>
                                     <div class="pt-2">
                                         <div class="text-sm font-bold text-[#16315E] uppercase" data-key="testimonial_pos_3">TRƯỞNG BAN PHÁT TRIỂN DỰ ÁN NÔNG NGHIỆP</div>
-                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_3">Doanh nghiệp Đầu tư Hệ thống Trang trại & Chế biến Thực phẩm</div>
+                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_3">Đơn vị Đầu tư Hạ tầng Chăn nuôi & Thực phẩm</div>
                                     </div>
                                 </div>
                             </div>
@@ -277,17 +311,17 @@ for (const [path, json] of Object.entries(dictFiles)) {
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
                                     <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/khachHang4.png" alt="Giám đốc Vận hành Chuỗi Kho vận" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                        <img src="/img/client04.webp" alt="Giám đốc Vận hành & Logistics" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
                                 <div class="lg:col-span-9 space-y-4">
-                                    <blockquote class="text-base text-[#5A6E85]   italic text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_4">
-                                        "Hệ thống nhà kho tiêu chuẩn và hạ tầng kỹ thuật đồng bộ do VIKI thi công đáp ứng trọn vẹn các tiêu chuẩn quốc tế về tải trọng sàn và phòng cháy chữa cháy. Chúng tôi đánh giá cao tinh thần trách nhiệm và sự minh bạch trong suốt quá trình triển khai dự án."
+                                    <blockquote class="text-base text-[#5A6E85] italic text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_4">
+                                        "Hệ thống nhà xưởng và khu kho vận do VIKI thi công chú trọng vào độ bền kết cấu, tải trọng nền và sự đồng bộ hạ tầng. Quá trình trao đổi, báo cáo tiến độ rõ ràng giúp phía vận hành chủ động kế hoạch tiếp nhận."
                                     </blockquote>
                                     <div class="pt-2">
                                         <div class="text-sm font-bold text-[#16315E] uppercase" data-key="testimonial_pos_4">GIÁM ĐỐC VẬN HÀNH & LOGISTICS</div>
-                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_4">Công ty Cổ phần Kho vận & Trung tâm Phân phối Miền Nam</div>
+                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_4">Hệ thống Kho bãi & Trung tâm Phân phối</div>
                                     </div>
                                 </div>
                             </div>
@@ -298,17 +332,17 @@ for (const [path, json] of Object.entries(dictFiles)) {
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
                                     <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/khachHang5.png" alt="Đại diện Chủ đầu tư Khu công nghiệp" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                        <img src="/img/client05.webp" alt="Phó Tổng Giám đốc Kỹ thuật" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
                                 <div class="lg:col-span-9 space-y-4">
-                                    <blockquote class="text-base text-[#5A6E85]   italic text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_5">
-                                        "Dù điều kiện thời tiết miền Trung có nhiều biến động, đội ngũ VIKI vẫn bám sát tiến độ từng hạng mục, chủ động đề xuất phương án thi công linh hoạt mà không làm ảnh hưởng đến chất lượng kết cấu công trình. Đây là đối tác xây dựng rất đáng tin cậy."
+                                    <blockquote class="text-base text-[#5A6E85] italic text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_5">
+                                        "Dù điều kiện thời tiết khu vực thường xuyên thay đổi, ban chỉ huy công trường của VIKI vẫn chủ động điều phối nhân lực và vật tư để giữ tiến độ chung mà không làm giảm chất lượng hoàn thiện của từng hạng mục."
                                     </blockquote>
                                     <div class="pt-2">
                                         <div class="text-sm font-bold text-[#16315E] uppercase" data-key="testimonial_pos_5">PHÓ TỔNG GIÁM ĐỐC KỸ THUẬT</div>
-                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_5">Chủ đầu tư Tổ hợp Công nghiệp Chế biến Khu vực Miền Trung</div>
+                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_5">Chủ đầu tư Nhà máy & Hạ tầng Khu công nghiệp</div>
                                     </div>
                                 </div>
                             </div>
@@ -319,17 +353,17 @@ for (const [path, json] of Object.entries(dictFiles)) {
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
                                     <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/khachHang6.png" alt="Trưởng phòng Quản lý Chất lượng Dự án" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                        <img src="/img/client06.webp" alt="Trưởng phòng Quản lý Chất lượng (QA/QC)" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
                                 <div class="lg:col-span-9 space-y-4">
-                                    <blockquote class="text-base text-[#5A6E85] italic text-justify leading-relaxed m-0   border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_6">
-                                        "Từ khâu lập biện pháp thi công đến nghiệm thu bàn giao và bảo hành sau dự án, VIKI luôn giữ tác phong chuẩn mực, phản hồi nhanh chóng mọi yêu cầu từ phía tư vấn giám sát. Chúng tôi hoàn toàn yên tâm khi giao phó các hạng mục trọng điểm cho VIKI."
+                                    <blockquote class="text-base text-[#5A6E85] italic text-justify leading-relaxed m-0 border-l-4 border-[#214080] pl-5 pr-5" data-key="testimonial_quote_6">
+                                        "Từ khâu chuẩn bị hồ sơ biện pháp thi công đến nghiệm thu bàn giao, đội ngũ VIKI làm việc cẩn trọng, tiếp nhận góp ý nhanh và hoàn thiện các chi tiết kỹ thuật đầy đủ, tạo sự yên tâm khi phối hợp lâu dài."
                                     </blockquote>
                                     <div class="pt-2">
                                         <div class="text-sm font-bold text-[#16315E] uppercase" data-key="testimonial_pos_6">TRƯỞNG PHÒNG QUẢN LÝ CHẤT LƯỢNG (QA/QC)</div>
-                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_6">Đơn vị Tư vấn Giám sát & Phát triển Hạ tầng Khu công nghiệp</div>
+                                        <div class="text-xs text-[#5A6E85] mt-1" data-key="testimonial_desc_6">Đơn vị Quản lý & Giám sát Dự án Xây dựng</div>
                                     </div>
                                 </div>
                             </div>
@@ -347,16 +381,37 @@ for (const [path, json] of Object.entries(dictFiles)) {
 
 </Layout>
 
-<!-- SCRIPT: BANNER SLIDER, LỌC, PHÂN TRANG VÀ ĐA NGÔN NGỮ -->
+<!-- SCRIPT: BANNER SLIDER, LỌC, SẮP XẾP, PHÂN TRANG VÀ ĐA NGÔN NGỮ -->
 <script define:vars={{ projectsData: projects, i18nDict, SECTOR_KEYS, REGION_KEYS }}>
     const ITEMS_PER_PAGE = 6;
 
     const FALLBACK_TEXT = {
-        industrial: 'Khu công nghiệp', livestock: 'Hạ tầng chăn nuôi',
-        north: 'Miền Bắc', central: 'Miền Trung', south: 'Miền Nam'
+        industrial: 'Khu công nghiệp',
+        livestock: 'Hạ tầng chăn nuôi',
+        north: 'Miền Bắc',
+        central: 'Miền Trung',
+        south: 'Miền Nam'
+    };
+
+    const UI_TEXT = {
+        vi: {
+            sortLabel: 'Sắp xếp dự án',
+            sortNewest: 'Mới nhất',
+            sortOldest: 'Cũ nhất',
+            completed: 'Đã hoàn thành',
+            inProgress: 'Đang thi công'
+        },
+        en: {
+            sortLabel: 'Sort Projects',
+            sortNewest: 'Newest',
+            sortOldest: 'Oldest',
+            completed: 'Completed',
+            inProgress: 'In Progress'
+        }
     };
 
     let currentFilter = 'all';
+    let currentSort = 'newest'; // Mặc định: Mới nhất đến cũ nhất
     let currentPage = 1;
     let currentLang = 'vi';
 
@@ -364,6 +419,8 @@ for (const [path, json] of Object.entries(dictFiles)) {
     const paginationEl = document.getElementById('pagination-container');
     const rightColumnEl = document.getElementById('right-content-column');
     const filterButtons = document.querySelectorAll('.filter-btn');
+    const sortSelects = document.querySelectorAll('.sort-select');
+    const sortLabels = document.querySelectorAll('.sort-label');
     const titleEl = document.getElementById('projects-page-title');
 
     function detectLang() {
@@ -384,19 +441,91 @@ for (const [path, json] of Object.entries(dictFiles)) {
         return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     }
 
-    // Cập nhật ngôn ngữ cho các thành phần tĩnh trong Banner Slider theo lang hiện tại
-    function updateBannerLanguage(lang) {
+    // Cập nhật ngôn ngữ cho các thành phần tĩnh trong Banner Slider & Sort Listbox
+    function updateStaticLanguage(lang) {
         document.querySelectorAll('#featured-track .lang-text').forEach(el => {
             const translatedText = el.getAttribute(`data-${lang}`);
             if (translatedText) {
                 el.textContent = translatedText;
             }
         });
+
+        const ui = UI_TEXT[lang] || UI_TEXT.vi;
+        sortLabels.forEach(el => {
+            el.textContent = ui.sortLabel;
+        });
+        sortSelects.forEach(select => {
+            const newestOpt = select.querySelector('option[value="newest"]');
+            const oldestOpt = select.querySelector('option[value="oldest"]');
+            if (newestOpt) newestOpt.textContent = ui.sortNewest;
+            if (oldestOpt) oldestOpt.textContent = ui.sortOldest;
+        });
     }
 
-    function getFiltered() {
-        if (currentFilter === 'all') return projectsData;
-        return projectsData.filter(p => p.category === currentFilter || p.region === currentFilter);
+    // Chuẩn hóa mốc thời gian để sort chính xác từ mới nhất đến cũ nhất
+    function getSortTimestamp(item) {
+        if (item.sortDate) {
+            const parsed = Date.parse(item.sortDate);
+            if (!Number.isNaN(parsed)) return parsed;
+        }
+        const rawComm = item.commencement?.vi || item.commencement?.en || '';
+        const dmyMatch = rawComm.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+        if (dmyMatch) {
+            return new Date(Number(dmyMatch[3]), Number(dmyMatch[2]) - 1, Number(dmyMatch[1])).getTime();
+        }
+        const yearMatch = String(item.timeline || rawComm).match(/(\d{4})/);
+        if (yearMatch) {
+            return new Date(Number(yearMatch[1]), 0, 1).getTime();
+        }
+        return 0;
+    }
+
+    // Tách Loại hình & Tỉnh/TP từ cardBadges ("Loại hình - Tỉnh/TP") hoặc fallback từ category + location
+    function extractTypeAndProvince(item, lang) {
+        const badgeArr = item.cardBadges?.[lang] || item.cardBadges?.vi || [];
+        if (Array.isArray(badgeArr) && badgeArr.length > 0) {
+            if (badgeArr.length >= 2) {
+                return {
+                    typeText: badgeArr[0].trim(),
+                    provinceText: badgeArr[1].trim()
+                };
+            }
+            const parts = String(badgeArr[0]).split(/\s*[-–—]\s*/);
+            if (parts.length >= 2) {
+                return {
+                    typeText: parts[0].trim(),
+                    provinceText: parts.slice(1).join(' - ').trim()
+                };
+            }
+        }
+
+        const sectorKey = SECTOR_KEYS[item.category];
+        const fallbackType = t(sectorKey, FALLBACK_TEXT[item.category] || 'Dự án');
+        const locRaw = item.location?.[lang] || item.location?.vi || '';
+        const locParts = locRaw.split(',');
+        const fallbackProvince = locParts[locParts.length - 1]?.trim() || t(REGION_KEYS[item.region], FALLBACK_TEXT[item.region] || '');
+
+        return {
+            typeText: fallbackType,
+            provinceText: fallbackProvince
+        };
+    }
+
+    function getFilteredAndSorted() {
+        const filtered = currentFilter === 'all'
+            ? [...projectsData]
+            : projectsData.filter(p => p.category === currentFilter || p.region === currentFilter);
+
+        filtered.sort((a, b) => {
+            const diff = getSortTimestamp(b) - getSortTimestamp(a);
+            if (diff !== 0) {
+                return currentSort === 'newest' ? diff : -diff;
+            }
+            // Nếu cùng năm khởi công, giữ thứ tự ưu tiên id (mới nhập lên trước khi newest)
+            return currentSort === 'newest' ? (a.id - b.id) : (b.id - a.id);
+        });
+
+        return filtered;
     }
 
     function getHeaderOffset() {
@@ -413,36 +542,72 @@ for (const [path, json] of Object.entries(dictFiles)) {
     }
 
     function renderProjects() {
-        const filtered = getFiltered();
-        const totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
+        const list = getFilteredAndSorted();
+        const totalPages = Math.max(1, Math.ceil(list.length / ITEMS_PER_PAGE));
         if (currentPage > totalPages) currentPage = totalPages;
 
         const start = (currentPage - 1) * ITEMS_PER_PAGE;
-        const items = filtered.slice(start, start + ITEMS_PER_PAGE);
+        const items = list.slice(start, start + ITEMS_PER_PAGE);
+        const ui = UI_TEXT[currentLang] || UI_TEXT.vi;
 
         gridEl.innerHTML = items.map(item => {
             const title = escapeHtml(currentLang === 'en' ? item.title.en : item.title.vi);
-            const sectorKey = SECTOR_KEYS[item.category];
-            const regionKey = REGION_KEYS[item.region];
-            const sectorText = escapeHtml(t(sectorKey, FALLBACK_TEXT[item.category]));
-            const regionText = escapeHtml(t(regionKey, FALLBACK_TEXT[item.region]));
+            const timeline = escapeHtml(item.timeline || item.commencement?.[currentLang] || item.commencement?.vi || '');
+            const isCompleted = item.status === 'completed';
+            const statusText = escapeHtml(
+                item.statusLabel?.[currentLang] ||
+                item.statusLabel?.vi ||
+                (isCompleted ? ui.completed : ui.inProgress)
+            );
+
+            const { typeText, provinceText } = extractTypeAndProvince(item, currentLang);
             const detailUrl = `/projects/${item.slug}`;
 
+            // Badge trạng thái: Xanh lá + dấu check cho Đã hoàn thành | Xanh dương/hổ phách cho Đang thi công
+            const statusHtml = isCompleted
+                ? `<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                        <svg class="w-3.5 h-3.5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                        </svg>
+                        <span>${statusText}</span>
+                   </span>`
+                : `<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full">
+                        <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse shrink-0"></span>
+                        <span>${statusText}</span>
+                   </span>`;
+
             return `
-            <a href="${detailUrl}" class="bg-white rounded-xl overflow-hidden border border-[#E6EAF2] shadow-sm hover:shadow-md transition flex flex-col group block text-decoration-none">
-                <div class="h-60 overflow-hidden bg-slate-100 relative">
-                    <img src="${item.image}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+            <a href="${detailUrl}" class="bg-white rounded-xl overflow-hidden border border-[#E6EAF2] shadow-sm hover:shadow-md transition flex flex-col group block no-underline">
+                <!-- CỤM 1 (PHẦN TRÊN): Ảnh dự án -> Tiêu đề -> Mốc năm - năm -->
+                <div>
+                    <div class="h-60 overflow-hidden bg-slate-100 relative">
+                        <img src="${item.image}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                    </div>
+                    <div class="px-5 pt-5 pb-3">
+                        <h3 class="text-base min-h-[2.5rem] font-bold uppercase text-[#16315E] mb-2 line-clamp-2 overflow-hidden text-ellipsis group-hover:text-[#214080] transition leading-snug" title="${title}">
+                            ${title}
+                        </h3>
+                        ${timeline ? `
+                        <div class="inline-flex items-center gap-1.5 text-xs font-bold text-[#5A6E85] tracking-wide">
+                            <svg class="w-3.5 h-3.5 text-[#214080] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                            <span>${timeline}</span>
+                        </div>` : ''}
+                    </div>
                 </div>
-                <div class="p-6 flex-1 flex flex-col justify-between">
-                    <h3 class="text-base font-bold uppercase text-[#16315E] mb-3 line-clamp-2 overflow-hidden text-ellipsis group-hover:text-[#214080] transition" title="${title}">
-                        ${title}
-                    </h3>
-                    <div class="flex flex-wrap gap-2 pt-3 border-t border-gray-100">
-                        <span class="inline-flex items-center gap-1 px-2.5 py-1 bg-[#FAF9F9] border border-[#E6EAF2] text-[11px] font-semibold text-[#214080]">
-                            <span>${sectorText}</span>
+
+                <!-- CỤM 2 (PHẦN DƯỚI): Tình trạng dự án -> Hàng 2 khung chữ nhật (Loại hình | Tỉnh/TP) -->
+                <div class="px-5 pb-5 pt-2 mt-auto flex flex-col gap-3">
+                    <div>
+                        ${statusHtml}
+                    </div>
+                    <div class="grid grid-cols-2 gap-2 pt-3 border-t border-gray-100">
+                        <span class="flex items-center justify-center text-center px-2.5 py-1.5 bg-[#FAF9F9] border border-[#E6EAF2] rounded-sm text-[11px] font-semibold text-[#214080] truncate" title="${escapeHtml(typeText)}">
+                            ${escapeHtml(typeText)}
                         </span>
-                        <span class="inline-flex items-center gap-1 px-2.5 py-1 bg-[#FAF9F9] border border-[#E6EAF2] text-[11px] font-semibold text-[#214080]">
-                            <span>${regionText}</span>
+                        <span class="flex items-center justify-center text-center px-2.5 py-1.5 bg-[#FAF9F9] border border-[#E6EAF2] rounded-sm text-[11px] font-semibold text-[#16315E] truncate" title="${escapeHtml(provinceText)}">
+                            ${escapeHtml(provinceText)}
                         </span>
                     </div>
                 </div>
@@ -470,12 +635,25 @@ for (const [path, json] of Object.entries(dictFiles)) {
         const btn = e.target.closest('.page-btn');
         if (!btn) return;
         const page = parseInt(btn.dataset.page, 10);
-        const totalPages = Math.max(1, Math.ceil(getFiltered().length / ITEMS_PER_PAGE));
+        const totalPages = Math.max(1, Math.ceil(getFilteredAndSorted().length / ITEMS_PER_PAGE));
         if (page < 1 || page > totalPages) return;
 
         currentPage = page;
         renderProjects();
         requestAnimationFrame(() => scrollToGridTop(true));
+    });
+
+    // Sự kiện đổi Listbox sắp xếp (đồng bộ giữa Mobile và Desktop)
+    sortSelects.forEach(select => {
+        select.addEventListener('change', (e) => {
+            currentSort = e.target.value;
+            sortSelects.forEach(s => {
+                if (s !== e.target) s.value = currentSort;
+            });
+            currentPage = 1;
+            renderProjects();
+            requestAnimationFrame(() => scrollToGridTop(false));
+        });
     });
 
     filterButtons.forEach(btn => {
@@ -518,14 +696,14 @@ for (const [path, json] of Object.entries(dictFiles)) {
             const lang = detectLang();
             if (lang !== currentLang) {
                 currentLang = lang;
-                updateBannerLanguage(currentLang);
+                updateStaticLanguage(currentLang);
                 renderProjects();
             }
         }).observe(titleEl, { childList: true, characterData: true, subtree: true });
     }
 
     currentLang = detectLang();
-    updateBannerLanguage(currentLang);
+    updateStaticLanguage(currentLang);
     renderProjects();
 
     // ---------- 1. Slider Banner Top 4 Dự Án Trọng Điểm ----------
@@ -585,5 +763,79 @@ for (const [path, json] of Object.entries(dictFiles)) {
         featuredSliderWrapper?.addEventListener('mouseleave', startBannerAuto);
 
         startBannerAuto();
+    }
+
+    // ---------- 2. Slider Khách Hàng Nói Gì Về VIKI ----------
+    const testimonialTrack = document.getElementById('testimonial-track');
+    const testimonialPrev = document.getElementById('testimonial-prev');
+    const testimonialNext = document.getElementById('testimonial-next');
+    const testimonialDots = document.getElementById('testimonial-dots');
+
+    if (testimonialTrack && testimonialTrack.children.length > 0) {
+        const slides = Array.from(testimonialTrack.children);
+        const totalSlides = slides.length;
+        let currentTestimonial = 0;
+        let testimonialTimer = null;
+
+        if (testimonialDots) {
+            testimonialDots.innerHTML = Array.from({ length: totalSlides }, (_, i) =>
+                `<button type="button" data-testimonial="${i}" aria-label="Testimonial ${i + 1}" class="h-2.5 rounded-full transition-all duration-300 cursor-pointer border-0 ${i === 0 ? 'w-7 bg-[#214080]' : 'w-2.5 bg-slate-300 hover:bg-slate-400'}"></button>`
+            ).join('');
+        }
+
+        const dotButtons = testimonialDots ? Array.from(testimonialDots.querySelectorAll('button')) : [];
+
+        function goToTestimonial(index) {
+            currentTestimonial = ((index % totalSlides) + totalSlides) % totalSlides;
+            testimonialTrack.style.transform = `translateX(-${currentTestimonial * 100}%)`;
+
+            dotButtons.forEach((dot, idx) => {
+                if (idx === currentTestimonial) {
+                    dot.classList.remove('w-2.5', 'bg-slate-300', 'hover:bg-slate-400');
+                    dot.classList.add('w-7', 'bg-[#214080]');
+                } else {
+                    dot.classList.remove('w-7', 'bg-[#214080]');
+                    dot.classList.add('w-2.5', 'bg-slate-300', 'hover:bg-slate-400');
+                }
+            });
+        }
+
+        function startTestimonialAuto() {
+            stopTestimonialAuto();
+            testimonialTimer = setInterval(() => {
+                goToTestimonial(currentTestimonial + 1);
+            }, 7000);
+        }
+
+        function stopTestimonialAuto() {
+            if (testimonialTimer) {
+                clearInterval(testimonialTimer);
+                testimonialTimer = null;
+            }
+        }
+
+        testimonialPrev?.addEventListener('click', () => {
+            goToTestimonial(currentTestimonial - 1);
+            startTestimonialAuto();
+        });
+
+        testimonialNext?.addEventListener('click', () => {
+            goToTestimonial(currentTestimonial + 1);
+            startTestimonialAuto();
+        });
+
+        testimonialDots?.addEventListener('click', (e) => {
+            const btn = e.target.closest('button[data-testimonial]');
+            if (!btn) return;
+            goToTestimonial(parseInt(btn.dataset.testimonial, 10));
+            startTestimonialAuto();
+        });
+
+        const testimonialSection = testimonialTrack.closest('.bg-white.rounded-xl');
+        testimonialSection?.addEventListener('mouseenter', stopTestimonialAuto);
+        testimonialSection?.addEventListener('mouseleave', startTestimonialAuto);
+
+        goToTestimonial(0);
+        startTestimonialAuto();
     }
 </script>

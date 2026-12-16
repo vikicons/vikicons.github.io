@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* =================================================
-   0. CHỐNG TRÀN NGANG TOÀN CỤC CHO MỌI THIẾT BỊ
+0. CHỐNG TRÀN NGANG TOÀN CỤC CHO MỌI THIẾT BỊ
    ================================================= */
 html,
 body {
@@ -18,7 +18,7 @@ body {
 }
 
 /* =================================================
-   1. CẤU HÌNH CHUNG & NAVIGATION MENU
+1. CẤU HÌNH CHUNG & NAVIGATION MENU
    ================================================= */
 body {
   font-family: "Roboto", Arial, sans-serif;
@@ -47,15 +47,14 @@ body {
 }
 
 /* =================================================
-   2. HIỆU ỨNG SECTION: CHÚNG TÔI LÀM GÌ (WWD CARDS)
+2. HIỆU ỨNG SECTION: CHÚNG TÔI LÀM GÌ (WWD CARDS)
    ================================================= */
 .progress-bar {
-  will-change: width;
+  transition: width 0.2s linear;
 }
 
 .wwd-card {
   transform: translateZ(0);
-  will-change: transform;
 }
 
 @media (min-width: 1024px) {
@@ -110,13 +109,13 @@ body {
   }
 
   .wwd-card .wwd-card-desc-wrapper {
-    max-height: 0px;
+    max-height: 0;
     opacity: 0;
     overflow: hidden;
+    margin-top: 0;
     transition:
       max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1),
       opacity 0.35s ease-in-out;
-    margin-top: 0px;
   }
 
   .wwd-card.mobile-active .wwd-card-desc-wrapper {
@@ -132,7 +131,7 @@ body {
 }
 
 /* =================================================
-   3. KHUNG ẢNH ĐỒNG BỘ (VIKI CLIP PATH)
+3. KHUNG ẢNH ĐỒNG BỘ (VIKI CLIP PATH)
    ================================================= */
 .viki-clip-box {
   position: relative;
@@ -148,7 +147,7 @@ body {
 }
 
 /* =================================================
-   4. HIỆU ỨNG DỰ ÁN BIỂU TƯỢNG (FEATURED PROJECTS)
+4. HIỆU ỨNG DỰ ÁN BIỂU TƯỢNG (FEATURED PROJECTS)
    ================================================= */
 @media (min-width: 1024px) {
   .featured-projects-container {
@@ -158,10 +157,10 @@ body {
 
   .featured-projects-container .project-card {
     flex: 1 1 0%;
-    border-radius: 0px;
+    border-radius: 0;
     transition:
       flex 0.5s cubic-bezier(0.4, 0, 0.2, 1),
-      all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius 0.5s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   .featured-projects-container .project-card.active {
@@ -172,9 +171,9 @@ body {
   .featured-projects-container
     .project-card:not(.active)
     .project-desc-wrapper {
-    max-height: 0px !important;
+    max-height: 0 !important;
     opacity: 0;
-    margin-top: 0px;
+    margin-top: 0;
   }
 
   .featured-projects-container .project-card:not(.active) .project-arrow,
@@ -192,16 +191,18 @@ body {
   .featured-projects-container .project-card {
     width: 100%;
     border-radius: 16px;
-    transition: all 0.4s ease;
+    transition: border-radius 0.4s ease;
   }
 
-  .featured-projects-container
-    .project-card:not(.mobile-expanded)
-    .project-desc-wrapper {
-    max-height: 0px;
+  .featured-projects-container .project-card .project-desc-wrapper {
+    max-height: 0;
     opacity: 0;
-    margin-top: 0px;
+    margin-top: 0;
     overflow: hidden;
+    transition:
+      max-height 0.4s ease,
+      opacity 0.35s ease,
+      margin-top 0.4s ease;
   }
 
   .featured-projects-container
@@ -210,12 +211,11 @@ body {
     max-height: 180px;
     opacity: 1;
     margin-top: 12px;
-    overflow: hidden;
   }
 }
 
 /* =================================================
-   5. SCOPED CSS: SECTION ĐỘI NGŨ / NHÂN SỰ TẠI VIKI
+5. SCOPED CSS: SECTION ĐỘI NGŨ / NHÂN SỰ TẠI VIKI
    ================================================= */
 @media (min-width: 1024px) {
   .viki-people-content {
@@ -232,20 +232,17 @@ body {
 }
 
 /* =================================================
-   6. SCOPED CSS: PHẦN PHÁT TRIỂN BỀN VỮNG (ESG)
+6. SCOPED CSS: PHẦN PHÁT TRIỂN BỀN VỮNG (ESG)
    ================================================= */
 .esg-slider-wrapper {
   touch-action: pan-y;
-  will-change: transform;
 }
 
-.esg-cards-container {
-  will-change: transform;
-}
-
-.esg-card {
-  transform: translateZ(0);
-  will-change: transform;
+.esg-card .esg-card-desc-wrapper {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  margin-top: 0;
 }
 
 @media (min-width: 1024px) {
@@ -255,13 +252,10 @@ body {
   }
 
   .esg-card .esg-card-desc-wrapper {
-    max-height: 0px;
-    opacity: 0;
-    overflow: hidden;
     transition:
       max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
-      opacity 0.35s ease-in-out;
-    will-change: max-height, opacity;
+      opacity 0.35s ease-in-out,
+      margin-top 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   .esg-card:hover .esg-card-desc-wrapper {
@@ -290,13 +284,10 @@ body {
   }
 
   .esg-card .esg-card-desc-wrapper {
-    max-height: 0px;
-    opacity: 0;
-    overflow: hidden;
     transition:
       max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1),
-      opacity 0.35s ease-in-out;
-    will-change: max-height, opacity;
+      opacity 0.35s ease-in-out,
+      margin-top 0.45s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   .esg-card.mobile-expanded .esg-card-desc-wrapper {
@@ -307,20 +298,18 @@ body {
 }
 
 /* =================================================
-   7. CỐ ĐỊNH CHIỀU CAO CỤM ẢNH "VỀ CHÚNG TÔI"
+7 & 8. CỤM ẢNH "VỀ CHÚNG TÔI"
    ================================================= */
 .about-collage-container {
   height: 340px;
 }
+
 @media (max-width: 1023px) {
   .about-collage-container {
     height: auto;
   }
 }
 
-/* =================================================
-   8. HIỆU ỨNG TỰ ĐỘNG ĐỔI ẢNH PHẦN VỀ CHÚNG TÔI
-   ================================================= */
 .about-collage-img {
   transition: opacity 0.6s ease-in-out;
 }

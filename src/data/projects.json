@@ -7,6 +7,17 @@
       "vi": "Nhà Máy và Kho BFF",
       "en": "BFF FACTORY & WAREHOUSE"
     },
+    "sortDate": "2025-11-21",
+    "timeline": "2025-2026",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Nhà máy & Kho - TP.HCM"],
+      "en": ["Factory & Warehouse - HCMC"]
+    },
     "category": "industrial",
     "region": "south",
     "featured": true,
@@ -63,6 +74,17 @@
     "title": {
       "vi": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Vĩnh Phúc",
       "en": "AAC Electronics Component Manufacturing Factory - Vinh Phuc"
+    },
+    "sortDate": "2020-01-01",
+    "timeline": "2020-2021",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Nhà máy điện tử - Vĩnh Phúc"],
+      "en": ["Electronics Factory - Vinh Phuc"]
     },
     "category": "industrial",
     "region": "north",
@@ -122,6 +144,17 @@
       "vi": "Trang Trại Chăn Nuôi Vĩnh Tân 7, 8, 9 Bình Dương",
       "en": "Vinh Tan 7, 8, 9 Livestock Farm Project - Binh Duong"
     },
+    "sortDate": "2020-01-01",
+    "timeline": "2020-2021",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Trang trại - Bình Dương"],
+      "en": ["Livestock Farm - Binh Duong"]
+    },
     "category": "livestock",
     "region": "south",
     "featured": true,
@@ -179,6 +212,17 @@
     "title": {
       "vi": "Nhà Máy Giết Mổ CP Bình Định",
       "en": "CP Slaughterhouse Factory - Binh Dinh"
+    },
+    "sortDate": "2020-01-01",
+    "timeline": "2020-2021",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Nhà máy chế biến - Bình Định"],
+      "en": ["Processing Factory - Binh Dinh"]
     },
     "category": "industrial",
     "region": "central",
@@ -240,6 +284,17 @@
       "vi": "Dự Án Nhà Máy KSP Việt Nam Chi Nhánh Hải Dương",
       "en": "KSP VSIP Factory Project - Hai Duong Branch"
     },
+    "sortDate": "2021-01-01",
+    "timeline": "2021",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Nhà máy - Hải Dương"],
+      "en": ["Factory - Hai Duong"]
+    },
     "category": "industrial",
     "region": "north",
     "featured": false,
@@ -299,6 +354,17 @@
     "title": {
       "vi": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Bắc Giang",
       "en": "AAC Electronics Component Manufacturing Factory - Bac Giang"
+    },
+    "sortDate": "2020-01-01",
+    "timeline": "2020-2021",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Nhà máy điện tử - Bắc Giang"],
+      "en": ["Electronics Factory - Bac Giang"]
     },
     "category": "industrial",
     "region": "north",
@@ -360,6 +426,17 @@
       "vi": "Dự Án Tòa Văn Phòng Nhà Máy CP Bình Phước",
       "en": "CP Factory Office Building Project - Binh Phuoc"
     },
+    "sortDate": "2021-01-01",
+    "timeline": "2021",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Tòa văn phòng - Bình Phước"],
+      "en": ["Office Building - Binh Phuoc"]
+    },
     "category": "industrial",
     "region": "south",
     "featured": false,
@@ -413,6 +490,17 @@
       "vi": "Dự Án Nhà Máy Chia Tải",
       "en": "Load Sharing Factory Project"
     },
+    "sortDate": "2022-01-01",
+    "timeline": "2022",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Nhà xưởng - Long An"],
+      "en": ["Factory - Long An"]
+    },
     "category": "industrial",
     "region": "south",
     "featured": false,
@@ -463,7 +551,18 @@
     "titleKey": "proj_nhaxe_bt_title",
     "title": {
       "vi": "Dự Án Nhà Xe 5 Tầng Bến Tre",
-      "en": "Ben Tre 5-Story Parking Facility Project"
+      "en": "Ben Tre 5 Story Parking Facility Project"
+    },
+    "sortDate": "2022-01-01",
+    "timeline": "2022",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Nhà xe 5 tầng - Bến Tre"],
+      "en": ["5 Storey Parking - Ben Tre"]
     },
     "category": "industrial",
     "region": "south",
@@ -515,6 +614,17 @@
     "title": {
       "vi": "Thi Công Xây Dựng Soft Stock Thuộc Dự Án Mở Rộng Nhà Máy GREENFEED Việt Nam - Chi Nhánh Bình Định",
       "en": "Soft Stock Construction - GREENFEED Vietnam Factory Expansion Binh Dinh Branch"
+    },
+    "sortDate": "2026-08-15",
+    "timeline": "2026-2027",
+    "status": "in_progress",
+    "statusLabel": {
+      "vi": "Đang thi công",
+      "en": "In Progress"
+    },
+    "cardBadges": {
+      "vi": ["Nhà máy & Kho - Bình Định"],
+      "en": ["Factory & Warehouse - Binh Dinh"]
     },
     "category": "industrial",
     "region": "central",
@@ -572,6 +682,17 @@
       "vi": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC Bắc Giang (Giai đoạn II)",
       "en": "AAC Electronic Component Manufacturing Factory - Bac Giang (Phase II)"
     },
+    "sortDate": "2026-09-01",
+    "timeline": "2026-2027",
+    "status": "in_progress",
+    "statusLabel": {
+      "vi": "Đang thi công",
+      "en": "In Progress"
+    },
+    "cardBadges": {
+      "vi": ["Nhà máy điện tử - Bắc Ninh"],
+      "en": ["Electronics Factory - Bac Ninh"]
+    },
     "category": "industrial",
     "region": "north",
     "featured": false,
@@ -621,8 +742,19 @@
     "slug": "trang-trai-chan-nuoi-hoa-phat-binh-phuoc",
     "titleKey": "proj_hoaphat_title",
     "title": {
-      "vi": "Dự Án Trang Trại Chăn Nuôi Hoà Phát",
+      "vi": "Dự Án Trang Trại Chăn Nuôi Hòa Phát",
       "en": "Hoa Phat Livestock Farm Project"
+    },
+    "sortDate": "2022-01-01",
+    "timeline": "2022",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Trang trại - Bình Phước"],
+      "en": ["Livestock Farm - Binh Phuoc"]
     },
     "category": "livestock",
     "region": "south",
@@ -676,6 +808,17 @@
     "title": {
       "vi": "Dự Án Trang Trại Chăn Nuôi VIKI",
       "en": "ViKi Livestock Farm Project"
+    },
+    "sortDate": "2020-01-01",
+    "timeline": "2020-2021",
+    "status": "completed",
+    "statusLabel": {
+      "vi": "Đã hoàn thành",
+      "en": "Completed"
+    },
+    "cardBadges": {
+      "vi": ["Trang trại - Bình Phước"],
+      "en": ["Livestock Farm - Binh Phuoc"]
     },
     "category": "livestock",
     "region": "south",
