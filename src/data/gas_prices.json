@@ -1,23 +1,23 @@
 {
-    "last_updated": "17/12/2026 lúc 13:56:46",
+    "last_updated": "17/12/2026 lúc 21:05:19",
     "prices": [
         {
             "stt": "1",
             "product": "Xăng E10 RON 95-III",
-            "price": "18.730 đ",
-            "change": "+ 150"
+            "price": "18.040 đ",
+            "change": "- 690"
         },
         {
             "stt": "2",
             "product": "Xăng E5 RON 92",
-            "price": "17.920 đ",
-            "change": "+ 80"
+            "price": "17.340 đ",
+            "change": "- 580"
         },
         {
             "stt": "3",
             "product": "Dầu Diesel",
-            "price": "23.800 đ",
-            "change": "- 980"
+            "price": "22.180 đ",
+            "change": "- 1.620"
         }
     ]
 }
