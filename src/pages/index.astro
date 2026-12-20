@@ -758,11 +758,25 @@ const mobileNewsList = newsData.slice(0, 3);
 
                 <!-- Nút Điều hướng Trái / Phải: Khối 104x48px, gap 8px (gap-2) và nút h-12 (48px) -->
                 <div class="esg__nav flex items-center gap-2 shrink-0 justify-end w-full sm:w-auto">
-                    <button id="esg-prev-btn" class="w-12 h-12 border border-[#264ABC] text-[#264ABC] hover:bg-[#264ABC] hover:text-white transition-all flex items-center justify-center rounded-none cursor-pointer bg-transparent">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <button
+                        type="button"
+                        id="esg-prev-btn"
+                        aria-label="Slide ESG trước"
+                        data-key="esg_prev_label"
+                        data-key-attr="aria-label"
+                        class="w-12 h-12 border border-[#264ABC] text-[#264ABC] hover:bg-[#264ABC] hover:text-white transition-all flex items-center justify-center rounded-none cursor-pointer bg-transparent"
+                    >
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
                     </button>
-                    <button id="esg-next-btn" class="w-12 h-12 border border-[#264ABC] text-[#264ABC] hover:bg-[#264ABC] hover:text-white transition-all flex items-center justify-center rounded-none cursor-pointer bg-transparent">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    <button
+                        type="button"
+                        id="esg-next-btn"
+                        aria-label="Slide ESG tiếp theo"
+                        data-key="esg_next_label"
+                        data-key-attr="aria-label"
+                        class="w-12 h-12 border border-[#264ABC] text-[#264ABC] hover:bg-[#264ABC] hover:text-white transition-all flex items-center justify-center rounded-none cursor-pointer bg-transparent"
+                    >
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </button>
                 </div>
             </div>
@@ -1114,18 +1128,32 @@ const mobileNewsList = newsData.slice(0, 3);
 
                 <!-- Mobile Navigation Controls -->
                 <div class="flex items-center justify-between gap-2">
-                    <button id="news-prev-btn" class="w-12 h-12 border border-[#264ABC] text-[#264ABC] flex items-center justify-center hover:bg-[#264ABC] hover:text-white transition-all bg-white cursor-pointer">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <button
+                        type="button"
+                        id="news-prev-btn"
+                        aria-label="Trang tin tức trước"
+                        data-key="news_prev_label"
+                        data-key-attr="aria-label"
+                        class="w-12 h-12 border border-[#264ABC] text-[#264ABC] flex items-center justify-center hover:bg-[#264ABC] hover:text-white transition-all bg-white cursor-pointer"
+                    >
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
                     </button>
-                    
+
                     <div class="flex items-center gap-2" id="news-dots-container">
-                        <button class="news-page-dot w-12 h-12 border border-[#264ABC] bg-[#264ABC] text-white font-bold flex items-center justify-center cursor-pointer" data-index="0">1</button>
-                        <button class="news-page-dot w-12 h-12 border border-[#E6EAF2] bg-white text-[#16315E] font-medium flex items-center justify-center hover:bg-slate-50 cursor-pointer" data-index="1">2</button>
-                        <button class="news-page-dot w-12 h-12 border border-[#E6EAF2] bg-white text-[#16315E] font-medium flex items-center justify-center hover:bg-slate-50 cursor-pointer" data-index="2">3</button>
+                        <button type="button" class="news-page-dot w-12 h-12 border border-[#264ABC] bg-[#264ABC] text-white font-bold flex items-center justify-center cursor-pointer" data-index="0" aria-label="Trang tin tức 1" aria-current="page">1</button>
+                        <button type="button" class="news-page-dot w-12 h-12 border border-[#E6EAF2] bg-white text-[#16315E] font-medium flex items-center justify-center hover:bg-slate-50 cursor-pointer" data-index="1" aria-label="Trang tin tức 2">2</button>
+                        <button type="button" class="news-page-dot w-12 h-12 border border-[#E6EAF2] bg-white text-[#16315E] font-medium flex items-center justify-center hover:bg-slate-50 cursor-pointer" data-index="2" aria-label="Trang tin tức 3">3</button>
                     </div>
 
-                    <button id="news-next-btn" class="w-12 h-12 border border-[#264ABC] text-[#264ABC] flex items-center justify-center hover:bg-[#264ABC] hover:text-white transition-all bg-white cursor-pointer">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    <button
+                        type="button"
+                        id="news-next-btn"
+                        aria-label="Trang tin tức tiếp theo"
+                        data-key="news_next_label"
+                        data-key-attr="aria-label"
+                        class="w-12 h-12 border border-[#264ABC] text-[#264ABC] flex items-center justify-center hover:bg-[#264ABC] hover:text-white transition-all bg-white cursor-pointer"
+                    >
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </button>
                 </div>
             </div>
@@ -1145,7 +1173,7 @@ const mobileNewsList = newsData.slice(0, 3);
             const dotsContainer = document.getElementById('dotsContainer');
             if (!dotsContainer) return;
             dotsContainer.innerHTML = '';
-            
+
             for (let i = 0; i < totalSlides; i++) {
                 const dot = document.createElement('div');
                 dot.className = 'dot-item relative h-[8px] rounded-full cursor-pointer overflow-hidden transition-all duration-500 ease-in-out bg-white/50';
@@ -1177,7 +1205,7 @@ const mobileNewsList = newsData.slice(0, 3);
                 if (i === currentSlide) {
                     dot.style.width = '32px';
                     dot.className = 'dot-item relative h-[8px] rounded-full cursor-pointer overflow-hidden transition-all duration-500 ease-in-out bg-white/30';
-                    
+
                     bar.style.transition = 'none';
                     bar.style.width = '0%';
                     void bar.offsetWidth;
@@ -1186,7 +1214,7 @@ const mobileNewsList = newsData.slice(0, 3);
                 } else {
                     dot.style.width = '8px';
                     dot.className = 'dot-item relative h-[8px] rounded-full cursor-pointer overflow-hidden transition-all duration-500 ease-in-out bg-white/50';
-                    
+
                     bar.style.transition = 'width 0.2s ease-out';
                     bar.style.width = '0%';
                 }
@@ -1242,7 +1270,7 @@ const mobileNewsList = newsData.slice(0, 3);
             const foundingYear = 2020;
             const currentYear = new Date().getFullYear();
             const yearsCount = currentYear - foundingYear;
-            
+
             const yearEl = document.getElementById('counter-years');
             if (yearEl) {
                 yearEl.setAttribute('data-target', yearsCount);
@@ -1293,10 +1321,10 @@ const mobileNewsList = newsData.slice(0, 3);
                 entries.forEach(entry => {
                     if (entry.isIntersecting && !hasAnimated) {
                         hasAnimated = true;
-                        
+
                         const yearEl = document.getElementById('counter-years');
                         if (yearEl) {
-                            const targetYears = parseInt(yearEl.getAttribute('data-target')) || 6;
+                            const targetYears = parseInt(yearEl.getAttribute('data-target'), 10) || 6;
                             animateCounter(yearEl, targetYears);
                         }
 
@@ -1305,10 +1333,10 @@ const mobileNewsList = newsData.slice(0, 3);
                         const sEl = document.getElementById('counter-staff');
                         const provincesEl = document.getElementById('counter-provinces');
 
-                        if (pEl) animateCounter(pEl, parseInt(pEl.getAttribute('data-target')), ' +');
-                        if (partnersEl) animateCounter(partnersEl, parseInt(partnersEl.getAttribute('data-target')), ' +');
-                        if (sEl) animateCounter(sEl, parseInt(sEl.getAttribute('data-target')), ' +');
-                        if (provincesEl) animateCounter(provincesEl, parseInt(provincesEl.getAttribute('data-target')), ' +');
+                        if (pEl) animateCounter(pEl, parseInt(pEl.getAttribute('data-target'), 10), ' +');
+                        if (partnersEl) animateCounter(partnersEl, parseInt(partnersEl.getAttribute('data-target'), 10), ' +');
+                        if (sEl) animateCounter(sEl, parseInt(sEl.getAttribute('data-target'), 10), ' +');
+                        if (provincesEl) animateCounter(provincesEl, parseInt(provincesEl.getAttribute('data-target'), 10), ' +');
                     }
                 });
             }, { threshold: 0.25 });
@@ -1330,6 +1358,204 @@ const mobileNewsList = newsData.slice(0, 3);
                     content.style.maxHeight = '0px';
                 }
             });
+
+            // --- XỬ LÝ TƯƠNG TÁC ACCORDION TRƯỢT MƯỢT MÀ & ĐỔI ẢNH ---
+            const dynamicImage = document.getElementById('service-dynamic-image');
+            let serviceImgTimeout = null;
+
+            serviceItems.forEach(item => {
+                const header = item.querySelector('.service-header');
+                if (!header) return;
+
+                header.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    if (isActive) return;
+
+                    serviceItems.forEach(i => {
+                        i.classList.remove('active');
+                        const h = i.querySelector('.service-header');
+                        const ic = i.querySelector('.toggle-icon');
+                        const ct = i.querySelector('.service-content');
+
+                        if (h) {
+                            h.className = 'service-header w-full flex justify-between items-center p-[20px] text-left bg-white text-[#16315E] hover:bg-slate-50 transition-colors cursor-pointer border-none';
+                        }
+                        if (ic) {
+                            ic.innerText = '+';
+                            ic.className = 'toggle-icon text-xl font-bold w-8 h-8 flex items-center justify-center bg-[#E6EAF2] text-[#16315E] rounded';
+                        }
+                        if (ct) {
+                            ct.style.maxHeight = '0px';
+                        }
+                    });
+
+                    item.classList.add('active');
+                    header.className = 'service-header w-full flex justify-between items-center p-[20px] text-left bg-[#264ABC] text-white transition-colors cursor-pointer border-none';
+
+                    const icon = item.querySelector('.toggle-icon');
+                    if (icon) {
+                        icon.innerText = '-';
+                        icon.className = 'toggle-icon text-xl font-bold w-8 h-8 flex items-center justify-center bg-white/20 text-white rounded';
+                    }
+
+                    const content = item.querySelector('.service-content');
+                    if (content) {
+                        content.style.maxHeight = content.scrollHeight + "px";
+                    }
+
+                    const newImgUrl = item.getAttribute('data-image');
+                    if (newImgUrl && dynamicImage) {
+                        clearTimeout(serviceImgTimeout);
+                        dynamicImage.style.opacity = '0';
+                        serviceImgTimeout = setTimeout(() => {
+                            dynamicImage.src = newImgUrl;
+                            dynamicImage.style.opacity = '1';
+                        }, 200);
+                    }
+                });
+            });
+
+            // -------------------------------------------------------------
+            // ESG SLIDER + MOBILE ACCORDION
+            // -------------------------------------------------------------
+            const container = document.getElementById('esg-cards-container');
+            const prevBtn = document.getElementById('esg-prev-btn');
+            const nextBtn = document.getElementById('esg-next-btn');
+            const cards = document.querySelectorAll('.esg-card');
+
+            let currentIndex = 0;
+
+            function getVisibleCardsCount() {
+                return window.innerWidth >= 1024 ? 4 : 1;
+            }
+
+            function getMaxIndex() {
+                return Math.max(0, cards.length - getVisibleCardsCount());
+            }
+
+            function updateSliderPosition() {
+                if (!container || cards.length === 0) return;
+                const cardWidth = cards[0].offsetWidth;
+                const gap = 24;
+                const offset = currentIndex * (cardWidth + gap);
+                container.style.transform = `translateX(-${offset}px)`;
+            }
+
+            nextBtn?.addEventListener('click', () => {
+                currentIndex = currentIndex < getMaxIndex() ? currentIndex + 1 : 0;
+                updateSliderPosition();
+            });
+
+            prevBtn?.addEventListener('click', () => {
+                currentIndex = currentIndex > 0 ? currentIndex - 1 : getMaxIndex();
+                updateSliderPosition();
+            });
+
+            window.addEventListener('resize', () => {
+                if (currentIndex > getMaxIndex()) {
+                    currentIndex = getMaxIndex();
+                }
+                updateSliderPosition();
+            });
+
+            cards.forEach(card => {
+                const toggleBtn = card.querySelector('.esg-mobile-toggle');
+
+                toggleBtn?.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    if (window.innerWidth < 1024) {
+                        const isExpanded = card.classList.contains('mobile-expanded');
+                        const scrollPos = window.pageYOffset;
+
+                        cards.forEach(c => {
+                            c.classList.remove('mobile-expanded');
+                            const txt = c.querySelector('.toggle-text');
+                            if (txt) txt.innerText = 'Xem thêm';
+                        });
+
+                        if (!isExpanded) {
+                            card.classList.add('mobile-expanded');
+                            const txt = card.querySelector('.toggle-text');
+                            if (txt) txt.innerText = 'Thu gọn';
+
+                            setTimeout(() => {
+                                const rect = card.getBoundingClientRect();
+                                if (rect.top < 0 || rect.bottom > window.innerHeight) {
+                                    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                                }
+                            }, 50);
+                        } else {
+                            window.scrollTo(0, scrollPos);
+                        }
+                    }
+                });
+            });
+
+            // -------------------------------------------------------------
+            // BẢN TIN (NEWS SLIDER + DOTS + ARIA-CURRENT)
+            // -------------------------------------------------------------
+            const newsContainer = document.getElementById('news-slides-container');
+            const newsSlides = document.querySelectorAll('.news-mobile-slide');
+            const newsPrevBtn = document.getElementById('news-prev-btn');
+            const newsNextBtn = document.getElementById('news-next-btn');
+            const newsDots = document.querySelectorAll('.news-page-dot');
+
+            if (newsContainer && newsSlides.length > 0) {
+                let newsIndex = 0;
+                const newsTotal = newsSlides.length;
+                let newsInterval = null;
+
+                const updateNewsUI = () => {
+                    newsContainer.style.transform = `translateX(-${newsIndex * 100}%)`;
+                    newsDots.forEach((dot, idx) => {
+                        const isActive = idx === newsIndex;
+                        dot.className = `news-page-dot w-12 h-12 border flex items-center justify-center cursor-pointer font-bold transition-all ${
+                            isActive
+                                ? "border-[#264ABC] bg-[#264ABC] text-white"
+                                : "border-[#E6EAF2] bg-white text-[#16315E] font-medium hover:bg-slate-50"
+                        }`;
+                        if (isActive) {
+                            dot.setAttribute('aria-current', 'page');
+                        } else {
+                            dot.removeAttribute('aria-current');
+                        }
+                    });
+                };
+
+                const goToNewsSlide = (index) => {
+                    newsIndex = (index + newsTotal) % newsTotal;
+                    updateNewsUI();
+                };
+
+                const nextNewsSlide = () => goToNewsSlide(newsIndex + 1);
+                const prevNewsSlide = () => goToNewsSlide(newsIndex - 1);
+
+                const stopNewsAutoplay = () => clearInterval(newsInterval);
+                const startNewsAutoplay = () => {
+                    stopNewsAutoplay();
+                    newsInterval = setInterval(nextNewsSlide, 5000);
+                };
+
+                newsNextBtn?.addEventListener('click', () => { nextNewsSlide(); startNewsAutoplay(); });
+                newsPrevBtn?.addEventListener('click', () => { prevNewsSlide(); startNewsAutoplay(); });
+
+                newsDots.forEach((dot) => {
+                    dot.addEventListener('click', (e) => {
+                        const index = parseInt(e.currentTarget.getAttribute('data-index'), 10);
+                        if (!isNaN(index)) {
+                            goToNewsSlide(index);
+                            startNewsAutoplay();
+                        }
+                    });
+                });
+
+                const sliderWrapper = document.querySelector('.news-mobile-slider');
+                sliderWrapper?.addEventListener('mouseenter', stopNewsAutoplay);
+                sliderWrapper?.addEventListener('mouseleave', startNewsAutoplay);
+
+                updateNewsUI();
+                startNewsAutoplay();
+            }
         });
 
         // --- XỬ LÝ HIỆU ỨNG CARD "CHÚNG TÔI LÀM GÌ?" TRÊN MOBILE & PC ---
@@ -1344,7 +1570,6 @@ const mobileNewsList = newsData.slice(0, 3);
                     e.preventDefault();
                     const isOpen = card.classList.contains('mobile-active');
 
-                    // Đóng tất cả các card khác
                     wwdCards.forEach(c => {
                         c.classList.remove('mobile-active');
                         const txt = c.querySelector('.wwd-toggle-text');
@@ -1353,7 +1578,6 @@ const mobileNewsList = newsData.slice(0, 3);
                         }
                     });
 
-                    // Mở card hiện tại nếu chưa mở
                     if (!isOpen) {
                         card.classList.add('mobile-active');
                         if (toggleText) {
@@ -1364,77 +1588,18 @@ const mobileNewsList = newsData.slice(0, 3);
             });
         });
 
-        // --- XỬ LÝ TƯƠNG TÁC ACCORDION TRƯỢT MƯỢT MÀ & ĐỔI ẢNH ---
-        const serviceItems = document.querySelectorAll('.service-item');
-        const dynamicImage = document.getElementById('service-dynamic-image');
-
-        serviceItems.forEach(item => {
-            const header = item.querySelector('.service-header');
-            if (!header) return;
-
-            header.addEventListener('click', () => {
-                const isActive = item.classList.contains('active');
-                if (isActive) return;
-
-                serviceItems.forEach(i => {
-                    i.classList.remove('active');
-                    const h = i.querySelector('.service-header');
-                    const ic = i.querySelector('.toggle-icon');
-                    const ct = i.querySelector('.service-content');
-
-                    if (h) {
-                        h.className = 'service-header w-full flex justify-between items-center p-[20px] text-left bg-white text-[#16315E] hover:bg-slate-50 transition-colors cursor-pointer border-none';
-                    }
-                    if (ic) {
-                        ic.innerText = '+';
-                        ic.className = 'toggle-icon text-xl font-bold w-8 h-8 flex items-center justify-center bg-[#E6EAF2] text-[#16315E] rounded';
-                    }
-                    if (ct) {
-                        ct.style.maxHeight = '0px'; // Đóng mượt mà
-                    }
-                });
-
-                item.classList.add('active');
-                header.className = 'service-header w-full flex justify-between items-center p-[20px] text-left bg-[#264ABC] text-white transition-colors cursor-pointer border-none';
-                
-                const icon = item.querySelector('.toggle-icon');
-                if (icon) {
-                    icon.innerText = '-';
-                    icon.className = 'toggle-icon text-xl font-bold w-8 h-8 flex items-center justify-center bg-white/20 text-white rounded';
-                }
-                
-                const content = item.querySelector('.service-content');
-                if (content) {
-                    content.style.maxHeight = content.scrollHeight + "px"; // Mở mượt mà theo chiều cao thực tế
-                }
-
-                const newImgUrl = item.getAttribute('data-image');
-                if (newImgUrl && dynamicImage) {
-                    dynamicImage.style.opacity = '0';
-                    setTimeout(() => {
-                        dynamicImage.src = newImgUrl;
-                        dynamicImage.style.opacity = '1';
-                    }, 200);
-                }
-            });
-        });
-
         // --- XỬ LÝ HIỆU ỨNG ACCORDION & HOVER DỰ ÁN BIỂU TƯỢNG ---
         const projectCards = document.querySelectorAll('.featured-projects-container .project-card');
 
         projectCards.forEach(card => {
-            // 1. Hiệu ứng hover mở rộng trên PC
             card.addEventListener('mouseenter', () => {
                 if (window.innerWidth >= 1024) {
-                    // Nếu card này đã active rồi thì không làm gì cả để tránh trigger lại layout trượt trang
                     if (card.classList.contains('active')) return;
-
                     projectCards.forEach(c => c.classList.remove('active'));
                     card.classList.add('active');
                 }
             });
 
-            // 2. Hiệu ứng Thu gọn / Xem thêm trên Mobile
             const mobileToggleBtn = card.querySelector('.mobile-toggle-btn');
             mobileToggleBtn?.addEventListener('click', (e) => {
                 e.stopPropagation();
@@ -1470,7 +1635,6 @@ const mobileNewsList = newsData.slice(0, 3);
             });
         });
 
-        // Khởi tạo mặc định mở card đầu tiên trên mobile
         if (window.innerWidth < 1024 && projectCards.length > 0) {
             projectCards[0].classList.add('mobile-expanded');
             const txt = projectCards[0].querySelector('.toggle-text');
@@ -1478,158 +1642,6 @@ const mobileNewsList = newsData.slice(0, 3);
             if (txt) txt.innerText = 'Thu gọn';
             if (icon) icon.innerText = '-';
         }
-        
-        document.addEventListener('DOMContentLoaded', () => {
-            // -------------------------------------------------------------
-            // LOGIC ĐIỀU HƯỚNG SLIDER (NÚT TRÁI / PHẢI)
-            // -------------------------------------------------------------
-            const container = document.getElementById('esg-cards-container');
-            const prevBtn = document.getElementById('esg-prev-btn');
-            const nextBtn = document.getElementById('esg-next-btn');
-            const cards = document.querySelectorAll('.esg-card');
-            
-            let currentIndex = 0;
-
-            function getVisibleCardsCount() {
-                return window.innerWidth >= 1024 ? 4 : 1;
-            }
-
-            function getMaxIndex() {
-                return Math.max(0, cards.length - getVisibleCardsCount());
-            }
-
-            function updateSliderPosition() {
-                if (cards.length === 0) return;
-                const cardWidth = cards[0].offsetWidth;
-                const gap = 24; // Khoảng cách gap-6 (1.5rem = 24px)
-                const offset = currentIndex * (cardWidth + gap);
-                container.style.transform = `translateX(-${offset}px)`;
-            }
-
-            nextBtn?.addEventListener('click', () => {
-                if (currentIndex < getMaxIndex()) {
-                    currentIndex++;
-                } else {
-                    currentIndex = 0; // Quay về đầu khi hết slide
-                }
-                updateSliderPosition();
-            });
-
-            prevBtn?.addEventListener('click', () => {
-                if (currentIndex > 0) {
-                    currentIndex--;
-                } else {
-                    currentIndex = getMaxIndex(); // Nhảy về cuối
-                }
-                updateSliderPosition();
-            });
-
-            window.addEventListener('resize', () => {
-                if (currentIndex > getMaxIndex()) {
-                    currentIndex = getMaxIndex();
-                }
-                updateSliderPosition();
-            });
-
-            // -------------------------------------------------------------
-            // LOGIC ACCORDION DẠNG TEXT LINK + DẤU (+) TRÊN MOBILE
-            // -------------------------------------------------------------
-            cards.forEach(card => {
-                const toggleBtn = card.querySelector('.esg-mobile-toggle');
-                
-                toggleBtn?.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    if (window.innerWidth < 1024) {
-                        const isExpanded = card.classList.contains('mobile-expanded');
-                        const scrollPos = window.pageYOffset;
-
-                        // Thu gọn tất cả các card khác trước đó
-                        cards.forEach(c => {
-                            c.classList.remove('mobile-expanded');
-                            const txt = c.querySelector('.toggle-text');
-                            if (txt) txt.innerText = 'Xem thêm';
-                        });
-
-                        // Nếu chưa mở thì mở rộng card hiện tại
-                        if (!isExpanded) {
-                            card.classList.add('mobile-expanded');
-                            const txt = card.querySelector('.toggle-text');
-                            if (txt) txt.innerText = 'Thu gọn';
-
-                            setTimeout(() => {
-                                const rect = card.getBoundingClientRect();
-                                if (rect.top < 0 || rect.bottom > window.innerHeight) {
-                                    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-                                }
-                            }, 50);
-                        } else {
-                            window.scrollTo(0, scrollPos);
-                        }
-                    }
-                });
-            });
-        });
-
-        // BAN TIN
-        document.addEventListener("DOMContentLoaded", () => {
-            const container = document.getElementById('news-slides-container');
-            const slides = document.querySelectorAll('.news-mobile-slide');
-            const prevBtn = document.getElementById('news-prev-btn');
-            const nextBtn = document.getElementById('news-next-btn');
-            const dots = document.querySelectorAll('.news-page-dot');
-
-            if (!container || slides.length === 0) return;
-
-            let currentIndex = 0;
-            const totalSlides = slides.length;
-            let slideInterval = null;
-
-            const updateUI = () => {
-                container.style.transform = `translateX(-${currentIndex * 100}%)`;
-                dots.forEach((dot, idx) => {
-                    const isActive = idx === currentIndex;
-                    dot.className = `news-page-dot w-12 h-12 border flex items-center justify-center cursor-pointer font-bold transition-all ${
-                        isActive 
-                            ? "border-[#264ABC] bg-[#264ABC] text-white" 
-                            : "border-[#E6EAF2] bg-white text-[#16315E] font-medium hover:bg-slate-50"
-                    }`;
-                });
-            };
-
-            const goToSlide = (index) => {
-                currentIndex = (index + totalSlides) % totalSlides;
-                updateUI();
-            };
-
-            const nextSlide = () => goToSlide(currentIndex + 1);
-            const prevSlide = () => goToSlide(currentIndex - 1);
-
-            const stopAutoplay = () => clearInterval(slideInterval);
-            const startAutoplay = () => {
-                stopAutoplay();
-                slideInterval = setInterval(nextSlide, 5000);
-            };
-
-            // Event Listeners (DRY & Clean)
-            nextBtn?.addEventListener('click', () => { nextSlide(); startAutoplay(); });
-            prevBtn?.addEventListener('click', () => { prevSlide(); startAutoplay(); });
-
-            dots.forEach((dot) => {
-                dot.addEventListener('click', (e) => {
-                    const index = parseInt(e.currentTarget.getAttribute('data-index'), 10);
-                    if (!isNaN(index)) {
-                        goToSlide(index);
-                        startAutoplay();
-                    }
-                });
-            });
-
-            const sliderWrapper = document.querySelector('.news-mobile-slider');
-            sliderWrapper?.addEventListener('mouseenter', stopAutoplay);
-            sliderWrapper?.addEventListener('mouseleave', startAutoplay);
-
-            startAutoplay();
-        });
 
         // --- HIỆU ỨNG TỰ ĐỘNG ĐỔI ẢNH CHO CỤM "VỀ CHÚNG TÔI" ---
         const aboutImages1 = [
@@ -1653,7 +1665,6 @@ const mobileNewsList = newsData.slice(0, 3);
 
         if (collageImg1 && collageImg2) {
             setInterval(() => {
-                // Đổi ảnh góc dưới bên trái
                 aboutIdx1 = (aboutIdx1 + 1) % aboutImages1.length;
                 collageImg1.style.opacity = '0';
                 setTimeout(() => {
@@ -1661,14 +1672,13 @@ const mobileNewsList = newsData.slice(0, 3);
                     collageImg1.style.opacity = '1';
                 }, 350);
 
-                // Đổi ảnh lớn bên phải
                 aboutIdx2 = (aboutIdx2 + 1) % aboutImages2.length;
                 collageImg2.style.opacity = '0';
                 setTimeout(() => {
                     collageImg2.src = aboutImages2[aboutIdx2];
                     collageImg2.style.opacity = '1';
                 }, 350);
-            }, 4500); // Thời gian chuyển ảnh mỗi 4.5 giây
+            }, 4500);
         }
     </script>
 
