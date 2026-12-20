@@ -121,7 +121,7 @@
   "proj_detail_zoom_text": "View large image",
   "proj_sidebar_mgmt": "Management Info",
   "proj_sidebar_sector": "Main Sector:",
-  "proj_sidebar_region": "Region:",
+  "proj_sidebar_region": "Location:",
   "proj_sidebar_role": "Contractor Role:",
   "proj_sidebar_role_val": "Design & Build (EPC)",
   "proj_sidebar_status": "Project Status:",
@@ -190,8 +190,8 @@
   "about_watermark_2": "BUILDING FUTURES",
   "wwd_title": "WHAT WE DO?",
   "wwd_btn_more": "Explore Services",
-  "wwd_card1_title": "Civil Construction",
-  "wwd_card1_desc": "VIKI delivers comprehensive construction solutions, assuring technical standards, quality, and progress for civil works and industrial plants.",
+  "wwd_card1_title": "Slipform Technology Construction",
+  "wwd_card1_desc": "VIKI deploys modern slipform technology to ensure high precision, monolithic concrete quality, and accelerated schedules for silos, towers, and tall core structures.",
   "wwd_card2_title": "Industrial Construction",
   "wwd_card2_desc": "Executing construction and expansion of large-scale manufacturing plants and warehouses across key industrial parks.",
   "wwd_card3_title": "Livestock Farm Construction",
@@ -458,7 +458,7 @@
   "terms-address": "3rd Floor - Van Oanh Building - 54 Phan Dang Luu, Duc Nhuan Ward, HCMC",
   "terms-mst": "Tax Code: 0316297300",
   "footer_col2_title": "Business Sectors",
-  "footer_s1": "Civil & Industrial Construction",
+  "footer_s1": "SLIPFORM SECTOR",
   "footer_s2": "Industrial (Factories, IPs, Steel Structures)",
   "footer_s3": "Livestock (High-Tech Farm Infrastructure)",
   "footer_s4": "Construction Design Consulting",
@@ -538,6 +538,8 @@
   "sec4_img3_alt": "VIKI engineers supervising site construction",
   "sec4_img4_alt": "Completed and ongoing works by VIKI",
   "sec4_img5_alt": "Industrial infrastructure built by VIKI",
+  "sector_slipform": "Slipform Technology",
+  "tag_slipform": "Slipform Technology",
 
   "sec5_icon_alt": "VIKIcons construction equipment category icon",
   "sec5_desc_2": "Proactively operating lifting machinery, specialized equipment, and periodic safety inspections keeps job sites running smoothly, reduces reliance on external rentals, and maintains tight schedule control across factories, warehouses, and large-scale infrastructure.",
@@ -789,5 +791,13 @@
 
   "terms_link_privacy": "← View Information Privacy Policy",
   "terms_cta_projects": "Featured Projects",
-  "terms_cta_quote": "Request Consultation & Quote"
+  "terms_cta_quote": "Request Consultation & Quote",
+
+  "ind_badge": "ISO STANDARDS",
+  "design_badge": "COST OPTIMIZATION",
+  "farm_badge": "FARM ECONOMY",
+  "slipform_tag": "SLIPFORM SECTOR",
+  "slipform_name": "Slipform Construction",
+  "slipform_desc": "Executing continuous monolithic concrete pours with synchronized hydraulic jacks, ensuring strict verticality and schedule control for silos, towers, and tall cores.",
+  "slipform_badge": "HIGH PRECISION"
 }

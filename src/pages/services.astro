@@ -73,10 +73,10 @@ import Layout from '../layouts/layout.astro';
                 <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide" data-key="sec2_title">
                     NGÀNH NGHỀ KINH DOANH &amp; LĨNH VỰC HOẠT ĐỘNG
                 </h2>
-            </div> 
+            </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
                 <!-- Card 1 -->
                 <div class="bg-white border border-[#E6EAF2] shadow-sm hover:shadow-md transition flex flex-col overflow-hidden">
                     <div class="h-48 overflow-hidden bg-slate-200">
@@ -85,13 +85,13 @@ import Layout from '../layouts/layout.astro';
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
                             <div class="text-xs font-bold text-[#ED2424] uppercase mb-1" data-key="ind_tag">MẢNG CÔNG NGHIỆP</div>
-                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3" data-key="ind_name">Xây Dựng Dân Dụng & Công Nghiệp</h3>
+                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-[3.5rem]" data-key="ind_name">Xây Dựng Dân Dụng &amp; Công Nghiệp</h3>
                             <p class="text-sm text-[#5A6E85] leading-relaxed text-justify mb-4" data-key="ind_desc">
                                 Chuyên thiết kế và thi công nhà xưởng, kho bãi, nhà máy sản xuất công nghệ cao, tòa nhà văn phòng và các công trình hạ tầng kỹ thuật đạt tiêu chuẩn quốc tế.
                             </p>
                         </div>
                         <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#214080]">
-                            <span>TIÊU CHUẨN ISO</span>
+                            <span data-key="ind_badge">TIÊU CHUẨN ISO</span>
                             <span>VIKI CORP</span>
                         </div>
                     </div>
@@ -104,14 +104,14 @@ import Layout from '../layouts/layout.astro';
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
-                            <div class="text-xs font-bold text-[#38B6FF] uppercase mb-1" data-key="design_tag">TƯ VẤN & THIẾT KẾ</div>
-                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3" data-key="design_name">Tư Vấn Thiết Kế Xây Dựng</h3>
+                            <div class="text-xs font-bold text-[#38B6FF] uppercase mb-1" data-key="design_tag">TƯ VẤN &amp; THIẾT KẾ</div>
+                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-[3.5rem]" data-key="design_name">Tư Vấn Thiết Kế Xây Dựng</h3>
                             <p class="text-sm text-[#5A6E85] leading-relaxed text-justify mb-4" data-key="design_desc">
                                 Cung cấp giải pháp tư vấn lập dự án đầu tư, thiết kế kiến trúc, kết cấu và hệ thống cơ điện (MEP) tối ưu hóa chi phí và công năng vận hành cho doanh nghiệp.
                             </p>
                         </div>
                         <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#214080]">
-                            <span>TỐI ƯU CHI PHÍ</span>
+                            <span data-key="design_badge">TỐI ƯU CHI PHÍ</span>
                             <span>VIKI CORP</span>
                         </div>
                     </div>
@@ -125,20 +125,39 @@ import Layout from '../layouts/layout.astro';
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
                             <div class="text-xs font-bold text-[#40C08D] uppercase mb-1" data-key="farm_tag">MẢNG CHĂN NUÔI</div>
-                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3" data-key="farm_name">Trang Trại Chăn Nuôi VIKI</h3>
+                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-[3.5rem]" data-key="farm_name">Trang Trại Chăn Nuôi VIKI</h3>
                             <p class="text-sm text-[#5A6E85] leading-relaxed text-justify mb-4" data-key="farm_desc">
                                 Đầu tư và thi công các dự án trang trại chăn nuôi quy mô lớn, góp phần thúc đẩy tiến trình công nghiệp hóa trong nông nghiệp và phát triển kinh tế địa phương.
                             </p>
                         </div>
                         <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#214080]">
-                            <span>KINH TẾ TRANG TRẠI</span>
+                            <span data-key="farm_badge">KINH TẾ TRANG TRẠI</span>
+                            <span>VIKI CORP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white border border-[#E6EAF2] shadow-sm hover:shadow-md transition flex flex-col overflow-hidden">
+                    <div class="h-48 overflow-hidden bg-slate-200">
+                        <img src="/img/imgProjects/silo-long-phu-1/silo-long-phu-1-001.webp" alt="Xây dựng công nghệ cốp pha trượt" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="text-xs font-bold text-[#214080] uppercase mb-1" data-key="slipform_tag">MẢNG CÔNG NGHỆ TRƯỢT</div>
+                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-[3.5rem]" data-key="slipform_name">Xây Dựng Công Nghệ Cốp Pha Trượt</h3>
+                            <p class="text-sm text-[#5A6E85] leading-relaxed text-justify mb-4" data-key="slipform_desc">
+                                Thi công bê tông nguyên khối liên tục bằng hệ thống kích thủy lực đồng bộ, kiểm soát chặt chẽ độ thẳng đứng và tiến độ cho silo, tháp và lõi kết cấu cao.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#214080]">
+                            <span data-key="slipform_badge">ĐỘ CHÍNH XÁC CAO</span>
                             <span>VIKI CORP</span>
                         </div>
                     </div>
                 </div>
 
             </div>
-
         </div>
     </section>
 
@@ -173,13 +192,13 @@ import Layout from '../layouts/layout.astro';
             </div>
 
             <!-- 4 trụ cột mở rộng có màu viền phân tách rõ ràng -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
 
                 <!-- Khung 01: Xanh dương (#214080) -->
                 <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#214080] border-x border-b border-[#214080]/30 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
                     <div class="space-y-3">
                         <div class="text-3xl font-black text-[#214080] leading-none">01</div>
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0" data-key="dir_1_title">
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-[3.125rem]" data-key="dir_1_title">
                             GIẢI PHÁP TOÀN DIỆN
                         </h3>
                         <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_1_desc">
@@ -199,7 +218,7 @@ import Layout from '../layouts/layout.astro';
                 <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#EAB308] border-x border-b border-[#EAB308]/40 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
                     <div class="space-y-3">
                         <div class="text-3xl font-black text-[#CA8A04] leading-none">02</div>
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0" data-key="dir_2_title">
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-[3.125rem]" data-key="dir_2_title">
                             ĐA DẠNG HỆ SINH THÁI
                         </h3>
                         <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_2_desc">
@@ -219,7 +238,7 @@ import Layout from '../layouts/layout.astro';
                 <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#0EA5E9] border-x border-b border-[#0EA5E9]/35 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
                     <div class="space-y-3">
                         <div class="text-3xl font-black text-[#0284C7] leading-none">03</div>
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0" data-key="dir_3_title">
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-[3.125rem]" data-key="dir_3_title">
                             ĐỀ CAO SỰ HÀI LÒNG
                         </h3>
                         <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_3_desc">
@@ -239,7 +258,7 @@ import Layout from '../layouts/layout.astro';
                 <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#ED2424] border-x border-b border-[#ED2424]/35 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
                     <div class="space-y-3">
                         <div class="text-3xl font-black text-[#ED2424] leading-none">04</div>
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0" data-key="dir_4_title">
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-[3.125rem]" data-key="dir_4_title">
                             GIÁ TRỊ GIA TĂNG
                         </h3>
                         <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_4_desc">

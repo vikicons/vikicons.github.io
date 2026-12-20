@@ -19,18 +19,31 @@ const localized = (value, lang = 'vi', fallback = '') => {
     return value || fallback;
 };
 
+const getCardBadge = (proj, index, lang = 'vi', fallback = '') => {
+    const badges = proj?.cardBadges;
+    if (badges && typeof badges === 'object' && !Array.isArray(badges)) {
+        const list = badges[lang] || badges.vi;
+        if (Array.isArray(list) && list[index]) return list[index];
+    }
+    return fallback;
+};
+
 const relatedProjects = projectsData
     .filter((p) => p.slug !== project.slug)
     .slice(0, 3);
 
 const sectorNames = {
     industrial: {
-        vi: 'Khu công nghiệp & Nhà xưởng',
-        en: 'Industrial Parks & Factories'
+        vi: 'Mảng công nghiệp',
+        en: 'Industrial Sector'
     },
     livestock: {
-        vi: 'Hạ tầng chăn nuôi công nghệ cao',
-        en: 'High-Tech Livestock Infrastructure'
+        vi: 'Mảng chăn nuôi',
+        en: 'Livestock Sector'
+    },
+    slipform: {
+        vi: 'Mảng công nghệ cốp pha trượt',
+        en: 'Slipform Technology'
     }
 };
 
@@ -48,6 +61,12 @@ const regionNames = {
         en: 'Southern Vietnam'
     }
 };
+
+const sectorVi = getCardBadge(project, 0, 'vi', localized(sectorNames[project.category], 'vi', 'Dự án'));
+const sectorEn = getCardBadge(project, 0, 'en', localized(sectorNames[project.category], 'en', 'Project'));
+
+const regionBadgeVi = getCardBadge(project, 1, 'vi', localized(regionNames[project.region], 'vi', 'Đang cập nhật'));
+const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[project.region], 'en', 'Updating'));
 ---
 
 <Layout title={`${localized(project.title, 'vi', 'Dự án')} | VIKIcons - Tổng Thầu Xây Dựng Uy Tín`}>
@@ -101,14 +120,14 @@ const regionNames = {
                             <span class="px-3.5 py-1.5 bg-[#214080]/10 text-[#214080] text-xs font-bold uppercase tracking-wider rounded-full">
                                 <span
                                     data-project-translation="true"
-                                    data-vi={localized(sectorNames[project.category], 'vi', 'Dự án công nghiệp')}
-                                    data-en={localized(sectorNames[project.category], 'en', 'Industrial Project')}
+                                    data-vi={sectorVi}
+                                    data-en={sectorEn}
                                 >
-                                    {localized(sectorNames[project.category], 'vi', 'Dự án công nghiệp')}
+                                    {sectorVi}
                                 </span>
                             </span>
 
-                            <!-- VÙNG ĐỊA LÝ -->
+                            <!-- VÙNG ĐỊA LÝ (TỈNH/THÀNH PHỐ TỪ cardBadges) -->
                             <span class="px-3.5 py-1.5 bg-slate-100 text-[#5A6E85] text-xs font-semibold rounded-full flex items-center gap-1.5">
 
                                 <svg
@@ -127,16 +146,15 @@ const regionNames = {
 
                                 <span
                                     data-project-translation="true"
-                                    data-vi={localized(regionNames[project.region], 'vi', 'Đang cập nhật')}
-                                    data-en={localized(regionNames[project.region], 'en', 'Updating')}
+                                    data-vi={regionBadgeVi}
+                                    data-en={regionBadgeEn}
                                 >
-                                    {localized(regionNames[project.region], 'vi', 'Đang cập nhật')}
+                                    {regionBadgeVi}
                                 </span>
 
                             </span>
 
                         </div>
-
 
                         <div>
                             <h1
@@ -149,7 +167,6 @@ const regionNames = {
                             </h1>
                         </div>
 
-                        
                         <!-- BẢNG THÔNG SỐ -->
                         <div class="border border-[#E6EAF2] rounded-xl overflow-hidden shadow-sm bg-white">
                             <table class="w-full text-left border-collapse">
@@ -257,10 +274,9 @@ const regionNames = {
                             </table>
                         </div>
 
-
                         <!-- ẢNH ĐẠI DIỆN CHỈ PHÓNG TO ĐỘC LẬP -->
                         <div class="rounded-xl overflow-hidden shadow-md w-full h-[320px] sm:h-[450px] bg-slate-100 relative group cursor-pointer">
-                            <img src={project.image} alt={project.title} class="w-full h-full object-cover group-hover:scale-105 transition duration-500 hero-lightbox-trigger" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
+                            <img src={project.image} alt={localized(project.title, 'vi', 'Dự án')} class="w-full h-full object-cover group-hover:scale-105 transition duration-500 hero-lightbox-trigger" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
                             <div class="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-3.5 py-2 rounded-lg backdrop-blur-md flex items-center gap-1.5 opacity-90 group-hover:opacity-100 transition shadow-lg pointer-events-none">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
                                 <span data-key="proj_detail_lightbox">Phóng to ảnh phối cảnh</span>
@@ -278,26 +294,26 @@ const regionNames = {
                         <p
                             class="m-0 text-base sm:text-lg text-[#16315E] leading-relaxed dynamic-multilingual-text"
                             data-project-translation="true"
-                            data-vi={project.overview?.vi || `Công trình <strong>${project.title}</strong> do <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói tại ${project.location}, đáp ứng các tiêu chuẩn kỹ thuật khắt khe nhất của chủ đầu tư.`}
-                            data-en={project.overview?.en || `The <strong>${project.title}</strong> project is undertaken by <strong>VIKIcons</strong> as the general contractor for design and build at ${project.location}, meeting the owner's highest technical standards.`}
-                            set:html={project.overview?.vi || `Công trình <strong>${project.title}</strong> do <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói tại ${project.location}, đáp ứng các tiêu chuẩn kỹ thuật khắt khe nhất của chủ đầu tư.`}
+                            data-vi={project.overview?.vi || `Công trình <strong>${localized(project.title, 'vi', 'Dự án')}</strong> do <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói tại ${localized(project.location, 'vi', '')}, đáp ứng các tiêu chuẩn kỹ thuật khắt khe nhất của chủ đầu tư.`}
+                            data-en={project.overview?.en || `The <strong>${localized(project.title, 'en', 'Project')}</strong> project is undertaken by <strong>VIKIcons</strong> as the general contractor for design and build at ${localized(project.location, 'en', '')}, meeting the owner's highest technical standards.`}
+                            set:html={project.overview?.vi || `Công trình <strong>${localized(project.title, 'vi', 'Dự án')}</strong> do <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thiết kế và thi công xây dựng trọn gói tại ${localized(project.location, 'vi', '')}, đáp ứng các tiêu chuẩn kỹ thuật khắt khe nhất của chủ đầu tư.`}
                         >
                         </p>
 
-                        <!-- 2. Giá trị mang lại cho cộng đồng & doanh nghiệp (Lấy từ PDF Hồ sơ năng lực) -->
+                        <!-- 2. Giá trị mang lại cho cộng đồng & doanh nghiệp -->
                         <h3 class="text-lg font-bold uppercase text-[#16315E] pt-4 border-t border-gray-100" data-key="proj_detail_community_title">
                             Hiệu quả đầu tư và phát triển
                         </h3>
                         <div
                             class="bg-slate-50 p-5 sm:p-6 rounded-xl border-l-4 border-[#214080] text-sm sm:text-base text-[#5A6E85] leading-relaxed dynamic-multilingual-text"
                             data-project-translation="true"
-                            data-vi={project.communityValue?.vi || `Dự án ${project.title} góp phần gia tăng không gian hạ tầng công nghiệp hiện đại, tối ưu hóa năng lực vận hành và lưu trữ, đồng thời đóng góp tích cực vào sự phát triển hạ tầng kinh tế kỹ thuật chung tại khu vực dự án tọa lạc.`}
-                            data-en={project.communityValue?.en || `The ${project.title} project contributes to modern industrial infrastructure, optimizes operational and storage capacity, and supports the development of technical and economic infrastructure in the surrounding area.`}
-                            set:html={project.communityValue?.vi || `Dự án ${project.title} góp phần gia tăng không gian hạ tầng công nghiệp hiện đại, tối ưu hóa năng lực vận hành và lưu trữ, đồng thời đóng góp tích cực vào sự phát triển hạ tầng kinh tế kỹ thuật chung tại khu vực dự án tọa lạc.`}
+                            data-vi={project.communityValue?.vi || `Dự án ${localized(project.title, 'vi', 'Dự án')} góp phần gia tăng không gian hạ tầng công nghiệp hiện đại, tối ưu hóa năng lực vận hành và lưu trữ, đồng thời đóng góp tích cực vào sự phát triển hạ tầng kinh tế kỹ thuật chung tại khu vực dự án tọa lạc.`}
+                            data-en={project.communityValue?.en || `The ${localized(project.title, 'en', 'Project')} project contributes to modern industrial infrastructure, optimizes operational and storage capacity, and supports the development of technical and economic infrastructure in the surrounding area.`}
+                            set:html={project.communityValue?.vi || `Dự án ${localized(project.title, 'vi', 'Dự án')} góp phần gia tăng không gian hạ tầng công nghiệp hiện đại, tối ưu hóa năng lực vận hành và lưu trữ, đồng thời đóng góp tích cực vào sự phát triển hạ tầng kinh tế kỹ thuật chung tại khu vực dự án tọa lạc.`}
                         >
                         </div>
 
-                        <!-- 3. Quote định hướng thương hiệu (Tùy biến riêng từng dự án, hỗ trợ song ngữ động) -->
+                        <!-- 3. Quote định hướng thương hiệu -->
                         <div
                             class="bg-[#214080]/5 p-5 sm:p-6 rounded-xl border-l-4 border-[#5FD1C1] text-sm sm:text-base text-[#16315E] italic font-medium dynamic-multilingual-text"
                             data-project-translation="true"
@@ -307,17 +323,13 @@ const regionNames = {
                         >
                         </div>
 
-                        <!-- THƯ VIỆN HÌNH ẢNH THỰC TẾ: Responsive (Slider ngang trên Mobile & Grid 2 cột trên Desktop) -->
+                        <!-- THƯ VIỆN HÌNH ẢNH THỰC TẾ -->
                         <h3 class="text-lg font-bold uppercase text-[#16315E] pt-4 border-t border-gray-100" data-key="proj_detail_gallery_title">
                             Thư viện hình ảnh thực tế thi công tại công trường
                         </h3>
 
                         {project.gallery && project.gallery.length > 0 ? (
                             <div class="relative w-full pt-2 group/slider">
-                                <!--
-                                    MOBILE: carousel 1 ảnh/lượt, tự chuyển và có nút điều hướng.
-                                    DESKTOP (sm trở lên): giữ nguyên bố cục lưới 2 cột như thiết kế cũ.
-                                -->
                                 <div id="gallery-slider-viewport" class="w-full overflow-hidden rounded-2xl sm:overflow-visible sm:rounded-none">
                                     <div
                                         id="gallery-slider-container"
@@ -328,7 +340,7 @@ const regionNames = {
                                             <div class="gallery-slide relative h-56 w-full shrink-0 basis-full cursor-pointer overflow-hidden rounded-2xl border border-gray-100 bg-slate-100 shadow-sm group sm:w-auto sm:min-w-0 sm:basis-auto sm:shrink">
                                                 <img
                                                     src={imgUrl}
-                                                    alt={`${project.title} - Ảnh ${index + 1}`}
+                                                    alt={`${localized(project.title, 'vi', 'Dự án')} - Ảnh ${index + 1}`}
                                                     class="w-full h-full object-cover group-hover:scale-105 transition duration-300 lightbox-trigger"
                                                     data-index={index}
                                                     onerror="this.onerror=null; this.src='/img/slide001.webp';"
@@ -341,7 +353,6 @@ const regionNames = {
                                     </div>
                                 </div>
 
-                                <!-- Hai nút chỉ xuất hiện trên mobile; desktop tiếp tục dùng grid 2 cột -->
                                 <button
                                     type="button"
                                     id="slider-prev"
@@ -389,42 +400,30 @@ const regionNames = {
                                 <span
                                     class="font-bold text-[#16315E] text-right ml-3 dynamic-multilingual-text"
                                     data-project-translation="true"
-                                    data-vi={localized(sectorNames[project.category], 'vi', 'Dự án')}
-                                    data-en={localized(sectorNames[project.category], 'en', 'Project')}
+                                    data-vi={sectorVi}
+                                    data-en={sectorEn}
                                 >
-                                    {localized(sectorNames[project.category], 'vi', 'Dự án')}
+                                    {sectorVi}
                                 </span>
                             </li>
 
-                            <!-- VÙNG ĐỊA LÝ -->
+                            <!-- VÙNG ĐỊA LÝ (TỈNH/THÀNH PHỐ TỪ cardBadges) -->
                             <li class="flex justify-between items-center pb-2 border-b border-gray-50">
                                 <span class="text-[#5A6E85]" data-key="proj_sidebar_region">
-                                    Vùng địa lý:
+                                    Địa điểm:
                                 </span>
 
                                 <span
                                     class="font-bold text-[#16315E] text-right ml-3 dynamic-multilingual-text"
                                     data-project-translation="true"
-                                    data-vi={localized(regionNames[project.region], 'vi', 'Đang cập nhật')}
-                                    data-en={localized(regionNames[project.region], 'en', 'Updating')}
+                                    data-vi={regionBadgeVi}
+                                    data-en={regionBadgeEn}
                                 >
-                                    {localized(regionNames[project.region], 'vi', 'Đang cập nhật')}
+                                    {regionBadgeVi}
                                 </span>
                             </li>
 
-                            <!-- VAI TRÒ TỔNG THẦU -->
-                            <li class="flex justify-between items-center pb-2 border-b border-gray-50">
-                                <span class="text-[#5A6E85]" data-key="proj_sidebar_role">
-                                    Vai trò tổng thầu:
-                                </span>
-
-                                <span
-                                    class="font-bold text-[#214080] text-right ml-3"
-                                    data-key="proj_sidebar_role_val"
-                                >
-                                    Thiết kế & Thi công (EPC)
-                                </span>
-                            </li>
+                            <!-- TIẾN ĐỘ DỰ ÁN -->
                             <li class="flex justify-between items-center">
                                 <span class="text-[#5A6E85]" data-key="proj_sidebar_status">Tiến độ dự án:</span>
                                 <span class="px-2 py-0.5 bg-emerald-50 text-emerald-600 font-bold text-[11px] rounded" data-key="proj_sidebar_status_val">Đã hoàn thành</span>
@@ -438,7 +437,12 @@ const regionNames = {
                         <p class="text-xs text-[#5A6E85] leading-relaxed" data-key="proj_sidebar_doc_desc">
                             Tải xuống bản cứng Hồ sơ năng lực VIKIcons để tham khảo chi tiết về hệ thống trang thiết bị và đội ngũ chuyên gia.
                         </p>
-                        <a href="/profile.pdf" download class="w-full flex items-center justify-center gap-2 border border-[#214080] text-[#214080] hover:bg-[#214080] hover:text-white text-xs font-bold uppercase py-3 px-4 rounded-xl transition duration-300 no-underline shadow-sm">
+                        <a
+                            href="https://drive.google.com/uc?export=download&id=1phmqz0oSWBGkOBt7I_pnCPB43OnFngYl"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-full flex items-center justify-center gap-2 border border-[#214080] text-[#214080] hover:bg-[#214080] hover:text-white text-xs font-bold uppercase py-3 px-4 rounded-xl transition duration-300 no-underline shadow-sm"
+                        >
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                             <span data-key="proj_sidebar_download">Tải Profile VIKI 2026 (PDF)</span>
                         </a>
@@ -460,7 +464,6 @@ const regionNames = {
                                     href={`/projects/${item.slug}`}
                                     class="flex items-center gap-3.5 group no-underline p-2 rounded-xl hover:bg-slate-50 transition"
                                 >
-                                    <!-- ẢNH DỰ ÁN -->
                                     <div class="w-16 h-16 rounded-lg overflow-hidden bg-slate-100 shrink-0 border border-gray-100">
                                         <img
                                             src={item.image}
@@ -470,10 +473,7 @@ const regionNames = {
                                         />
                                     </div>
 
-                                    <!-- THÔNG TIN DỰ ÁN -->
                                     <div class="flex-1 min-w-0">
-
-                                        <!-- TÊN DỰ ÁN -->
                                         <h4
                                             class="text-[13px] font-bold text-[#16315E] group-hover:text-[#214080] transition line-clamp-2 uppercase m-0 leading-snug dynamic-multilingual-text"
                                             data-project-translation="true"
@@ -483,7 +483,6 @@ const regionNames = {
                                             {localized(item.title, 'vi', 'Dự án')}
                                         </h4>
 
-                                        <!-- GIÁ TRỊ HỢP ĐỒNG -->
                                         <div
                                             class="text-xs font-semibold text-[#214080] mt-1 dynamic-multilingual-text"
                                             data-project-translation="true"
@@ -492,7 +491,6 @@ const regionNames = {
                                         >
                                             {localized(item.contractValue, 'vi', 'Hợp đồng trọng điểm')}
                                         </div>
-
                                     </div>
                                 </a>
                             ))}
@@ -507,33 +505,16 @@ const regionNames = {
 
     <!-- LIGHTBOX MODAL CÓ NÚT CHUYỂN ẢNH (PREV / NEXT) -->
     <div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/95 hidden items-center justify-center p-4 backdrop-blur-md">
-        <!-- Nút Đóng -->
         <button id="lightbox-close" class="absolute top-6 right-6 text-white text-3xl font-bold bg-white/10 w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/25 transition z-10">&times;</button>
-        
-        <!-- Bộ đếm số thứ tự ảnh (Ví dụ: 3 / 10) -->
         <div id="lightbox-counter" class="absolute top-6 left-6 text-white/80 text-sm font-semibold bg-white/10 px-3.5 py-1.5 rounded-full backdrop-blur-sm"></div>
-
-        <!-- Nút Mũi tên Trái (Prev) -->
-        <button id="lightbox-prev" class="absolute left-4 sm:left-8 text-white bg-white/10 hover:bg-white/25 w-12 h-12 rounded-full flex items-center justify-center transition z-10 text-2xl font-bold">
-            &#10094;
-        </button>
-
-        <!-- Ảnh hiển thị lớn -->
+        <button id="lightbox-prev" class="absolute left-4 sm:left-8 text-white bg-white/10 hover:bg-white/25 w-12 h-12 rounded-full flex items-center justify-center transition z-10 text-2xl font-bold">&#10094;</button>
         <img id="lightbox-img" src="" alt="Phóng to ảnh" class="max-w-[85vw] max-h-[85vh] object-contain rounded-lg shadow-2xl transition-transform duration-300" />
-
-        <!-- Nút Mũi tên Phải (Next) -->
-        <button id="lightbox-next" class="absolute right-4 sm:right-8 text-white bg-white/10 hover:bg-white/25 w-12 h-12 rounded-full flex items-center justify-center transition z-10 text-2xl font-bold">
-            &#10095;
-        </button>
+        <button id="lightbox-next" class="absolute right-4 sm:right-8 text-white bg-white/10 hover:bg-white/25 w-12 h-12 rounded-full flex items-center justify-center transition z-10 text-2xl font-bold">&#10095;</button>
     </div>
 </Layout>
 
 <script>
     document.addEventListener('DOMContentLoaded', () => {
-        /* =====================================================
-           1. LIGHTBOX: Phân tách Ảnh đại diện và Thư viện Gallery
-           (Chỉ mở trên tablet/desktop >= 640px)
-        ===================================================== */
         const modal = document.getElementById('lightbox-modal');
         const modalImg = document.getElementById('lightbox-img');
         const closeBtn = document.getElementById('lightbox-close');
@@ -541,13 +522,11 @@ const regionNames = {
         const nextBtn = document.getElementById('lightbox-next');
         const counter = document.getElementById('lightbox-counter');
 
-        // A. Xử lý riêng cho ẢNH ĐẠI DIỆN (Chỉ phóng to độc lập, không có nút chuyển ảnh)
         const heroTrigger = document.querySelector('.hero-lightbox-trigger');
         heroTrigger?.addEventListener('click', () => {
             if (window.innerWidth < 640 || !modal || !modalImg) return;
             modalImg.src = heroTrigger.getAttribute('src');
             
-            // Ẩn nút mũi tên và bộ đếm khi xem ảnh đại diện độc lập
             if (prevBtn) prevBtn.style.display = 'none';
             if (nextBtn) nextBtn.style.display = 'none';
             if (counter) counter.style.display = 'none';
@@ -557,7 +536,6 @@ const regionNames = {
             document.body.style.overflow = 'hidden';
         });
 
-        // B. Xử lý cho THƯ VIỆN GALLERY (Có đầy đủ nút Prev / Next và bộ đếm)
         const galleryTriggers = document.querySelectorAll('.lightbox-trigger');
         const galleryImages = Array.from(galleryTriggers).map((img) => img.getAttribute('src'));
         let currentIndex = 0;
@@ -578,7 +556,6 @@ const regionNames = {
 
         galleryTriggers.forEach((img, index) => {
             img.addEventListener('click', () => {
-                // Trên mobile, thao tác chạm dành cho carousel; không mở lightbox.
                 if (window.innerWidth < 640 || !modal) return;
 
                 showLightboxImage(index);
@@ -623,10 +600,6 @@ const regionNames = {
             }
         });
 
-        /* =====================================================
-           2. MOBILE GALLERY: tự chạy + nút trái/phải + vuốt tay
-           Desktop (>= 640px) luôn giữ grid 2 cột, không transform.
-        ===================================================== */
         const viewport = document.getElementById('gallery-slider-viewport');
         const sliderTrack = document.getElementById('gallery-slider-container');
         const sliderPrev = document.getElementById('slider-prev');
@@ -654,7 +627,6 @@ const regionNames = {
 
             activeSlide = (index + slides.length) % slides.length;
 
-            // Không áp transform ở desktop để giữ nguyên grid 2 cột ban đầu.
             if (!mobileBreakpoint.matches) {
                 sliderTrack.style.transform = '';
                 return;
@@ -669,7 +641,6 @@ const regionNames = {
         function startAutoplay() {
             stopAutoplay();
 
-            // Chỉ tự chạy trên mobile; tôn trọng cài đặt giảm chuyển động của thiết bị.
             if (!mobileBreakpoint.matches || reducedMotion.matches || slides.length < 2) return;
 
             autoplayTimer = window.setInterval(() => {
@@ -679,14 +650,12 @@ const regionNames = {
 
         function moveSlide(direction) {
             goToSlide(activeSlide + direction);
-            // Sau khi người dùng bấm nút hoặc vuốt, bắt đầu lại chu kỳ 4 giây.
             startAutoplay();
         }
 
         sliderPrev?.addEventListener('click', () => moveSlide(-1));
         sliderNext?.addEventListener('click', () => moveSlide(1));
 
-        // Hỗ trợ vuốt sang trái/phải trên màn hình cảm ứng.
         viewport.addEventListener('touchstart', (event) => {
             touchStartX = event.changedTouches[0].screenX;
         }, { passive: true });
@@ -701,7 +670,6 @@ const regionNames = {
             }
         }, { passive: true });
 
-        // Tạm dừng khi người dùng chuyển tab để tránh timer chạy nền.
         document.addEventListener('visibilitychange', () => {
             if (document.hidden) {
                 stopAutoplay();
@@ -724,7 +692,6 @@ const regionNames = {
         if (mobileBreakpoint.addEventListener) {
             mobileBreakpoint.addEventListener('change', handleResponsiveChange);
         } else {
-            // Tương thích với các trình duyệt cũ.
             mobileBreakpoint.addListener(handleResponsiveChange);
         }
 
@@ -732,7 +699,6 @@ const regionNames = {
             if (mobileBreakpoint.matches) goToSlide(activeSlide);
         });
 
-        // Đặt slide đầu tiên và khởi động autoplay khi trang sẵn sàng.
         goToSlide(0);
         startAutoplay();
     });

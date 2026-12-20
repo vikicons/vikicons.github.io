@@ -50,6 +50,8 @@
   "proj_aac_vp_title": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC - Vĩnh Phúc",
   "proj_aac_bg_title": "Nhà Máy Sản Xuất Linh Kiện Điện Tử AAC - Bắc Giang (Giai đoạn I)",
   "proj_vinhtan_title": "Dự án Trang Trại Chăn Nuôi Vĩnh Tân 7, 8, 9 Bình Dương",
+  "sector_slipform": "Công nghệ cốt pha trượt",
+  "tag_slipform": "Công nghệ cốt pha trượt",
   "tag_industrial_zone": "Khu công nghiệp",
   "tag_agri_infrastructure": "Hạ tầng nông nghiệp",
   "sector_livestock": "Hạ tầng chăn nuôi",
@@ -120,7 +122,7 @@
   "proj_detail_zoom_text": "Xem ảnh lớn",
   "proj_sidebar_mgmt": "Thông tin điều hành",
   "proj_sidebar_sector": "Lĩnh vực chính:",
-  "proj_sidebar_region": "Vùng địa lý:",
+  "proj_sidebar_region": "Địa điểm:",
   "proj_sidebar_role": "Vai trò tổng thầu:",
   "proj_sidebar_role_val": "Thiết kế & Thi công (EPC)",
   "proj_sidebar_status": "Tiến độ dự án:",
@@ -189,7 +191,7 @@
   "about_watermark_2": "BUILDING FUTURES",
   "wwd_title": "CHÚNG TÔI LÀM GÌ?",
   "wwd_btn_more": "Tìm hiểu dịch vụ",
-  "wwd_card1_title": "Thi công xây dựng Dân dụng",
+  "wwd_card1_title": "Thi công xây dựng công nghệ cốp pha trượt",
   "wwd_card1_desc": "VIKI cung cấp giải pháp thi công toàn diện, đảm bảo tiêu chuẩn kỹ thuật, chất lượng và tiến độ cho các công trình dân dụng và nhà xưởng công nghiệp.",
   "wwd_card2_title": "Thi công xây dựng Công nghiệp",
   "wwd_card2_desc": "Triển khai xây dựng và mở rộng các nhà máy sản xuất, kho bãi quy mô lớn tại các khu công nghiệp trọng điểm trên cả nước.",
@@ -457,7 +459,7 @@
   "terms-mst": "Mã số thuế: 0316297300",
   "terms-address": "Tầng 3 - Tòa nhà Văn Oanh - Số 54 Phan Đăng Lưu, P. Đức Nhuận, TP.HCM",
   "footer_col2_title": "Lĩnh Vực Hoạt Động",
-  "footer_s1": "Xây dựng Dân dụng & Công nghiệp",
+  "footer_s1": "Mảng Công Nghệ Trượt",
   "footer_s2": "Mảng Công nghiệp (Nhà máy, KCN, Kết cấu thép)",
   "footer_s3": "Mảng Chăn nuôi (Hạ tầng trang trại công nghệ cao)",
   "footer_s4": "Tư vấn Thiết kế Xây dựng",
@@ -788,5 +790,13 @@
 
   "terms_link_privacy": "← Xem Điều khoản bảo mật thông tin",
   "terms_cta_projects": "Dự án tiêu biểu",
-  "terms_cta_quote": "Yêu cầu tư vấn & báo giá"
+  "terms_cta_quote": "Yêu cầu tư vấn & báo giá",
+
+  "ind_badge": "TIÊU CHUẨN ISO",
+  "design_badge": "TỐI ƯU CHI PHÍ",
+  "farm_badge": "KINH TẾ TRANG TRẠI",
+  "slipform_tag": "MẢNG CÔNG NGHỆ TRƯỢT",
+  "slipform_name": "Xây Dựng Công Nghệ Cốp Pha Trượt",
+  "slipform_desc": "Thi công bê tông nguyên khối liên tục bằng hệ thống kích thủy lực đồng bộ, kiểm soát chặt chẽ độ thẳng đứng và tiến độ cho silo, tháp và lõi kết cấu cao.",
+  "slipform_badge": "ĐỘ CHÍNH XÁC CAO"
 }

@@ -15,8 +15,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Nhà máy & Kho - TP.HCM"],
-      "en": ["Factory & Warehouse - HCMC"]
+      "vi": ["Mảng công nghiệp", "TP.HCM"],
+      "en": ["Industrial Sector", "HCMC"]
     },
     "category": "industrial",
     "region": "south",
@@ -31,7 +31,7 @@
       "en": "BFF Investment and Development Joint Stock Company"
     },
     "location": {
-      "vi": "KCN Tân Bình, TP.HCM",
+      "vi": "KCN Tân Bình, phường Tây Thạnh, TP.HCM",
       "en": "Tan Binh Industrial Park, Tay Thanh Ward, Ho Chi Minh City"
     },
     "commencement": {
@@ -83,8 +83,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Nhà máy điện tử - Vĩnh Phúc"],
-      "en": ["Electronics Factory - Vinh Phuc"]
+      "vi": ["Mảng công nghiệp", "Vĩnh Phúc"],
+      "en": ["Industrial Sector", "Vinh Phuc"]
     },
     "category": "industrial",
     "region": "north",
@@ -152,8 +152,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Trang trại - Bình Dương"],
-      "en": ["Livestock Farm - Binh Duong"]
+      "vi": ["Mảng chăn nuôi", "Bình Dương"],
+      "en": ["Livestock Sector", "Binh Duong"]
     },
     "category": "livestock",
     "region": "south",
@@ -221,8 +221,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Nhà máy chế biến - Bình Định"],
-      "en": ["Processing Factory - Binh Dinh"]
+      "vi": ["Mảng công nghiệp", "Bình Định"],
+      "en": ["Industrial Sector", "Binh Dinh"]
     },
     "category": "industrial",
     "region": "central",
@@ -292,8 +292,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Nhà máy - Hải Dương"],
-      "en": ["Factory - Hai Duong"]
+      "vi": ["Mảng công nghiệp", "Hải Dương"],
+      "en": ["Industrial Sector", "Hai Duong"]
     },
     "category": "industrial",
     "region": "north",
@@ -363,8 +363,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Nhà máy điện tử - Bắc Giang"],
-      "en": ["Electronics Factory - Bac Giang"]
+      "vi": ["Mảng công nghiệp", "Bắc Giang"],
+      "en": ["Industrial Sector", "Bac Giang"]
     },
     "category": "industrial",
     "region": "north",
@@ -434,8 +434,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Tòa văn phòng - Bình Phước"],
-      "en": ["Office Building - Binh Phuoc"]
+      "vi": ["Mảng công nghiệp", "Bình Phước"],
+      "en": ["Industrial Sector", "Binh Phuoc"]
     },
     "category": "industrial",
     "region": "south",
@@ -498,8 +498,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Nhà xưởng - Long An"],
-      "en": ["Factory - Long An"]
+      "vi": ["Mảng công nghiệp", "Long An"],
+      "en": ["Industrial Sector", "Long An"]
     },
     "category": "industrial",
     "region": "south",
@@ -561,8 +561,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Nhà xe 5 tầng - Bến Tre"],
-      "en": ["5 Storey Parking - Ben Tre"]
+      "vi": ["Mảng công nghiệp", "Bến Tre"],
+      "en": ["Industrial Sector", "Ben Tre"]
     },
     "category": "industrial",
     "region": "south",
@@ -589,7 +589,7 @@
       "en": "4 months"
     },
     "overview": {
-      "vi": "Nhằm giải quyết bài toán tối ưu quỹ đất và nâng cấp hạ tầng tiện ích phục vụ hàng nghìn công nhân viên tại Khu công nghiệp Giao Long, huyện Châu Thành, tỉnh Bến Tre, Dự án<strong> Nhà xe 5 tầng Bến Tre</strong> do Công ty TNHH May mặc Alliance One làm chủ đầu tư đã được <strong>VIKIcons</strong> trực tiếp đảm nhận thi công trọn gói với giá trị hợp đồng đạt <strong>9,9 tỷ VNĐ</strong>. Khác biệt với các công trình nhà xưởng một tầng truyền thống, dự án đòi hỏi giải pháp kỹ thuật kết cấu bê tông cốt thép nhiều tầng chịu tải trọng động cao, hệ thống đường dốc (ram dốc) lưu thông khoa học, kết cấu mái che thép tiền chế thông thoáng cùng mạng lưới phòng cháy chữa cháy và thoát nước đồng bộ. Bắt đầu triển khai vào năm <strong>2022</strong>, đội ngũ kỹ sư và giám sát công trường của VIKIcons đã tổ chức thi công liên tục, kiểm soát chặt chẽ độ võng sàn và chất lượng bê tông từng tầng để bàn giao công trình hoàn thiện đúng cam kết chỉ trong vòng <strong>4 tháng</strong>.",
+      "vi": "Nhằm giải quyết bài toán tối ưu quỹ đất và nâng cấp hạ tầng tiện ích phục vụ hàng nghìn công nhân viên tại Khu công nghiệp Giao Long, huyện Châu Thành, tỉnh Bến Tre, Dự án <strong>Nhà xe 5 tầng Bến Tre</strong> do Công ty TNHH May mặc Alliance One làm chủ đầu tư đã được <strong>VIKIcons</strong> trực tiếp đảm nhận thi công trọn gói với giá trị hợp đồng đạt <strong>9,9 tỷ VNĐ</strong>. Khác biệt với các công trình nhà xưởng một tầng truyền thống, dự án đòi hỏi giải pháp kỹ thuật kết cấu bê tông cốt thép nhiều tầng chịu tải trọng động cao, hệ thống đường dốc (ram dốc) lưu thông khoa học, kết cấu mái che thép tiền chế thông thoáng cùng mạng lưới phòng cháy chữa cháy và thoát nước đồng bộ. Bắt đầu triển khai vào năm <strong>2022</strong>, đội ngũ kỹ sư và giám sát công trường của VIKIcons đã tổ chức thi công liên tục, kiểm soát chặt chẽ độ võng sàn và chất lượng bê tông từng tầng để bàn giao công trình hoàn thiện đúng cam kết chỉ trong vòng <strong>4 tháng</strong>.",
       "en": "Designed to optimize land utilization and upgrade welfare infrastructure for thousands of employees at Giao Long Industrial Park, Chau Thanh District, Ben Tre Province, the <strong>Ben Tre 5-Story Parking Facility Project</strong>—invested by Alliance One Apparel Co., Ltd.—was directly executed as a full-package build by <strong>VIKIcons</strong> with a contract value of <strong>9.9 billion VND</strong>. Unlike traditional single-story factory structures, this development required specialized multi-story reinforced concrete engineering capable of withstanding high dynamic loads, scientifically graded access ramps, a ventilated pre-engineered steel roof system, and integrated fire protection and drainage networks. Commencing in <strong>2022</strong>, VIKIcons' engineering and site supervision teams maintained continuous execution, strictly controlling slab deflection and concrete quality across every level to deliver the completed facility strictly on schedule within just <strong>4 months</strong>."
     },
     "communityValue": {
@@ -623,10 +623,10 @@
       "en": "In Progress"
     },
     "cardBadges": {
-      "vi": ["Nhà máy & Kho - Bình Định"],
-      "en": ["Factory & Warehouse - Binh Dinh"]
+      "vi": ["Công nghệ trượt", "Gia Lai"],
+      "en": ["Slipform Technology", "Gia Lai"]
     },
-    "category": "industrial",
+    "category": "slipform",
     "region": "central",
     "featured": false,
     "image": "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-001.webp",
@@ -671,7 +671,22 @@
       "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-007.webp",
       "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-008.webp",
       "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-009.webp",
-      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-010.webp"
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-010.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-011.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-012.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-013.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-014.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-015.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-016.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-017.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-018.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-019.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-020.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-021.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-022.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-023.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-024.webp",
+      "/img/imgProjects/soft-stock-greenfeed-binh-dinh/soft-stock-greenfeed-binh-dinh-025.webp"
     ]
   },
   {
@@ -690,8 +705,8 @@
       "en": "In Progress"
     },
     "cardBadges": {
-      "vi": ["Nhà máy điện tử - Bắc Ninh"],
-      "en": ["Electronics Factory - Bac Ninh"]
+      "vi": ["Mảng công nghiệp", "Bắc Ninh"],
+      "en": ["Industrial Sector", "Bac Ninh"]
     },
     "category": "industrial",
     "region": "north",
@@ -753,8 +768,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Trang trại - Bình Phước"],
-      "en": ["Livestock Farm - Binh Phuoc"]
+      "vi": ["Mảng chăn nuôi", "Bình Phước"],
+      "en": ["Livestock Sector", "Binh Phuoc"]
     },
     "category": "livestock",
     "region": "south",
@@ -781,7 +796,7 @@
       "en": "4 months"
     },
     "overview": {
-      "vi": "Mở rộng hệ sinh thái hạ tầng nông nghiệp quy mô lớn tại khu vực miền Đông Nam Bộ, Dự án<strong> Trang trại chăn nuôi Hoà Phát</strong> do Công ty TNHH Chăn nuôi Hoà Phát làm chủ đầu tư (triển khai tại xã Long Hà, huyện Phú Riềng, tỉnh Bình Phước) là một trong những tổ hợp chăn nuôi sinh học hiện đại tiêu biểu. Nắm giữ tổng giá trị hợp đồng trị giá <strong>15 tỷ VNĐ</strong>, <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thi công toàn diện các hạng mục hạ tầng kỹ thuật và chuồng trại khép kín. Công trình đòi hỏi những tiêu chuẩn xây dựng kỹ thuật đặc thù khắt khe của ngành chăn nuôi công nghệ cao như hệ thống nền móng chịu lực bền vững, kết cấu khung thép tiền chế chống ăn mòn tối ưu trong môi trường sinh học đặc thù, cùng hệ thống xử lý chất thải và cấp thoát nước tự động hóa đồng bộ. Chính thức khởi công vào năm <strong>2022</strong> với tiến độ thực hiện được cam kết nghiêm ngặt trong vòng <strong>4 tháng</strong>, đội ngũ kỹ sư và công nhân VIKIcons đã phát huy tối đa năng lực điều phối thiết bị cơ giới, kiểm soát chặt chẽ chất lượng từng cấu kiện để bàn giao công trình vượt tiến độ, đáp ứng trọn vẹn các yêu cầu vận hành khắt khe của tập đoàn hàng đầu.",
+      "vi": "Mở rộng hệ sinh thái hạ tầng nông nghiệp quy mô lớn tại khu vực miền Đông Nam Bộ, Dự án <strong>Trang trại chăn nuôi Hoà Phát</strong> do Công ty TNHH Chăn nuôi Hoà Phát làm chủ đầu tư (triển khai tại xã Long Hà, huyện Phú Riềng, tỉnh Bình Phước) là một trong những tổ hợp chăn nuôi sinh học hiện đại tiêu biểu. Nắm giữ tổng giá trị hợp đồng trị giá <strong>15 tỷ VNĐ</strong>, <strong>VIKIcons</strong> trực tiếp đảm nhận vai trò tổng thầu thi công toàn diện các hạng mục hạ tầng kỹ thuật và chuồng trại khép kín. Công trình đòi hỏi những tiêu chuẩn xây dựng kỹ thuật đặc thù khắt khe của ngành chăn nuôi công nghệ cao như hệ thống nền móng chịu lực bền vững, kết cấu khung thép tiền chế chống ăn mòn tối ưu trong môi trường sinh học đặc thù, cùng hệ thống xử lý chất thải và cấp thoát nước tự động hóa đồng bộ. Chính thức khởi công vào năm <strong>2022</strong> với tiến độ thực hiện được cam kết nghiêm ngặt trong vòng <strong>4 tháng</strong>, đội ngũ kỹ sư và công nhân VIKIcons đã phát huy tối đa năng lực điều phối thiết bị cơ giới, kiểm soát chặt chẽ chất lượng từng cấu kiện để bàn giao công trình vượt tiến độ, đáp ứng trọn vẹn các yêu cầu vận hành khắt khe của tập đoàn hàng đầu.",
       "en": "Expanding large-scale agricultural infrastructure ecosystems across Southeastern Vietnam, the <strong>Hoa Phat Livestock Farm Project</strong>—invested by Hoa Phat Livestock Co., Ltd. and implemented in Long Ha Commune, Phu Rieng District, Binh Phuoc Province—stands as a premier modern biosecurity farming complex. Backed by a total contract value of <strong>15 billion VND</strong>, <strong>VIKIcons</strong> directly served as the comprehensive general contractor executing technical infrastructure and closed-loop barn systems. The project demands rigorous technical construction standards characteristic of high-tech livestock farming, including durable load-bearing foundations, pre-engineered steel framing optimally treated against corrosion within specialized biological environments, and synchronized automated waste treatment and drainage networks. Officially breaking ground in <strong>2022</strong> under a strictly committed <strong>4-month</strong> execution schedule, VIKIcons' engineering and site teams maximized mechanized equipment coordination and strictly monitored structural component quality to deliver the facility on schedule, fully satisfying the stringent operational demands of a leading corporate group."
     },
     "communityValue": {
@@ -817,8 +832,8 @@
       "en": "Completed"
     },
     "cardBadges": {
-      "vi": ["Trang trại - Bình Phước"],
-      "en": ["Livestock Farm - Binh Phuoc"]
+      "vi": ["Mảng chăn nuôi", "Bình Phước"],
+      "en": ["Livestock Sector", "Binh Phuoc"]
     },
     "category": "livestock",
     "region": "south",
@@ -863,6 +878,71 @@
       "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-005.webp",
       "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-006.webp",
       "/img/imgProjects/trang-trai-chan-nuoi-viki/trang-trai-chan-nuoi-viki-007.webp"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "thi-cong-xay-dung-02-silo-nha-may-nhiet-dien-long-phu-1",
+    "titleKey": "proj_longphu1_silo_title",
+    "title": {
+      "vi": "Thi Công Xây Dựng 02 Silo Thuộc Dự Án Nhà Máy Nhiệt Điện Long Phú 1",
+      "en": "Construction of Two Silos - Long Phu 1 Thermal Power Plant Project"
+    },
+    "sortDate": "2026-08-01",
+    "timeline": "2026-2027",
+    "status": "in_progress",
+    "statusLabel": {
+      "vi": "Đang thi công",
+      "en": "In Progress"
+    },
+    "cardBadges": {
+      "vi": ["Công nghệ trượt", "Cần Thơ"],
+      "en": ["Slipform Technology", "Can Tho"]
+    },
+    "category": "slipform",
+    "region": "south",
+    "featured": false,
+    "image": "/img/imgProjects/silo-long-phu-1/silo-long-phu-1-001.webp",
+    "contractValue": {
+      "vi": "8,5 tỷ VND",
+      "en": "VND 8.5 billion"
+    },
+    "owner": {
+      "vi": "Tập đoàn Công nghiệp – Năng lượng Quốc gia Việt Nam (Petrovietnam)",
+      "en": "Vietnam National Industry - Energy Group (Petrovietnam)"
+    },
+    "location": {
+      "vi": "Xã Đại Ngãi, TP. Cần Thơ",
+      "en": "Dai Ngai Commune, Can Tho City"
+    },
+    "commencement": {
+      "vi": "08/2026",
+      "en": "August 2026"
+    },
+    "duration": {
+      "vi": "120 ngày",
+      "en": "120 days"
+    },
+    "overview": {
+      "vi": "Đảm nhận vai trò nhà thầu thi công chuyên sâu trong chuỗi hạ tầng năng lượng trọng điểm quốc gia, <strong>Dự án thi công xây dựng 02 Silo thuộc Nhà máy Nhiệt điện Long Phú 1</strong> (tại xã Đại Ngãi, TP. Cần Thơ) do Tập đoàn Công nghiệp – Năng lượng Quốc gia Việt Nam (Petrovietnam) làm chủ đầu tư là minh chứng rõ nét cho năng lực làm chủ công nghệ cốp pha trượt của <strong>VIKIcons</strong>. Với tổng giá trị hợp đồng đạt <strong>8,5 tỷ VNĐ</strong>, hạng mục đòi hỏi độ chính xác cao về phương đứng, kiểm soát tốc độ trượt bê tông liên tục, cốt thép mật độ dày và khả năng chịu tải trọng, mài mòn khắc nghiệt trong môi trường vận hành nhà máy nhiệt điện. Khởi công vào tháng <strong>08/2026</strong> với kế hoạch thi công <strong>120 ngày</strong>, đội ngũ kỹ sư VIKIcons tổ chức vận hành đồng bộ thiết bị nâng hạ, giám sát chất lượng bê tông từng ca nhằm bàn giao cụm silo an toàn, bền vững và đúng tiến độ.",
+      "en": "Serving as a specialized execution contractor within a national key energy infrastructure chain, the <strong>Construction of Two Silos for the Long Phu 1 Thermal Power Plant Project</strong> (in Dai Ngai Commune, Can Tho City)—invested by Vietnam National Industry - Energy Group (Petrovietnam)—demonstrates <strong>VIKIcons</strong>' mastery of slipform technology. With a total contract value of <strong>8.5 billion VND</strong>, the scope requires strict verticality tolerances, continuous concrete slip control, dense reinforcement detailing, and resistance to severe thermal-plant operating loads and abrasion. Commencing in <strong>August 2026</strong> under a <strong>120-day</strong> execution plan, VIKIcons' engineering team coordinates lifting equipment and shift-by-shift concrete quality checks to deliver both silos safely, durably, and on schedule."
+    },
+    "communityValue": {
+      "vi": "Hai silo thuộc Nhà máy Nhiệt điện Long Phú 1 góp phần hoàn thiện hạ tầng kỹ thuật cốt lõi phục vụ dây chuyền sản xuất điện năng quy mô lớn tại khu vực Tây Nam Bộ. Khi nhà máy đi vào vận hành đồng bộ, công trình sẽ hỗ trợ tăng cường nguồn cung điện cho Đồng bằng sông Cửu Long, tạo thêm việc làm kỹ thuật và dịch vụ phụ trợ, đồng thời thúc đẩy phát triển kinh tế – xã hội địa phương tại xã Đại Ngãi và TP. Cần Thơ theo hướng bền vững.",
+      "en": "The two silos at Long Phu 1 Thermal Power Plant help complete core technical infrastructure supporting large-scale power generation in Southwestern Vietnam. Once operational, the plant will strengthen electricity supply across the Mekong Delta, create technical and support jobs, and foster sustainable local economic development in Dai Ngai Commune and Can Tho City."
+    },
+    "customQuote": {
+      "vi": "Với công nghệ cốp pha trượt, mỗi milimet sai lệch trên cao độ đều là phép thử cho bản lĩnh kỹ thuật của nhà thầu. Tại VIKIcons, chúng tôi giữ vững nhịp thi công liên tục, kỷ luật an toàn nghiêm ngặt và sự chuẩn xác tuyệt đối để kiến tạo nên những kết cấu trụ – silo bền bỉ, góp phần bảo đảm an ninh năng lượng cho vùng đất Chín Rồng.",
+      "en": "With slipform technology, every millimeter of elevation tolerance tests a contractor's engineering discipline. At VIKIcons, we maintain continuous execution, strict safety governance, and absolute precision to build enduring silo structures that support energy security across the Mekong Delta."
+    },
+    "gallery": [
+      "/img/imgProjects/silo-long-phu-1/silo-long-phu-1-002.webp",
+      "/img/imgProjects/silo-long-phu-1/silo-long-phu-1-003.webp",
+      "/img/imgProjects/silo-long-phu-1/silo-long-phu-1-004.webp",
+      "/img/imgProjects/silo-long-phu-1/silo-long-phu-1-005.webp",
+      "/img/imgProjects/silo-long-phu-1/silo-long-phu-1-006.webp",
+      "/img/imgProjects/silo-long-phu-1/silo-long-phu-1-007.webp",
+      "/img/imgProjects/silo-long-phu-1/silo-long-phu-1-008.webp"
     ]
   }
 ]
