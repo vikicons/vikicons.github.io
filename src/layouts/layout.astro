@@ -43,10 +43,10 @@ const translationsData = {
 <body class="bg-white text-[#214080] antialiased overflow-x-hidden font-sans min-h-screen flex flex-col relative">
 
     <!-- TOP UTILITY BAR & MOBILE HEADER CONTAINER -->
-    <header class="sticky top-0 z-[90] bg-white border-b border-[#E6EAF2]">
+    <header class="sticky top-0 z-90 bg-white border-b border-[#E6EAF2]">
         
         <!-- THANH CÔNG CỤ TRÊN CÙNG: Dùng chung cho cả Mobile và Desktop -->
-        <div class="bg-[#214080] text-white text-[0.8125rem] py-2 border-b border-white/10 relative z-[100]">
+        <div class="bg-[#214080] text-white text-[0.8125rem] py-2 border-b border-white/10 relative z-100">
             <div class="container mx-auto px-2 flex justify-between items-center gap-2">
                 
                 <!-- BÊN TRÁI (Desktop thấy, mobile ẩn hoặc thu gọn nếu cần): Hotline & Email -->
@@ -81,7 +81,7 @@ const translationsData = {
                         </button>
                         
                         <!-- Menu chọn ngôn ngữ với hiệu ứng hover mượt mà -->
-                        <div id="langMenu" class="hidden absolute top-full right-0 sm:left-0 mt-1 w-36 bg-[#214080] border border-white/25 shadow-2xl z-[9999]">
+                        <div id="langMenu" class="hidden absolute top-full right-0 sm:left-0 mt-1 w-36 bg-[#214080] border border-white/25 shadow-2xl z-9999">
                             <button class="w-full text-left px-3 py-2 text-xs text-white font-bold hover:bg-[#5FD1C1] hover:text-[#214080] transition lang-option cursor-pointer border-none bg-transparent" data-lang="vi">
                                 🇻🇳 Việt Nam
                             </button>
@@ -118,7 +118,7 @@ const translationsData = {
             <nav class="hidden lg:flex items-center gap-6 list-none m-0 p-0 h-full">
                 <div class="relative h-full flex items-center">
                     <a href="/" data-path="/" class="nav-item bg-white text-[#214080] font-bold text-base py-2 px-3 transition flex items-center justify-center h-full group" title="Trang chủ">
-                        <img src="/icons/icons8-home-50.png" alt="Home Icon" class="w-5 h-5 object-contain [filter:brightness(0)_saturate(100%)_invert(21%)_sepia(47%)_saturate(2541%)_hue-rotate(203deg)_brightness(94%)_contrast(98%)] transition-transform duration-300 group-hover:scale-110" />
+                        <img src="/icons/icons8-home-50.png" alt="Home Icon" class="w-5 h-5 object-contain transition-transform duration-300 group-hover:scale-110" style="filter: brightness(0) saturate(100%) invert(21%) sepia(47%) saturate(2541%) hue-rotate(203deg) brightness(94%) contrast(98%);" />
                     </a>
                 </div>
                 <div class="relative group h-full flex items-center">
@@ -154,7 +154,7 @@ const translationsData = {
         </div>
 
         <!-- Mobile Drawer Navigation -->
-        <div id="mobileMenu" class="hidden lg:hidden absolute top-full left-0 right-0 bg-white border-b border-[#E6EAF2] p-6 shadow-xl flex-col gap-4 max-h-[80vh] overflow-y-auto z-[9999]">
+        <div id="mobileMenu" class="hidden lg:hidden absolute top-full left-0 right-0 bg-white border-b border-[#E6EAF2] p-6 shadow-xl flex-col gap-4 max-h-[80vh] overflow-y-auto z-9999">
             <a href="/" data-key="nav_home" class="block font-semibold py-2 text-base text-[#214080] uppercase border-b border-[#E6EAF2] no-underline">Trang chủ</a>
             <a href="/about" data-key="nav_about" class="block font-semibold py-2 text-base text-[#214080] uppercase border-b border-[#E6EAF2] no-underline">Về chúng tôi</a>
             <a href="/services" data-key="nav_services" class="block font-semibold py-2 text-base text-[#214080] uppercase border-b border-[#E6EAF2] no-underline">Lĩnh vực hoạt động</a>
@@ -168,7 +168,7 @@ const translationsData = {
     </header>
 
     <!-- MAIN CONTENT SLOT -->
-    <main class="flex-grow">
+    <main class="grow">
         <slot />
     </main>
 
@@ -179,7 +179,7 @@ const translationsData = {
                 
                 <!-- Cột 1: Thông tin pháp lý & Nhận diện -->
                 <div>
-                    <div class="mb-5 inline-block bg-white/[0.08] backdrop-blur-md rounded-2xl shadow-xl">
+                    <div class="mb-5 inline-block bg-white/8 backdrop-blur-md rounded-2xl shadow-xl">
                         <img src="/logoViki.webp" alt="VIKI Logo" class="h-25 w-auto object-contain">
                     </div>
 
@@ -308,18 +308,19 @@ const translationsData = {
     <button 
         id="backToTopBtn" 
         aria-label="Quay lại đầu trang"
-        class="fixed bottom-6 right-6 z-[1999] bg-white/80 backdrop-blur-sm hover:bg-[#ED2424] text-white w-12 h-12 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 opacity-0 invisible translate-y-4 hover:scale-110 border-2 border-[#214080] cursor-pointer group"
+        class="fixed bottom-6 right-6 z-1999 bg-white/80 backdrop-blur-sm hover:bg-[#ED2424] text-white w-12 h-12 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 opacity-0 invisible translate-y-4 hover:scale-110 border-2 border-[#214080] cursor-pointer group"
     >
         <img 
             src="/icons/icons8-up-arrow-48.png" 
             alt="Up Arrow" 
-            class="w-5 h-5 object-contain [filter:brightness(0)_saturate(100%)_invert(21%)_sepia(47%)_saturate(2541%)_hue-rotate(203deg)_brightness(94%)_contrast(98%)] transition-all duration-300 group-hover:-translate-y-1 group-hover:brightness-0 group-hover:invert-100" 
+            class="w-5 h-5 object-contain transition-all duration-300 group-hover:-translate-y-1 group-hover:brightness-0 group-hover:invert" 
+            style="filter: brightness(0) saturate(100%) invert(21%) sepia(47%) saturate(2541%) hue-rotate(203deg) brightness(94%) contrast(98%);"
         />
     </button>
 
     <!-- GENERAL MODAL CONTAINER -->
-    <div class="fixed inset-0 bg-[#214080]/85 backdrop-blur-[2px] z-[2000] flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 p-4" id="globalModal">
-        <div class="bg-white w-full max-w-[750px] max-h-[90vh] overflow-y-auto relative p-6 sm:p-10 border border-[#E6EAF2]">
+    <div class="fixed inset-0 bg-[#214080]/85 backdrop-blur-[2px] z-2000 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 p-4" id="globalModal">
+        <div class="bg-white w-full max-w-187.5 max-h-[90vh] overflow-y-auto relative p-6 sm:p-10 border border-[#E6EAF2]">
             <button class="absolute top-5 right-5 bg-[#F4F6FA] border border-[#E6EAF2] text-[#214080] w-9 h-9 text-lg font-bold cursor-pointer flex items-center justify-center hover:bg-[#264ABC] hover:text-white transition" id="modalCloseBtn">✕</button>
             <div id="modalBody"></div>
         </div>
