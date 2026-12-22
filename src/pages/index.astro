@@ -23,7 +23,11 @@ const subNewsList = newsData.slice(1, 5);
 const mobileNewsList = newsData.slice(0, 3);
 ---
 
-<Layout title="VIKI - Công Ty Cổ Phần Xây Dựng  | Xây Giá Trị - Dựng Niềm Tin">
+<Layout
+    title="VIKI - Công Ty Cổ Phần Xây Dựng  | Xây Giá Trị - Dựng Niềm Tin"
+    description="Tổng thầu thiết kế và thi công nhà máy công nghiệp, KCN, trang trại chăn nuôi công nghệ cao và cốp pha trượt."
+    preloadImage="/img/slide001.webp"
+>
 
     <!-- HERO SLIDER SECTION (Chuẩn thiết kế VIKI Mega Banner) -->
     <section class="relative bg-[#16315E] text-white overflow-hidden" id="hero">
@@ -36,7 +40,8 @@ const mobileNewsList = newsData.slice(0, 3);
                     alt="NHÀ MÁY CÔNG NGHỆ CAO"
                     class="absolute inset-0 w-full h-full object-cover brightness-[0.5] contrast-110"
                     fetchpriority="high"
-                    />
+                    decoding="sync"
+                />
                 
                 <div class="container mx-auto px-4 sm:px-12 md:px-20 relative z-10 py-16 flex flex-col md:flex-row justify-between items-end h-full">
                     <div class="mb-10 md:mb-0">
@@ -67,7 +72,13 @@ const mobileNewsList = newsData.slice(0, 3);
 
             <!-- Slide 2 -->
             <div class="hero-slide absolute inset-0 opacity-0 pointer-events-none transition-opacity duration-700 flex items-center" id="slide-1">
-                <img src="/img/slide002.webp" alt="Dự án Hạ tầng" class="absolute inset-0 w-full h-full object-cover brightness-[0.5] contrast-110">
+                <img
+                    src="/img/slide002.webp"
+                    alt="Dự án Hạ tầng"
+                    class="absolute inset-0 w-full h-full object-cover brightness-[0.5] contrast-110"
+                    loading="lazy"
+                    decoding="async"
+                />
                 
                 <div class="container mx-auto px-4 sm:px-12 md:px-20 relative z-10 py-16 flex flex-col md:flex-row justify-between items-end h-full">
                     <div class="mb-10 md:mb-0">
@@ -97,7 +108,13 @@ const mobileNewsList = newsData.slice(0, 3);
 
             <!-- Slide 3 -->
             <div class="hero-slide absolute inset-0 opacity-0 pointer-events-none transition-opacity duration-700 flex items-center" id="slide-2">
-                <img src="/img/slide003.webp" alt="Cao ốc thương mại" class="absolute inset-0 w-full h-full object-cover brightness-[0.5] contrast-110">
+                <img
+                    src="/img/slide003.webp"
+                    alt="Cao ốc thương mại"
+                    class="absolute inset-0 w-full h-full object-cover brightness-[0.5] contrast-110"
+                    loading="lazy"
+                    decoding="async"
+                />
                 
                 <div class="container mx-auto px-4 sm:px-12 md:px-20 relative z-10 py-16 flex flex-col md:flex-row justify-between items-end h-full">
                     <div class="mb-10 md:mb-0">
@@ -181,19 +198,19 @@ const mobileNewsList = newsData.slice(0, 3);
                             
                             <!-- Logo cố định kích thước, không đổi -->
                             <div class="bg-white/30 rounded-xl shadow-md flex items-center justify-center flex-1 border border-white/10 min-h-27.5">
-                                <img src="/logoViki.webp" alt="VIKI Logo" class="w-auto max-h-27.5 object-contain" fetchpriority="high">
+                                <img src="/logoViki.webp" alt="VIKI Logo" class="w-auto max-h-27.5 object-contain">
                             </div>
 
                             <!-- Ảnh 1: Khóa cứng khung bằng relative kết hợp absolute inset-0 -->
                             <div class="relative rounded-xl overflow-hidden shadow-lg w-full h-full min-h-40 lg:min-h-0">
-                                <img id="collage-img-1" src="/img/veChungToi001.webp" alt="Thi công VIKI" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out" fetchpriority="high">
+                                <img id="collage-img-1" src="/img/veChungToi001.webp" alt="Thi công VIKI" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out">
                             </div>
 
                         </div>
 
                         <!-- Cột phải (7 phần): Ảnh lớn cố định khung tuyệt đối -->
                         <div class="col-span-7 relative rounded-xl overflow-hidden shadow-lg h-full min-h-82.5 lg:min-h-0">
-                            <img id="collage-img-2" src="/img/veChungToi002.webp" alt="Kỹ sư VIKI" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out" fetchpriority="high">
+                            <img id="collage-img-2" src="/img/veChungToi002.webp" alt="Kỹ sư VIKI" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out">
                         </div>
 
                     </div>
@@ -269,7 +286,7 @@ const mobileNewsList = newsData.slice(0, 3);
             <!-- Tiêu đề tổng phần -->
             <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-14 pb-4 border-b-2 border-[#16315E] gap-4">
                 <div class="flex items-center gap-3">
-                    <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain" fetchpriority="high">
+                    <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
                     <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide" data-key="wwd_title">
                         CHÚNG TÔI LÀM GÌ?
                     </h2>
@@ -393,7 +410,7 @@ const mobileNewsList = newsData.slice(0, 3);
             <!-- Tiêu đề tổng phần -->
             <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-6 pb-4 border-b-2 border-[#16315E] gap-4">
                 <div class="flex items-center gap-3">
-                    <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain" fetchpriority="high">
+                    <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
                     <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide" data-key="wwb_title">
                         CHÚNG TÔI XÂY GÌ?
                     </h2>
@@ -424,7 +441,7 @@ const mobileNewsList = newsData.slice(0, 3);
                                 
                                 <!-- Ảnh hiển thị riêng cho Mobile nằm ngay trong mục -->
                                 <div class="lg:hidden viki-clip-box relative overflow-hidden shadow-lg mt-4 h-65 bg-[#16315E]">
-                                    <img src="/img/chungToiXayGiHome001.webp" alt="VIKI Projects" class="w-full h-full object-cover" fetchpriority="high">
+                                    <img src="/img/chungToiXayGiHome001.webp" alt="VIKI Projects" class="w-full h-full object-cover" loading="lazy" decoding="async">
                                     <div class="absolute inset-0 bg-linear-to-t from-[#16315E]/80 via-transparent to-transparent flex items-end p-4 pointer-events-none">
                                         <span class="text-white text-xs font-semibold tracking-wider uppercase bg-[#264ABC] px-2.5 py-1 rounded">VIKI Construction Standards</span>
                                     </div>
@@ -445,7 +462,7 @@ const mobileNewsList = newsData.slice(0, 3);
                                 <p class="text-[16px] text-[#5A6E85] leading-relaxed mb-4" data-key="wwb_item2_desc">Triển khai xây dựng các cụm trang trại chăn nuôi tập trung quy mô lớn và nhà máy giết mổ hiện đại, góp phần thúc đẩy công nghiệp hóa nông nghiệp và phát triển kinh tế vùng.</p>
                                 
                                 <div class="lg:hidden viki-clip-box relative overflow-hidden shadow-lg mt-4 h-65 bg-[#16315E]">
-                                    <img src="/img/chungToiXayGiHome002.webp" alt="VIKI Projects" class="w-full h-full object-cover" fetchpriority="high">
+                                    <img src="/img/chungToiXayGiHome002.webp" alt="VIKI Projects" class="w-full h-full object-cover" loading="lazy" decoding="async">
                                     <div class="absolute inset-0 bg-linear-to-t from-[#16315E]/80 via-transparent to-transparent flex items-end p-4 pointer-events-none">
                                         <span class="text-white text-xs font-semibold tracking-wider uppercase bg-[#264ABC] px-2.5 py-1 rounded">VIKI Construction Standards</span>
                                     </div>
@@ -466,7 +483,7 @@ const mobileNewsList = newsData.slice(0, 3);
                                 <p class="text-[16px] text-[#5A6E85] leading-relaxed mb-4" data-key="wwb_item3_desc">Cung cấp giải pháp chế tạo và lắp dựng kết cấu thép tiền chế chất lượng cao, tối ưu thời gian thi công và đảm bảo khả năng chịu lực tối đa cho các công trình công nghiệp.</p>
                                 
                                 <div class="lg:hidden viki-clip-box relative overflow-hidden shadow-lg mt-4 h-65 bg-[#16315E]">
-                                    <img src="/img/chungToiXayGiHome003.webp" alt="VIKI Projects" class="w-full h-full object-cover" fetchpriority="high">
+                                    <img src="/img/chungToiXayGiHome003.webp" alt="VIKI Projects" class="w-full h-full object-cover" loading="lazy" decoding="async">
                                     <div class="absolute inset-0 bg-linear-to-t from-[#16315E]/80 via-transparent to-transparent flex items-end p-4 pointer-events-none">
                                         <span class="text-white text-xs font-semibold tracking-wider uppercase bg-[#264ABC] px-2.5 py-1 rounded">VIKI Construction Standards</span>
                                     </div>
@@ -487,7 +504,7 @@ const mobileNewsList = newsData.slice(0, 3);
                                 <p class="text-[16px] text-[#5A6E85] leading-relaxed mb-4" data-key="wwb_item4_desc">Xây dựng khối nhà điều hành, tòa văn phòng trong khuôn viên nhà máy và các công trình phụ trợ chuyên biệt (như nhà xe nhiều tầng, hệ thống kho chứa phụ trợ).</p>
                                 
                                 <div class="lg:hidden viki-clip-box relative overflow-hidden shadow-lg mt-4 h-65 bg-[#16315E]">
-                                    <img src="/img/chungToiXayGiHome004.webp" alt="VIKI Projects" class="w-full h-full object-cover" fetchpriority="high">
+                                    <img src="/img/chungToiXayGiHome004.webp" alt="VIKI Projects" class="w-full h-full object-cover" loading="lazy" decoding="async">
                                     <div class="absolute inset-0 bg-linear-to-t from-[#16315E]/80 via-transparent to-transparent flex items-end p-4 pointer-events-none">
                                         <span class="text-white text-xs font-semibold tracking-wider uppercase bg-[#264ABC] px-2.5 py-1 rounded">VIKI Construction Standards</span>
                                     </div>
@@ -508,7 +525,7 @@ const mobileNewsList = newsData.slice(0, 3);
                                 <p class="text-[16px] text-[#5A6E85] leading-relaxed mb-4" data-key="wwb_item5_desc">Thực hiện các gói thầu thi công mở rộng nhà máy, bổ sung hạng mục vật tư, kho chứa (như kho nguyên liệu Soft Stock) giúp tối ưu hóa dây chuyền vận hành sẵn có của chủ đầu tư.</p>
                                 
                                 <div class="lg:hidden viki-clip-box relative overflow-hidden shadow-lg mt-4 h-65 bg-[#16315E]">
-                                    <img src="/img/chungToiXayGiHome005.webp" alt="VIKI Projects" class="w-full h-full object-cover" fetchpriority="high">
+                                    <img src="/img/chungToiXayGiHome005.webp" alt="VIKI Projects" class="w-full h-full object-cover" loading="lazy" decoding="async">
                                     <div class="absolute inset-0 bg-linear-to-t from-[#16315E]/80 via-transparent to-transparent flex items-end p-4 pointer-events-none">
                                         <span class="text-white text-xs font-semibold tracking-wider uppercase bg-[#264ABC] px-2.5 py-1 rounded">VIKI Construction Standards</span>
                                     </div>
@@ -529,7 +546,7 @@ const mobileNewsList = newsData.slice(0, 3);
                                 <p class="text-[16px] text-[#5A6E85] leading-relaxed mb-4" data-key="wwb_item6_desc">Triển khai các công tác san lấp mặt bằng, ép cọc, xử lý nền móng và thi công hệ thống hạ tầng kỹ thuật ngầm đạt chuẩn chất lượng từ giai đoạn đầu của dự án.</p>
                                 
                                 <div class="lg:hidden viki-clip-box relative overflow-hidden shadow-lg mt-4 h-65 bg-[#16315E]">
-                                    <img src="/img/chungToiXayGiHome006.webp" alt="VIKI Projects" class="w-full h-full object-cover" fetchpriority="high">
+                                    <img src="/img/chungToiXayGiHome006.webp" alt="VIKI Projects" class="w-full h-full object-cover" loading="lazy" decoding="async">
                                     <div class="absolute inset-0 bg-linear-to-t from-[#16315E]/80 via-transparent to-transparent flex items-end p-4 pointer-events-none">
                                         <span class="text-white text-xs font-semibold tracking-wider uppercase bg-[#264ABC] px-2.5 py-1 rounded">VIKI Construction Standards</span>
                                     </div>
@@ -544,7 +561,7 @@ const mobileNewsList = newsData.slice(0, 3);
                 <div class="hidden lg:block lg:col-span-7 sticky top-28 self-stretch">
                     <div class="viki-clip-box relative overflow-hidden shadow-2xl h-full min-h-145 border border-[#E6EAF2] bg-[#16315E] flex flex-col">
                         <!-- Sửa src thành đường dẫn ảnh mặc định của Mục 1 -->
-                        <img id="service-dynamic-image" src="/img/chungToiXayGiHome001.webp" alt="VIKI Projects" class="w-full h-full absolute inset-0 object-cover transition-opacity duration-500 ease-in-out" fetchpriority="high">
+                        <img id="service-dynamic-image" src="/img/chungToiXayGiHome001.webp" alt="VIKI Projects" class="w-full h-full absolute inset-0 object-cover transition-opacity duration-500 ease-in-out" decoding="async">
                     </div>
                 </div>
 
@@ -558,7 +575,7 @@ const mobileNewsList = newsData.slice(0, 3);
             <!-- Tiêu đề tổng phần -->
             <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-14 pb-4 border-b border-[#E6EAF2] gap-4">
                 <div class="flex items-center gap-3">
-                    <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain" fetchpriority="high">
+                    <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
                     <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide" data-key="feat_proj_title">
                         DỰ ÁN TIÊU BIỂU
                     </h2>
@@ -704,7 +721,7 @@ const mobileNewsList = newsData.slice(0, 3);
 
                     <!-- Ảnh cột trái (Hiển thị linh hoạt theo màn hình) -->
                     <div class="rounded-xl overflow-hidden shadow-lg h-65 sm:h-80 lg:h-95">
-                        <img src="/img/doiNguVikiHome001.webp" alt="VIKI Team 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="/img/doiNguVikiHome001.webp" alt="VIKI Team 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -712,15 +729,15 @@ const mobileNewsList = newsData.slice(0, 3);
                 <div class="lg:col-span-7 grid grid-cols-2 lg:grid-cols-3 gap-4 items-center">
                     <!-- Ảnh 2 -->
                     <div class="rounded-xl overflow-hidden shadow-lg h-65 sm:h-80 lg:h-120">
-                        <img src="/img/doiNguVikiHome002.webp" alt="VIKI Team 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="/img/doiNguVikiHome002.webp" alt="VIKI Team 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async">
                     </div>
                     <!-- Ảnh 3 (Hiệu ứng so le chỉ áp dụng trên màn hình lớn lg) -->
                     <div class="rounded-xl overflow-hidden shadow-lg h-65 sm:h-80 lg:h-120 lg:-translate-y-6">
-                        <img src="/img/doiNguVikiHome003.webp" alt="VIKI Team 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="/img/doiNguVikiHome003.webp" alt="VIKI Team 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async">
                     </div>
                     <!-- Ảnh 4 (Ẩn bớt 1 ảnh trên mobile để bố cục gọn, hiện đủ 3 cột trên desktop) -->
                     <div class="col-span-2 lg:col-span-1 rounded-xl overflow-hidden shadow-lg h-65 sm:h-80 lg:h-120">
-                        <img src="/img/doiNguVikiHome004.webp" alt="VIKI Team 4" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="/img/doiNguVikiHome004.webp" alt="VIKI Team 4" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -787,7 +804,7 @@ const mobileNewsList = newsData.slice(0, 3);
 
                     <!-- CARD 1 -->
                     <div class="esg-card shrink-0 relative rounded-none overflow-hidden group cursor-pointer" onclick="window.location.href='/phat-trien-ben-vung/giam-phat-thai'">
-                        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80" alt="Giảm phát thải" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80" alt="Giảm phát thải" class="w-full h-full object-cover" loading="lazy" decoding="async">
                         <div class="esg-card-overlay absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-transparent flex flex-col justify-end p-6 text-white">
                             <div class="flex items-end justify-between mb-2">
                                 <h3 class="text-xl font-bold uppercase m-0 leading-snug" data-key="esg_card1_title">Giảm phát thải</h3>
@@ -809,7 +826,7 @@ const mobileNewsList = newsData.slice(0, 3);
 
                     <!-- CARD 2 -->
                     <div class="esg-card shrink-0 relative rounded-none overflow-hidden group cursor-pointer" onclick="window.location.href='/phat-trien-ben-vung/kinh-te-tuan-hoan'">
-                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Kinh tế tuần hoàn" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Kinh tế tuần hoàn" class="w-full h-full object-cover" loading="lazy" decoding="async">
                         <div class="esg-card-overlay absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-transparent flex flex-col justify-end p-6 text-white">
                             <div class="flex items-end justify-between mb-2">
                                 <h3 class="text-xl font-bold uppercase m-0 leading-snug" data-key="esg_card2_title">Kinh tế tuần hoàn</h3>
@@ -831,7 +848,7 @@ const mobileNewsList = newsData.slice(0, 3);
 
                     <!-- CARD 3 -->
                     <div class="esg-card shrink-0 relative rounded-none overflow-hidden group cursor-pointer" onclick="window.location.href='/phat-trien-ben-vung/gan-ket-cong-dong'">
-                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80" alt="Gắn kết cộng đồng" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80" alt="Gắn kết cộng đồng" class="w-full h-full object-cover" loading="lazy" decoding="async">
                         <div class="esg-card-overlay absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-transparent flex flex-col justify-end p-6 text-white">
                             <div class="flex items-end justify-between mb-2">
                                 <h3 class="text-xl font-bold uppercase m-0 leading-snug" data-key="esg_card3_title">Gắn kết cộng đồng</h3>
@@ -853,7 +870,7 @@ const mobileNewsList = newsData.slice(0, 3);
 
                     <!-- CARD 4 -->
                     <div class="esg-card shrink-0 relative rounded-none overflow-hidden group cursor-pointer" onclick="window.location.href='/phat-trien-ben-vung/hop-tac-cung-phat-trien'">
-                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="Hợp tác cùng phát triển" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="Hợp tác cùng phát triển" class="w-full h-full object-cover" loading="lazy" decoding="async">
                         <div class="esg-card-overlay absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-transparent flex flex-col justify-end p-6 text-white">
                             <div class="flex items-end justify-between mb-2">
                                 <h3 class="text-xl font-bold uppercase m-0 leading-snug" data-key="esg_card4_title">Hợp tác cùng phát triển</h3>
@@ -875,7 +892,7 @@ const mobileNewsList = newsData.slice(0, 3);
 
                     <!-- CARD 5 -->
                     <div class="esg-card shrink-0 relative rounded-none overflow-hidden group cursor-pointer" onclick="window.location.href='/phat-trien-ben-vung/phat-trien-con-nguoi'">
-                        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80" alt="Phát triển con người" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80" alt="Phát triển con người" class="w-full h-full object-cover" loading="lazy" decoding="async">
                         <div class="esg-card-overlay absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-transparent flex flex-col justify-end p-6 text-white">
                             <div class="flex items-end justify-between mb-2">
                                 <h3 class="text-xl font-bold uppercase m-0 leading-snug" data-key="esg_card5_title">Phát triển con người</h3>
@@ -897,7 +914,7 @@ const mobileNewsList = newsData.slice(0, 3);
 
                     <!-- CARD 6 -->
                     <div class="esg-card shrink-0 relative rounded-none overflow-hidden group cursor-pointer" onclick="window.location.href='/phat-trien-ben-vung/nang-luong-sach'">
-                        <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=800&q=80" alt="Năng lượng sạch" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=800&q=80" alt="Năng lượng sạch" class="w-full h-full object-cover" loading="lazy" decoding="async">
                         <div class="esg-card-overlay absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-transparent flex flex-col justify-end p-6 text-white">
                             <div class="flex items-end justify-between mb-2">
                                 <h3 class="text-xl font-bold uppercase m-0 leading-snug" data-key="esg_card6_title">Năng lượng sạch</h3>
@@ -924,7 +941,7 @@ const mobileNewsList = newsData.slice(0, 3);
     </section>
 
     <!-- SECTION: THÔNG TIN THỊ TRƯỜNG (2 CỘT: VẬT LIỆU XÂY DỰNG & GIÁ XĂNG DẦU) -->
-    <section class="py-20 md:py-20 bg-white border-b border-[#E6EAF2]" id="sustainability">
+    <section class="py-20 md:py-20 bg-white border-b border-[#E6EAF2]" id="market-prices">
         <div class="container mx-auto px-4 max-w-7xl">
             
             <!-- SECTION TITLE -->

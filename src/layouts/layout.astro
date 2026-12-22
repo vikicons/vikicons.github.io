@@ -1,42 +1,49 @@
 ---
 import '../styles/global.css';
 
-// Import trực tiếp từ điển JSON từ thư mục src/data/lang/ vào đây
 import viLang from '../data/lang/vi.json';
 import enLang from '../data/lang/en.json';
 
 interface Props {
     title?: string;
+    description?: string;
+    preloadImage?: string;
 }
-const { title = "VIKI - Công Ty Cổ Phần Xây Dựng  | Xây Giá Trị - Dựng Niềm Tin" } = Astro.props;
+const {
+    title = "VIKI - Công Ty Cổ Phần Xây Dựng  | Xây Giá Trị - Dựng Niềm Tin",
+    description = "Công ty Cổ phần Xây dựng VIKI chuyên thiết kế, thi công nhà máy, KCN, trang trại chăn nuôi công nghệ cao và công nghệ cốp pha trượt.",
+    preloadImage,
+} = Astro.props;
 
-// Gom chung vào một object từ điển trên server
 const translationsData = {
     vi: viLang,
     en: enLang
 };
 ---
- 
 <!DOCTYPE html>
 <html lang="vi" class="scroll-smooth">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    {preloadImage && (
+        <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />
+    )}
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
-      onload="this.onload=null;this.rel='stylesheet'"
+        rel="preload"
+        as="style"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+        onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript>
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
-      />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+        />
     </noscript>
 </head>
 <!-- ĐÃ FIX: Thêm min-h-screen flex flex-col để quản lý chiều cao toàn trang -->
