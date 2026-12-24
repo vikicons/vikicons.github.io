@@ -14,7 +14,7 @@ import Layout from '../layouts/layout.astro';
                 <!-- Phần tiêu đề và mô tả bên trái -->
                 <div class="max-w-4xl w-full">
                     <div class="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-[#5FD1C1] mb-3" data-key="about_hero_tag">BUILDING FUTURES</div>
-                    <h1 class="text-3xl sm:text-5xl lg:text-[59px] font-extrabold uppercase tracking-tight leading-[1.15] mb-6 break-words">
+                    <h1 class="text-3xl sm:text-5xl lg:text-[59px] font-extrabold uppercase tracking-tight leading-[1.15] mb-6 wrap-break-word">
                         <span class="block mb-2" data-key="about_hero_t1">Chúng tôi là VIKI</span>
                         <span class="text-[#38B6FF] block" data-key="about_hero_t2">Xây Giá Trị – Dựng Niềm Tin</span>
                     </h1>
@@ -35,7 +35,7 @@ import Layout from '../layouts/layout.astro';
             <!-- Section Header -->
             <div class="flex items-center gap-3 mb-12 pb-4 border-b-2 border-[#16315E]">
                 <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
-                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide break-words" data-key="org_chart_title">
+                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide wrap-break-word" data-key="org_chart_title">
                     SƠ ĐỒ NHÂN SỰ &amp; TỔ CHỨC
                 </h2>
             </div>
@@ -46,13 +46,13 @@ import Layout from '../layouts/layout.astro';
 
             <!-- ================= KHU VỰC HIỂN THỊ TRÊN DESKTOP RỘNG (Màn hình từ 1280px trở lên) ================= -->
             <div class="hidden xl:block overflow-x-auto pb-8 pt-2 px-2 scrollbar-thin w-full max-w-full">
-                <div class="min-w-[1100px] flex flex-col items-center">
+                <div class="min-w-275 flex flex-col items-center">
 
                     <!-- TẦNG 1: HỘI ĐỒNG CỔ ĐÔNG -->
                     <div class="flex flex-col items-center">
-                        <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-xl w-[253px] text-center relative group transition-all duration-300 flex flex-col">
-                            <div class="w-[253px] h-[285px] bg-slate-100 overflow-hidden">
-                                <img src="/img/anhSoDoNhanSu001.webp" alt="Hội đồng cổ đông" class="w-full h-full object-cover" onerror="this.src='/img/anhErrorSoDoNhanSuHDCD.webp'">
+                        <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-xl w-63.25 text-center relative group transition-all duration-300 flex flex-col">
+                            <div class="w-63.25 h-71.25 bg-slate-100 overflow-hidden">
+                                <img src="/img/anhSoDoNhanSu001.webp" alt="Hội đồng cổ đông" class="w-full h-full object-cover" data-fallback="/img/anhErrorSoDoNhanSuHDCD.webp">
                             </div>
                             <div class="bg-[#214080] text-white h-16 px-2 flex flex-col justify-center">
                                 <div class="text-sm font-extrabold uppercase mt-1" data-key="org_hdcd">HỘI ĐỒNG CỔ ĐÔNG</div>
@@ -69,9 +69,9 @@ import Layout from '../layouts/layout.astro';
 
                     <!-- TẦNG 2: CHỦ TỊCH HĐQT -->
                     <div class="flex flex-col items-center">
-                        <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-xl w-[253px] text-center relative group transition-all duration-300 flex flex-col">
-                            <div class="w-[253px] h-[285px] bg-slate-100 overflow-hidden">
-                                <img src="/img/anhSoDoNhanSu002.webp" alt="Chủ tịch HĐQT Lê Mạnh Toàn" class="w-full h-full object-cover" onerror="this.src='/img/anhErrorSoDoNhanSuMen.webp'">
+                        <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-xl w-63.25 text-center relative group transition-all duration-300 flex flex-col">
+                            <div class="w-63.25 h-71.25 bg-slate-100 overflow-hidden">
+                                <img src="/img/anhSoDoNhanSu002.webp" alt="Chủ tịch HĐQT Lê Mạnh Toàn" class="w-full h-full object-cover" data-fallback="/img/anhErrorSoDoNhanSuMen.webp">
                             </div>
                             <div class="bg-[#214080] text-white h-16 px-2 flex flex-col justify-center">
                                 <div class="text-xs font-bold uppercase tracking-wider" data-key="org_chairman">CHỦ TỊCH HỘI ĐỒNG QUẢN TRỊ</div>
@@ -88,10 +88,10 @@ import Layout from '../layouts/layout.astro';
                     </div>
 
                     <!-- TẦNG 3: GIÁM ĐỐC -->
-                    <div class="flex flex-col items-center w-full max-w-[1100px]">
-                        <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-xl w-[253px] text-center relative group transition-all duration-300 flex flex-col mx-auto">
-                            <div class="w-[253px] h-[285px] bg-slate-100 overflow-hidden">
-                                <img src="/img/anhSoDoNhanSu003.webp" alt="Giám đốc Trần Văn Quân" class="w-full h-full object-cover" onerror="this.src='/img/anhErrorSoDoNhanSuMen.webp'">
+                    <div class="flex flex-col items-center w-full max-w-275">
+                        <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-xl w-63.25 text-center relative group transition-all duration-300 flex flex-col mx-auto">
+                            <div class="w-63.25 h-71.25 bg-slate-100 overflow-hidden">
+                                <img src="/img/anhSoDoNhanSu003.webp" alt="Giám đốc Trần Văn Quân" class="w-full h-full object-cover" data-fallback="/img/anhErrorSoDoNhanSuMen.webp">
                             </div>
                             <div class="bg-[#214080] text-white h-16 px-2 flex flex-col justify-center">
                                 <div class="text-xs font-bold uppercase tracking-wider" data-key="org_director">GIÁM ĐỐC</div>
@@ -114,12 +114,12 @@ import Layout from '../layouts/layout.astro';
                     </div>
 
                     <!-- TẦNG 4: 5 THẺ PHÒNG BAN & BAN ĐIỀU HÀNH DỰ ÁN -->
-                    <div class="grid grid-cols-5 gap-5 w-full max-w-[1100px] items-stretch">
+                    <div class="grid grid-cols-5 gap-5 w-full max-w-275 items-stretch">
 
                         <!-- Thẻ 1 -->
                         <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-md flex flex-col text-center h-full">
-                            <div class="w-full h-[253px] bg-slate-100 overflow-hidden shrink-0">
-                                <img src="/img/anhSoDoNhanSu004.webp" alt="Các ban điều hành dự án" class="w-full h-full object-cover" onerror="this.src='/img/anhErrorSoDoNhanSuMen.webp'">
+                            <div class="w-full h-63.25 bg-slate-100 overflow-hidden shrink-0">
+                                <img src="/img/anhSoDoNhanSu004.webp" alt="Các ban điều hành dự án" class="w-full h-full object-cover" data-fallback="/img/anhErrorSoDoNhanSuMen.webp">
                             </div>
                             <div class="bg-[#214080] text-white h-28 px-2 flex flex-col justify-center shrink-0">
                                 <div class="text-xs font-bold uppercase tracking-normal whitespace-nowrap leading-snug" data-key="org_d1">CÁC BAN ĐIỀU HÀNH DỰ ÁN</div>
@@ -128,8 +128,8 @@ import Layout from '../layouts/layout.astro';
 
                         <!-- Thẻ 2 -->
                         <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-md flex flex-col text-center h-full">
-                            <div class="w-full h-[253px] bg-slate-100 overflow-hidden shrink-0">
-                                <img src="/img/anhSoDoNhanSu005.webp" alt="Phòng Quản lý Dự án" class="w-full h-full object-cover" onerror="this.src='/img/anhErrorSoDoNhanSuMen.webp'">
+                            <div class="w-full h-63.25 bg-slate-100 overflow-hidden shrink-0">
+                                <img src="/img/anhSoDoNhanSu005.webp" alt="Phòng Quản lý Dự án" class="w-full h-full object-cover" data-fallback="/img/anhErrorSoDoNhanSuMen.webp">
                             </div>
                             <div class="bg-[#214080] text-white h-28 px-2 flex flex-col justify-center shrink-0">
                                 <div class="text-xs font-bold uppercase tracking-normal whitespace-nowrap leading-snug" data-key="org_d2">PHÒNG QUẢN LÝ DỰ ÁN</div>
@@ -139,8 +139,8 @@ import Layout from '../layouts/layout.astro';
 
                         <!-- Thẻ 3 -->
                         <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-md flex flex-col text-center h-full">
-                            <div class="w-full h-[253px] bg-slate-100 overflow-hidden shrink-0">
-                                <img src="/img/anhSoDoNhanSu006.webp" alt="Phòng Tổ chức - Hành chính" class="w-full h-full object-cover" onerror="this.src='/img/anhErrorSoDoNhanSuWomen.webp'">
+                            <div class="w-full h-63.25 bg-slate-100 overflow-hidden shrink-0">
+                                <img src="/img/anhSoDoNhanSu006.webp" alt="Phòng Tổ chức - Hành chính" class="w-full h-full object-cover" data-fallback="/img/anhErrorSoDoNhanSuWomen.webp'">
                             </div>
                             <div class="bg-[#214080] text-white h-28 px-2 flex flex-col justify-center shrink-0">
                                 <div class="text-xs font-bold uppercase tracking-normal whitespace-nowrap leading-snug" data-key="org_d3">PHÒNG TỔ CHỨC - HÀNH CHÍNH</div>
@@ -150,8 +150,8 @@ import Layout from '../layouts/layout.astro';
 
                         <!-- Thẻ 4 -->
                         <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-md flex flex-col text-center h-full">
-                            <div class="w-full h-[253px] bg-slate-100 overflow-hidden shrink-0">
-                                <img src="/img/anhSoDoNhanSu007.webp" alt="Phòng Tài chính - Kế toán" class="w-full h-full object-cover" onerror="this.src='/img/anhErrorSoDoNhanSuWomen.webp'">
+                            <div class="w-full h-63.25 bg-slate-100 overflow-hidden shrink-0">
+                                <img src="/img/anhSoDoNhanSu007.webp" alt="Phòng Tài chính - Kế toán" class="w-full h-full object-cover" data-fallback="/img/anhErrorSoDoNhanSuWomen.webp">
                             </div>
                             <div class="bg-[#214080] text-white h-28 px-2 flex flex-col justify-center shrink-0">
                                 <div class="text-xs font-bold uppercase tracking-normal whitespace-nowrap leading-snug" data-key="org_d4">PHÒNG TÀI CHÍNH - KẾ TOÁN</div>
@@ -161,8 +161,8 @@ import Layout from '../layouts/layout.astro';
 
                         <!-- Thẻ 5 -->
                         <div class="bg-white border-2 border-[#214080] rounded-lg overflow-hidden shadow-md flex flex-col text-center h-full">
-                            <div class="w-full h-[253px] bg-slate-100 overflow-hidden shrink-0">
-                                <img src="/img/anhSoDoNhanSu008.webp" alt="Phòng Vật tư - Thiết bị" class="w-full h-full object-cover" onerror="this.src='/img/anhErrorSoDoNhanSuWomen.webp'">
+                            <div class="w-full h-63.25 bg-slate-100 overflow-hidden shrink-0">
+                                <img src="/img/anhSoDoNhanSu008.webp" alt="Phòng Vật tư - Thiết bị" class="w-full h-full object-cover" data-fallback="/img/anhErrorSoDoNhanSuWomen.webp">
                             </div>
                             <div class="bg-[#214080] text-white h-28 px-2 flex flex-col justify-center shrink-0">
                                 <div class="text-xs font-bold uppercase tracking-normal whitespace-nowrap leading-snug" data-key="org_d5">PHÒNG VẬT TƯ - THIẾT BỊ</div>
@@ -176,12 +176,12 @@ import Layout from '../layouts/layout.astro';
             </div>
             
             <!-- ================= KHU VỰC HIỂN THỊ TRÊN MOBILE & TẤT CẢ CÁC DÒNG IPAD (Dưới 1280px) ================= -->
-            <div class="block xl:hidden flex flex-col items-center w-full max-w-full overflow-hidden">
+            <div class="flex xl:hidden flex-col items-center w-full max-w-full overflow-hidden">
                 
                 <!-- 1. Hội đồng cổ đông -->
-                <div class="bg-white border-2 border-[#214080] rounded-xl overflow-hidden shadow-lg text-center w-full max-w-[253px]">
-                    <div class="w-full h-[285px] bg-slate-100 overflow-hidden">
-                        <img src="/img/anhSoDoNhanSu001.webp" alt="Hội đồng cổ đông" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=400&q=80'">
+                <div class="bg-white border-2 border-[#214080] rounded-xl overflow-hidden shadow-lg text-center w-full max-w-63.25">
+                    <div class="w-full h-71.25 bg-slate-100 overflow-hidden">
+                        <img src="/img/anhSoDoNhanSu001.webp" alt="Hội đồng cổ đông" class="w-full h-full object-cover" data-fallback="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=400&q=80">
                     </div>
                     <div class="bg-[#214080] text-white py-3 px-2">
                         <div class="text-[10px] font-bold uppercase tracking-wider" data-key="org_hdcd_sub">CƠ QUAN QUYẾT ĐỊNH CAO NHẤT</div>
@@ -190,16 +190,16 @@ import Layout from '../layouts/layout.astro';
                 </div>
 
                 <!-- Line nối -->
-                <div class="w-full h-6 relative -my-[2px] z-10">
+                <div class="w-full h-6 relative -my-0.5 z-10">
                     <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
                         <line x1="50%" y1="0" x2="50%" y2="100%" stroke="#214080" stroke-width="2.5" />
                     </svg>
                 </div>
 
                 <!-- 2. Chủ tịch HĐQT -->
-                <div class="bg-white border-2 border-[#214080] rounded-xl overflow-hidden shadow-lg text-center w-full max-w-[253px]">
-                    <div class="w-full h-[285px] bg-slate-100 overflow-hidden">
-                        <img src="/img/anhSoDoNhanSu002.webp" alt="Chủ tịch HĐQT Lê Mạnh Toàn" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80'">
+                <div class="bg-white border-2 border-[#214080] rounded-xl overflow-hidden shadow-lg text-center w-full max-w-63.25">
+                    <div class="w-full h-71.25 bg-slate-100 overflow-hidden">
+                        <img src="/img/anhSoDoNhanSu002.webp" alt="Chủ tịch HĐQT Lê Mạnh Toàn" class="w-full h-full object-cover" data-fallback="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80">
                     </div>
                     <div class="bg-[#214080] text-white py-3 px-2">
                         <div class="text-[10px] font-bold uppercase tracking-wider" data-key="org_chairman">CHỦ TỊCH HỘI ĐỒNG QUẢN TRỊ</div>
@@ -208,16 +208,16 @@ import Layout from '../layouts/layout.astro';
                 </div>
 
                 <!-- Line nối -->
-                <div class="w-full h-6 relative -my-[2px] z-10">
+                <div class="w-full h-6 relative -my-0.5 z-10">
                     <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
                         <line x1="50%" y1="0" x2="50%" y2="100%" stroke="#214080" stroke-width="2.5" />
                     </svg>
                 </div>
 
                 <!-- 3. Giám đốc -->
-                <div class="bg-white border-2 border-[#214080] rounded-xl overflow-hidden shadow-lg text-center w-full max-w-[253px]">
-                    <div class="w-full h-[285px] bg-slate-100 overflow-hidden">
-                        <img src="/img/anhSoDoNhanSu003.webp" alt="Giám đốc Trần Văn Quân" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80'">
+                <div class="bg-white border-2 border-[#214080] rounded-xl overflow-hidden shadow-lg text-center w-full max-w-63.25">
+                    <div class="w-full h-71.25 bg-slate-100 overflow-hidden">
+                        <img src="/img/anhSoDoNhanSu003.webp" alt="Giám đốc Trần Văn Quân" class="w-full h-full object-cover" data-fallback="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80">
                     </div>
                     <div class="bg-[#214080] text-white py-3 px-2">
                         <div class="text-[10px] font-bold uppercase tracking-wider" data-key="org_director">GIÁM ĐỐC</div>
@@ -226,27 +226,27 @@ import Layout from '../layouts/layout.astro';
                 </div>
 
                 <!-- Line nối -->
-                <div class="w-full h-6 relative -my-[2px] z-10">
+                <div class="w-full h-6 relative -my-0.5 z-10">
                     <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
                         <line x1="50%" y1="0" x2="50%" y2="100%" stroke="#214080" stroke-width="2.5" />
                     </svg>
                 </div>
 
                 <!-- Tiêu đề phân khu khối phòng ban -->
-                <div class="text-center text-xs font-bold text-[#214080] uppercase tracking-wider bg-slate-100 py-2.5 rounded-lg border border-gray-300 w-full max-w-[253px] shadow-sm relative z-20" data-key="org_dept_title">
+                <div class="text-center text-xs font-bold text-[#214080] uppercase tracking-wider bg-slate-100 py-2.5 rounded-lg border border-gray-300 w-full max-w-63.25 shadow-sm relative z-20" data-key="org_dept_title">
                     ▼ CÁC BAN ĐIỀU HÀNH &amp; PHÒNG BAN ▼
                 </div>
 
                 <!-- 4. KHU VỰC SLIDER -->
-                <div class="relative w-full max-w-[253px] overflow-hidden rounded-xl shadow-md border-2 border-[#214080] bg-white mt-4 viki-mobile-slider">
+                <div class="relative w-full max-w-63.25 overflow-hidden rounded-xl shadow-md border-2 border-[#214080] bg-white mt-4 viki-mobile-slider">
                     
                     <!-- Wrapper chứa các slide -->
                     <div id="vikiSliderTrack" class="flex transition-transform duration-500 ease-in-out">
                         
                         <!-- Slide 1 -->
                         <div class="w-full shrink-0 text-center">
-                            <div class="w-full h-[285px] bg-slate-100 overflow-hidden">
-                                <img src="/img/anhSoDoNhanSu004.webp" alt="Các ban điều hành dự án" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=300&q=80'">
+                            <div class="w-full h-71.25 bg-slate-100 overflow-hidden">
+                                <img src="/img/anhSoDoNhanSu004.webp" alt="Các ban điều hành dự án" class="w-full h-full object-cover" data-fallback="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=300&q=80">
                             </div>
                             <div class="bg-[#214080] text-white py-3 px-2 h-20 flex flex-col justify-center">
                                 <div class="text-[11px] font-bold uppercase tracking-wider" data-key="org_d1">CÁC BAN ĐIỀU HÀNH DỰ ÁN</div>
@@ -256,8 +256,8 @@ import Layout from '../layouts/layout.astro';
 
                         <!-- Slide 2 -->
                         <div class="w-full shrink-0 text-center">
-                            <div class="w-full h-[285px] bg-slate-100 overflow-hidden">
-                                <img src="/img/anhSoDoNhanSu005.webp" alt="Phòng Quản lý Dự án" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80'">
+                            <div class="w-full h-71.25 bg-slate-100 overflow-hidden">
+                                <img src="/img/anhSoDoNhanSu005.webp" alt="Phòng Quản lý Dự án" class="w-full h-full object-cover" data-fallback="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80">
                             </div>
                             <div class="bg-[#214080] text-white py-3 px-2 h-20 flex flex-col justify-center">
                                 <div class="text-[11px] font-bold uppercase tracking-wider" data-key="org_d2">PHÒNG QUẢN LÝ DỰ ÁN</div>
@@ -267,8 +267,8 @@ import Layout from '../layouts/layout.astro';
 
                         <!-- Slide 3 -->
                         <div class="w-full shrink-0 text-center">
-                            <div class="w-full h-[285px] bg-slate-100 overflow-hidden">
-                                <img src="/img/anhSoDoNhanSu006.webp" alt="Phòng Tổ chức - Hành chính" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80'">
+                            <div class="w-full h-71.25 bg-slate-100 overflow-hidden">
+                                <img src="/img/anhSoDoNhanSu006.webp" alt="Phòng Tổ chức - Hành chính" class="w-full h-full object-cover" data-fallback="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80">
                             </div>
                             <div class="bg-[#214080] text-white py-3 px-2 h-20 flex flex-col justify-center">
                                 <div class="text-[11px] font-bold uppercase tracking-wider" data-key="org_d3">PHÒNG TỔ CHỨC - HÀNH CHÍNH</div>
@@ -278,8 +278,8 @@ import Layout from '../layouts/layout.astro';
 
                         <!-- Slide 4 -->
                         <div class="w-full shrink-0 text-center">
-                            <div class="w-full h-[285px] bg-slate-100 overflow-hidden">
-                                <img src="/img/anhSoDoNhanSu007.webp" alt="Phòng Tài chính - Kế toán" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80'">
+                            <div class="w-full h-71.25 bg-slate-100 overflow-hidden">
+                                <img src="/img/anhSoDoNhanSu007.webp" alt="Phòng Tài chính - Kế toán" class="w-full h-full object-cover" data-fallback="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80">
                             </div>
                             <div class="bg-[#214080] text-white py-3 px-2 h-20 flex flex-col justify-center">
                                 <div class="text-[11px] font-bold uppercase tracking-wider" data-key="org_d4">PHÒNG TÀI CHÍNH - KẾ TOÁN</div>
@@ -289,8 +289,8 @@ import Layout from '../layouts/layout.astro';
 
                         <!-- Slide 5 -->
                         <div class="w-full shrink-0 text-center">
-                            <div class="w-full h-[285px] bg-slate-100 overflow-hidden">
-                                <img src="/img/anhSoDoNhanSu008.webp" alt="Phòng Vật tư - Thiết bị" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=300&q=80'">
+                            <div class="w-full h-71.25 bg-slate-100 overflow-hidden">
+                                <img src="/img/anhSoDoNhanSu008.webp" alt="Phòng Vật tư - Thiết bị" class="w-full h-full object-cover" data-fallback="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=300&q=80">
                             </div>
                             <div class="bg-[#214080] text-white py-3 px-2 h-20 flex flex-col justify-center">
                                 <div class="text-[11px] font-bold uppercase tracking-wider" data-key="org_d5">PHÒNG VẬT TƯ - THIẾT BỊ</div>
@@ -325,7 +325,7 @@ import Layout from '../layouts/layout.astro';
             
             <div class="flex items-center gap-3 mb-12 pb-4 border-b-2 border-[#16315E]">
                 <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
-                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide break-words" data-key="cv_title">
+                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide wrap-break-word" data-key="cv_title">
                     GIÁ TRỊ CỐT LÕI
                 </h2>
             </div>
@@ -436,7 +436,7 @@ import Layout from '../layouts/layout.astro';
             
             <div class="flex items-center gap-3 mb-12 pb-4 border-b-2 border-[#16315E]">
                 <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
-                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide break-words" data-key="lead_title">
+                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide wrap-break-word" data-key="lead_title">
                     THÔNG ĐIỆP TỪ BAN LÃNH ĐẠO
                 </h2>
             </div>
@@ -445,8 +445,8 @@ import Layout from '../layouts/layout.astro';
                 
                 <div class="lg:col-span-5 w-full">
                     <div class="relative rounded-xl overflow-hidden shadow-2xl border-4 border-[#F4F6FA] w-full">
-                        <img src="/img/anhSoDoNhanSu001.webp" alt="Ban Lãnh Đạo VIKI" class="w-full h-[420px] object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#16315E]/90 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
+                        <img src="/img/anhSoDoNhanSu001.webp" alt="Ban Lãnh Đạo VIKI" class="w-full h-105 object-cover">
+                        <div class="absolute inset-0 bg-linear-to-t from-[#16315E]/90 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
                             <h3 class="text-xl font-bold uppercase m-0" data-key="lead_subtitle">BAN LÃNH ĐẠO VIKI</h3>
                             <p class="text-xs text-[#5FD1C1] font-medium m-0" data-key="lead_company">Công Ty Cổ Phần Xây Dựng VIKI</p>
                         </div>
@@ -479,7 +479,7 @@ import Layout from '../layouts/layout.astro';
             
             <div class="flex items-center gap-3 mb-12 pb-4 border-b-2 border-[#16315E]">
                 <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
-                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide break-words" data-key="ms_title">
+                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide wrap-break-word" data-key="ms_title">
                     HÀNH TRÌNH PHÁT TRIỂN
                 </h2>
             </div>
@@ -521,7 +521,7 @@ import Layout from '../layouts/layout.astro';
             
             <div class="flex items-center gap-3 mb-12 pb-4 border-b-2 border-[#16315E]">
                 <img src="/icon-hamburger-blue.png" alt="Icon" class="w-8 h-8 object-contain">
-                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide break-words" data-key="team_cap_title">
+                <h2 class="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide wrap-break-word" data-key="team_cap_title">
                     ĐỘI NGŨ VIKI & NĂNG LỰC CON NGƯỜI
                 </h2>
             </div>

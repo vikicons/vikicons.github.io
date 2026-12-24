@@ -1035,7 +1035,7 @@ const mobileNewsList = newsData.slice(0, 3);
                                     </tr>
                                 </thead>
                                 <tbody class="divide-y divide-gray-200 text-[14px]">
-                                    {gasPrices.map((item, index) => {
+                                    {gasPrices.map((item) => {
                                         const changeStr = item.change ? item.change.replace(/[^\d.-]/g, '') : '0';
                                         const changeVal = parseFloat(changeStr) || 0;
                                         const isDecrease = changeVal < 0 || (item.change && item.change.includes('-'));

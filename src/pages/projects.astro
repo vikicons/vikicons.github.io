@@ -13,20 +13,53 @@ const SECTOR_KEYS = {
 };
 const REGION_KEYS = { north: 'region_north', central: 'region_central', south: 'region_south' };
 
+// Các mô tả ngắn & tag tùy chỉnh cho Banner Slider (đặt ngoài .map để tối ưu)
+const DESC_VI_MAP: Record<number, string> = {
+    1: 'Quy mô tổng thể đáp ứng không gian sản xuất và lưu trữ tiên tiến.',
+    2: 'Thi công thần tốc kết cấu thép chịu lực lớn trong 6 tháng.',
+    3: 'Hệ thống chuồng trại khép kín hàng chục hécta chuẩn sinh học.',
+    4: 'Dây chuyền công nghiệp thực phẩm tiêu chuẩn kiểm định quốc tế.'
+};
+const DESC_EN_MAP: Record<number, string> = {
+    1: 'Comprehensive scale meeting advanced manufacturing and storage spaces.',
+    2: 'Rapid construction of heavy load-bearing steel structures within 6 months.',
+    3: 'Closed-loop farming system spanning tens of hectares meeting biosecurity standards.',
+    4: 'Food processing industrial line meeting international inspection standards.'
+};
+const TAG_VI_MAP: Record<number, string> = {
+    1: 'Dự án biểu tượng — Trọng điểm 2025-2026',
+    2: 'Công nghệ cao — Tiêu chuẩn quốc tế',
+    3: 'Hạ tầng nông nghiệp quy mô lớn',
+    4: 'Hợp tác chiến lược C.P. Group'
+};
+const TAG_EN_MAP: Record<number, string> = {
+    1: 'Iconic Project — Key 2025-2026',
+    2: 'High Technology — International Standards',
+    3: 'Large-scale Agricultural Infrastructure',
+    4: 'Strategic Partnership with C.P. Group'
+};
+
 // ============================================================
 // NẠP TỪ ĐIỂN vi.json / en.json NGAY LÚC BUILD (chỉ lấy các key trang này cần)
 // ============================================================
-const dictFiles = import.meta.glob('/src/**/{vi,en}.json', { eager: true, import: 'default' });
+const dictFiles = import.meta.glob<Record<string, unknown>>('/src/**/{vi,en}.json', {
+    eager: true,
+    import: 'default'
+});
 const neededKeys = new Set([
     'projects_page_title',
     ...projects.map(p => p.titleKey),
     ...Object.values(SECTOR_KEYS),
     ...Object.values(REGION_KEYS)
 ]);
-const i18nDict = {};
-for (const [path, json] of Object.entries(dictFiles)) {
-    const code = path.split('/').pop().replace('.json', '');
-    i18nDict[code] = Object.fromEntries(Object.entries(json).filter(([k]) => neededKeys.has(k)));
+const i18nDict: Record<string, Record<string, unknown>> = {};
+for (const [filePath, json] of Object.entries(dictFiles)) {
+    const fileName = filePath.split('/').pop();
+    if (!fileName || !json || typeof json !== 'object' || Array.isArray(json)) continue;
+    const code = fileName.replace('.json', '');
+    i18nDict[code] = Object.fromEntries(
+        Object.entries(json).filter(([k]) => neededKeys.has(k))
+    );
 }
 ---
 
@@ -43,44 +76,22 @@ for (const [path, json] of Object.entries(dictFiles)) {
 
             <!-- FEATURED PROJECT BANNER SLIDER (Top 4 dự án biểu tượng xoay vòng từ projects.json) -->
             <div class="relative rounded-xl overflow-hidden shadow-2xl mb-12 bg-[#16315E] group" id="featured-slider">
-                <div class="h-[380px] sm:h-[480px] w-full overflow-hidden relative" id="featured-track-container">
+                <div class="h-95 sm:h-120 w-full overflow-hidden relative" id="featured-track-container">
                     <div id="featured-track" class="flex transition-transform duration-700 ease-in-out h-full">
                         
-                        {featuredProjects.map((p, idx) => {
-                            // Các mô tả ngắn tùy chỉnh đi kèm phía sau cho từng dự án tiêu biểu
-                            const descViMap = {
-                                1: "Quy mô tổng thể đáp ứng không gian sản xuất và lưu trữ tiên tiến.",
-                                2: "Thi công thần tốc kết cấu thép chịu lực lớn trong 6 tháng.",
-                                3: "Hệ thống chuồng trại khép kín hàng chục hécta chuẩn sinh học.",
-                                4: "Dây chuyền công nghiệp thực phẩm tiêu chuẩn kiểm định quốc tế."
-                            };
-                            const descEnMap = {
-                                1: "Comprehensive scale meeting advanced manufacturing and storage spaces.",
-                                2: "Rapid construction of heavy load-bearing steel structures within 6 months.",
-                                3: "Closed-loop farming system spanning tens of hectares meeting biosecurity standards.",
-                                4: "Food processing industrial line meeting international inspection standards."
-                            };
-
-                            const tagViMap = {
-                                1: "Dự án biểu tượng — Trọng điểm 2025-2026",
-                                2: "Công nghệ cao — Tiêu chuẩn quốc tế",
-                                3: "Hạ tầng nông nghiệp quy mô lớn",
-                                4: "Hợp tác chiến lược C.P. Group"
-                            };
-                            const tagEnMap = {
-                                1: "Iconic Project — Key 2025-2026",
-                                2: "High Technology — International Standards",
-                                3: "Large-scale Agricultural Infrastructure",
-                                4: "Strategic Partnership with C.P. Group"
-                            };
+                        {featuredProjects.map((p) => {
+                            const descVi = DESC_VI_MAP[p.id] ?? '';
+                            const descEn = DESC_EN_MAP[p.id] ?? '';
+                            const tagVi = TAG_VI_MAP[p.id] ?? '';
+                            const tagEn = TAG_EN_MAP[p.id] ?? '';
 
                             return (
                                 <div class="w-full h-full shrink-0 relative">
-                                    <img src={p.image} alt={p.title.vi} class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
-                                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                                    <img src={p.image} alt={p.title.vi} class="w-full h-full object-cover" data-fallback="/img/slide001.webp">
+                                    <div class="absolute inset-0 bg-linear-to-t from-black/90 via-black/40 to-transparent"></div>
                                     <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-10 text-white flex flex-col md:flex-row md:items-end justify-between gap-6">
                                         <div>
-                                            <div class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#264ABC] mb-2 lang-text" data-vi={tagViMap[p.id]} data-en={tagEnMap[p.id]}>{tagViMap[p.id]}</div>
+                                            <div class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#264ABC] mb-2 lang-text" data-vi={tagVi} data-en={tagEn}>{tagVi}</div>
                                             <h2 class="text-2xl sm:text-4xl font-extrabold uppercase mb-2 tracking-wide lang-text" data-vi={p.title.vi} data-en={p.title.en}>{p.title.vi}</h2>
                                             <div class="flex flex-wrap items-center gap-2 mb-2">
                                                 <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-white/10 text-slate-200 text-xs backdrop-blur-sm border border-white/15">
@@ -92,8 +103,8 @@ for (const [path, json] of Object.entries(dictFiles)) {
                                                     <span class="lang-text" data-vi={p.contractValue.vi} data-en={p.contractValue.en}>{p.contractValue.vi}</span>
                                                 </span>
                                             </div>
-                                            <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed m-0 lang-text" data-vi={descViMap[p.id]} data-en={descEnMap[p.id]}>
-                                                {descViMap[p.id]}
+                                            <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed m-0 lang-text" data-vi={descVi} data-en={descEn}>
+                                                {descVi}
                                             </p>
                                         </div>
                                         <a href={`/projects/${p.slug}`} class="inline-flex items-center justify-center gap-2 bg-[#264ABC] hover:bg-[#16315E] text-white px-6 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider transition no-underline border border-white/20 whitespace-nowrap shadow-lg">
@@ -253,8 +264,8 @@ for (const [path, json] of Object.entries(dictFiles)) {
                         <div class="w-full shrink-0 px-2 sm:px-4">
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
-                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/img/client01.webp" alt="Đại diện Ban Quản lý Dự án Đầu tư" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-65 aspect-square bg-slate-200">
+                                        <img src="/img/client01.webp" alt="Đại diện Ban Quản lý Dự án Đầu tư" class="w-full h-full object-cover" data-fallback="/img/slide001.webp">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
@@ -274,8 +285,8 @@ for (const [path, json] of Object.entries(dictFiles)) {
                         <div class="w-full shrink-0 px-2 sm:px-4">
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
-                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/img/client02.webp" alt="Giám đốc Khối Hạ tầng & Xây dựng" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-65 aspect-square bg-slate-200">
+                                        <img src="/img/client02.webp" alt="Giám đốc Khối Hạ tầng & Xây dựng" class="w-full h-full object-cover" data-fallback="/img/slide001.webp">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
@@ -295,8 +306,8 @@ for (const [path, json] of Object.entries(dictFiles)) {
                         <div class="w-full shrink-0 px-2 sm:px-4">
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
-                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/img/client03.webp" alt="Trưởng ban Phát triển Dự án Nông nghiệp" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-65 aspect-square bg-slate-200">
+                                        <img src="/img/client03.webp" alt="Trưởng ban Phát triển Dự án Nông nghiệp" class="w-full h-full object-cover" data-fallback="/img/slide001.webp">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
@@ -316,8 +327,8 @@ for (const [path, json] of Object.entries(dictFiles)) {
                         <div class="w-full shrink-0 px-2 sm:px-4">
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
-                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/img/client04.webp" alt="Giám đốc Vận hành & Logistics" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-65 aspect-square bg-slate-200">
+                                        <img src="/img/client04.webp" alt="Giám đốc Vận hành & Logistics" class="w-full h-full object-cover" data-fallback="/img/slide001.webp">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
@@ -337,8 +348,8 @@ for (const [path, json] of Object.entries(dictFiles)) {
                         <div class="w-full shrink-0 px-2 sm:px-4">
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
-                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/img/client05.webp" alt="Phó Tổng Giám đốc Kỹ thuật" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-65 aspect-square bg-slate-200">
+                                        <img src="/img/client05.webp" alt="Phó Tổng Giám đốc Kỹ thuật" class="w-full h-full object-cover" data-fallback="/img/slide001.webp">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
@@ -358,8 +369,8 @@ for (const [path, json] of Object.entries(dictFiles)) {
                         <div class="w-full shrink-0 px-2 sm:px-4">
                             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
                                 <div class="lg:col-span-3 flex justify-center">
-                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-[260px] aspect-square bg-slate-200">
-                                        <img src="/img/client06.webp" alt="Trưởng phòng Quản lý Chất lượng (QA/QC)" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                                    <div class="relative rounded-lg overflow-hidden shadow-md w-full max-w-65 aspect-square bg-slate-200">
+                                        <img src="/img/client06.webp" alt="Trưởng phòng Quản lý Chất lượng (QA/QC)" class="w-full h-full object-cover" data-fallback="/img/slide001.webp">
                                         <div class="absolute bottom-2 left-2 w-5 h-5 border-l-2 border-b-2 border-[#264ABC]"></div>
                                     </div>
                                 </div>
@@ -389,6 +400,7 @@ for (const [path, json] of Object.entries(dictFiles)) {
 
 <!-- SCRIPT: BANNER SLIDER, LỌC, SẮP XẾP, PHÂN TRANG VÀ ĐA NGÔN NGỮ -->
 <script define:vars={{ projectsData: projects, i18nDict, SECTOR_KEYS, REGION_KEYS }}>
+    // @ts-nocheck
     const ITEMS_PER_PAGE = 6;
 
     const FALLBACK_TEXT = {
@@ -588,7 +600,7 @@ for (const [path, json] of Object.entries(dictFiles)) {
                 <!-- CỤM 1 (PHẦN TRÊN): Ảnh dự án -> Tiêu đề -> Mốc năm - năm -->
                 <div>
                     <div class="h-60 overflow-hidden bg-slate-100 relative">
-                        <img src="${item.image}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='/img/slide001.webp';">
+                        <img src="${item.image}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" data-fallback="/img/slide001.webp">
                     </div>
                     <div class="px-5 pt-5 pb-3">
                         <h3 class="text-base min-h-[2.5rem] font-bold uppercase text-[#16315E] mb-2 line-clamp-2 overflow-hidden text-ellipsis group-hover:text-[#214080] transition leading-snug" title="${title}">

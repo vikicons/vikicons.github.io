@@ -13,7 +13,7 @@ import Layout from '../layouts/layout.astro';
             <div class="max-w-4xl w-full">
                 <div class="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-[#5FD1C1] mb-3" data-key="services_hero_tag">VIKI BUSINESS SECTORS</div>
                 
-                <h1 class="text-2xl sm:text-4xl lg:text-[59px] font-extrabold uppercase tracking-tight leading-[1.15] mb-6 break-words">
+                <h1 class="text-2xl sm:text-4xl lg:text-[59px] font-extrabold uppercase tracking-tight leading-[1.15] mb-6 wrap-break-word">
                     <span class="block mb-2" data-key="services_hero_title1">LĨNH VỰC HOẠT ĐỘNG</span>
                     <span class="text-[#38B6FF] block" data-key="services_hero_title2">Chuyên Nghiệp & Bền Vững</span>
                 </h1>
@@ -53,8 +53,8 @@ import Layout from '../layouts/layout.astro';
                 </div>
                 <div class="lg:col-span-5">
                     <div class="relative rounded-xl overflow-hidden shadow-xl border-4 border-[#F4F6FA]">
-                        <img src="/img/doiNguVikiHome001.webp" alt="Đội ngũ kỹ sư VIKI" class="w-full h-[320px] object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#16315E]/80 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
+                        <img src="/img/doiNguVikiHome001.webp" alt="Đội ngũ kỹ sư VIKI" class="w-full h-80 object-cover">
+                        <div class="absolute inset-0 bg-linear-to-t from-[#16315E]/80 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
                             <h3 class="text-lg font-bold uppercase m-0" data-key="sec1_card_title">NĂNG LỰC THỰC THI THỰC TẾ</h3>
                             <p class="text-xs text-[#5FD1C1] m-0" data-key="sec1_card_desc">Đội ngũ kỹ sư trực tiếp khảo sát và thi công công trình</p>
                         </div>
@@ -85,7 +85,7 @@ import Layout from '../layouts/layout.astro';
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
                             <div class="text-xs font-bold text-[#ED2424] uppercase mb-1" data-key="ind_tag">MẢNG CÔNG NGHIỆP</div>
-                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-[3.5rem]" data-key="ind_name">Xây Dựng Dân Dụng &amp; Công Nghiệp</h3>
+                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-14" data-key="ind_name">Xây Dựng Dân Dụng &amp; Công Nghiệp</h3>
                             <p class="text-sm text-[#5A6E85] leading-relaxed text-justify mb-4" data-key="ind_desc">
                                 Chuyên thiết kế và thi công nhà xưởng, kho bãi, nhà máy sản xuất công nghệ cao, tòa nhà văn phòng và các công trình hạ tầng kỹ thuật đạt tiêu chuẩn quốc tế.
                             </p>
@@ -105,7 +105,7 @@ import Layout from '../layouts/layout.astro';
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
                             <div class="text-xs font-bold text-[#38B6FF] uppercase mb-1" data-key="design_tag">TƯ VẤN &amp; THIẾT KẾ</div>
-                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-[3.5rem]" data-key="design_name">Tư Vấn Thiết Kế Xây Dựng</h3>
+                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-14" data-key="design_name">Tư Vấn Thiết Kế Xây Dựng</h3>
                             <p class="text-sm text-[#5A6E85] leading-relaxed text-justify mb-4" data-key="design_desc">
                                 Cung cấp giải pháp tư vấn lập dự án đầu tư, thiết kế kiến trúc, kết cấu và hệ thống cơ điện (MEP) tối ưu hóa chi phí và công năng vận hành cho doanh nghiệp.
                             </p>
@@ -125,7 +125,7 @@ import Layout from '../layouts/layout.astro';
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
                             <div class="text-xs font-bold text-[#40C08D] uppercase mb-1" data-key="farm_tag">MẢNG CHĂN NUÔI</div>
-                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-[3.5rem]" data-key="farm_name">Trang Trại Chăn Nuôi VIKI</h3>
+                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-14" data-key="farm_name">Trang Trại Chăn Nuôi VIKI</h3>
                             <p class="text-sm text-[#5A6E85] leading-relaxed text-justify mb-4" data-key="farm_desc">
                                 Đầu tư và thi công các dự án trang trại chăn nuôi quy mô lớn, góp phần thúc đẩy tiến trình công nghiệp hóa trong nông nghiệp và phát triển kinh tế địa phương.
                             </p>
@@ -145,7 +145,7 @@ import Layout from '../layouts/layout.astro';
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
                             <div class="text-xs font-bold text-[#214080] uppercase mb-1" data-key="slipform_tag">MẢNG CÔNG NGHỆ TRƯỢT</div>
-                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-[3.5rem]" data-key="slipform_name">Xây Dựng Công Nghệ Cốp Pha Trượt</h3>
+                            <h3 class="text-xl font-bold uppercase text-[#16315E] mb-3 leading-snug line-clamp-2 min-h-14" data-key="slipform_name">Xây Dựng Công Nghệ Cốp Pha Trượt</h3>
                             <p class="text-sm text-[#5A6E85] leading-relaxed text-justify mb-4" data-key="slipform_desc">
                                 Thi công bê tông nguyên khối liên tục bằng hệ thống kích thủy lực đồng bộ, kiểm soát chặt chẽ độ thẳng đứng và tiến độ cho silo, tháp và lõi kết cấu cao.
                             </p>
@@ -171,7 +171,7 @@ import Layout from '../layouts/layout.astro';
                     data-key="sec3_icon_alt"
                     data-key-attr="alt"
                     class="w-8 h-8 object-contain"
-                    onerror="this.style.display='none';"
+                    data-fallback="hide"
                 >
                 <h2
                     class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide"
@@ -195,10 +195,10 @@ import Layout from '../layouts/layout.astro';
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
 
                 <!-- Khung 01: Xanh dương (#214080) -->
-                <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#214080] border-x border-b border-[#214080]/30 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
+                <article class="p-6 bg-[#FAF9F9] border-t-4 border-t-[#214080] border-x border-b border-x-[#214080]/30 border-b-[#214080]/30 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
                     <div class="space-y-3">
                         <div class="text-3xl font-black text-[#214080] leading-none">01</div>
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-[3.125rem]" data-key="dir_1_title">
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-12.5" data-key="dir_1_title">
                             GIẢI PHÁP TOÀN DIỆN
                         </h3>
                         <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_1_desc">
@@ -215,10 +215,10 @@ import Layout from '../layouts/layout.astro';
                 </article>
 
                 <!-- Khung 02: Vàng (#EAB308) -->
-                <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#EAB308] border-x border-b border-[#EAB308]/40 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
+                <article class="p-6 bg-[#FAF9F9] border-t-4 border-t-[#EAB308] border-x border-b border-x-[#EAB308]/40 border-b-[#EAB308]/40 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
                     <div class="space-y-3">
                         <div class="text-3xl font-black text-[#CA8A04] leading-none">02</div>
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-[3.125rem]" data-key="dir_2_title">
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-12.5" data-key="dir_2_title">
                             ĐA DẠNG HỆ SINH THÁI
                         </h3>
                         <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_2_desc">
@@ -235,10 +235,10 @@ import Layout from '../layouts/layout.astro';
                 </article>
 
                 <!-- Khung 03: Xanh ngọc/lam sáng (#0EA5E9) -->
-                <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#0EA5E9] border-x border-b border-[#0EA5E9]/35 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
+                <article class="p-6 bg-[#FAF9F9] border-t-4 border-t-[#0EA5E9] border-x border-b border-x-[#0EA5E9]/35 border-b-[#0EA5E9]/35 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
                     <div class="space-y-3">
                         <div class="text-3xl font-black text-[#0284C7] leading-none">03</div>
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-[3.125rem]" data-key="dir_3_title">
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-12.5" data-key="dir_3_title">
                             ĐỀ CAO SỰ HÀI LÒNG
                         </h3>
                         <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_3_desc">
@@ -255,10 +255,10 @@ import Layout from '../layouts/layout.astro';
                 </article>
 
                 <!-- Khung 04: Đỏ (#ED2424) -->
-                <article class="p-6 bg-[#FAF9F9] border-t-4 border-[#ED2424] border-x border-b border-[#ED2424]/35 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
+                <article class="p-6 bg-[#FAF9F9] border-t-4 border-t-[#ED2424] border-x border-b border-x-[#ED2424]/35 border-b-[#ED2424]/35 rounded-b-lg shadow-sm flex flex-col justify-between space-y-5">
                     <div class="space-y-3">
                         <div class="text-3xl font-black text-[#ED2424] leading-none">04</div>
-                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-[3.125rem]" data-key="dir_4_title">
+                        <h3 class="text-lg font-bold uppercase text-[#16315E] m-0 leading-snug line-clamp-2 min-h-12.5" data-key="dir_4_title">
                             GIÁ TRỊ GIA TĂNG
                         </h3>
                         <p class="text-[14px] text-[#5A6E85] leading-relaxed text-justify m-0" data-key="dir_4_desc">
@@ -289,7 +289,7 @@ import Layout from '../layouts/layout.astro';
                     data-key="sec4_icon_alt"
                     data-key-attr="alt"
                     class="w-8 h-8 object-contain"
-                    onerror="this.style.display='none';"
+                    data-fallback="hide"
                 >
                 <h2
                     class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF9F9] m-0 uppercase tracking-wide"
@@ -392,7 +392,7 @@ import Layout from '../layouts/layout.astro';
                         data-key="sec4_img1_alt"
                         data-key-attr="alt"
                         class="w-full h-full object-cover hover:scale-105 transition duration-300"
-                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                        data-fallback="/img/slide001.webp"
                     >
                 </div>
                 <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
@@ -402,7 +402,7 @@ import Layout from '../layouts/layout.astro';
                         data-key="sec4_img2_alt"
                         data-key-attr="alt"
                         class="w-full h-full object-cover hover:scale-105 transition duration-300"
-                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                        data-fallback="/img/slide001.webp"
                     >
                 </div>
                 <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
@@ -412,7 +412,7 @@ import Layout from '../layouts/layout.astro';
                         data-key="sec4_img3_alt"
                         data-key-attr="alt"
                         class="w-full h-full object-cover hover:scale-105 transition duration-300"
-                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                        data-fallback="/img/slide001.webp"
                     >
                 </div>
                 <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800">
@@ -422,7 +422,7 @@ import Layout from '../layouts/layout.astro';
                         data-key="sec4_img4_alt"
                         data-key-attr="alt"
                         class="w-full h-full object-cover hover:scale-105 transition duration-300"
-                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                        data-fallback="/img/slide001.webp"
                     >
                 </div>
                 <div class="rounded-lg overflow-hidden shadow-lg border border-white/15 h-48 bg-slate-800 hidden sm:block">
@@ -432,7 +432,7 @@ import Layout from '../layouts/layout.astro';
                         data-key="sec4_img5_alt"
                         data-key-attr="alt"
                         class="w-full h-full object-cover hover:scale-105 transition duration-300"
-                        onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                        data-fallback="/img/slide001.webp"
                     >
                 </div>
             </div>
@@ -450,7 +450,7 @@ import Layout from '../layouts/layout.astro';
                     data-key="sec5_icon_alt"
                     data-key-attr="alt"
                     class="w-8 h-8 object-contain"
-                    onerror="this.style.display='none';"
+                    data-fallback="hide"
                 >
                 <h2
                     class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#16315E] m-0 uppercase tracking-wide"
@@ -488,7 +488,7 @@ import Layout from '../layouts/layout.astro';
                             data-key="eq_1_img_alt"
                             data-key-attr="alt"
                             class="w-full h-full object-cover object-center hover:scale-105 transition duration-300"
-                            onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                            data-fallback="/img/slide001.webp"
                         >
                         <span
                             class="absolute top-3 left-3 bg-[#16315E]/90 text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded"
@@ -522,7 +522,7 @@ import Layout from '../layouts/layout.astro';
                             data-key="eq_2_img_alt"
                             data-key-attr="alt"
                             class="w-full h-full object-cover object-center hover:scale-105 transition duration-300"
-                            onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                            data-fallback="/img/slide001.webp"
                         >
                         <span
                             class="absolute top-3 left-3 bg-[#214080]/95 text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded"
@@ -556,7 +556,7 @@ import Layout from '../layouts/layout.astro';
                             data-key="eq_3_img_alt"
                             data-key-attr="alt"
                             class="w-full h-full object-cover object-center hover:scale-105 transition duration-300"
-                            onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                            data-fallback="/img/slide001.webp"
                         >
                         <span
                             class="absolute top-3 left-3 bg-[#16315E]/90 text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded"

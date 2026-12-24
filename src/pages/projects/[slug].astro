@@ -2,37 +2,75 @@
 import Layout from '../../layouts/layout.astro';
 import projectsData from '../../data/projects.json';
 
+interface LocalizedText {
+    vi?: string;
+    en?: string;
+}
+
+interface CardBadges {
+    vi?: string[];
+    en?: string[];
+    [key: string]: string[] | undefined;
+}
+
+interface ProjectItem {
+    slug: string;
+    category: string;
+    region: string;
+    image?: string;
+    title?: LocalizedText;
+    location?: LocalizedText;
+    owner?: LocalizedText;
+    contractValue?: LocalizedText;
+    commencement?: LocalizedText;
+    duration?: LocalizedText;
+    overview?: LocalizedText;
+    communityValue?: LocalizedText;
+    customQuote?: LocalizedText;
+    gallery?: string[];
+    cardBadges?: CardBadges;
+    [key: string]: unknown;
+}
+
 export async function getStaticPaths() {
-    return projectsData.map((project) => ({
+    return (projectsData as ProjectItem[]).map((project) => ({
         params: { slug: project.slug },
         props: { project },
     }));
 }
 
-const { project } = Astro.props;
+const { project } = Astro.props as { project: ProjectItem };
 
-const localized = (value, lang = 'vi', fallback = '') => {
+const localized = (value: unknown, lang = 'vi', fallback = ''): string => {
     if (value && typeof value === 'object' && !Array.isArray(value)) {
-        return value[lang] || value.vi || fallback;
+        const record = value as LocalizedText;
+        return record[lang as keyof LocalizedText] || record.vi || fallback;
     }
 
-    return value || fallback;
+    return typeof value === 'string' && value ? value : fallback;
 };
 
-const getCardBadge = (proj, index, lang = 'vi', fallback = '') => {
+const getCardBadge = (
+    proj: ProjectItem | undefined,
+    index: number,
+    lang = 'vi',
+    fallback = ''
+): string => {
     const badges = proj?.cardBadges;
     if (badges && typeof badges === 'object' && !Array.isArray(badges)) {
         const list = badges[lang] || badges.vi;
-        if (Array.isArray(list) && list[index]) return list[index];
+        if (Array.isArray(list) && typeof list[index] === 'string' && list[index]) {
+            return list[index];
+        }
     }
     return fallback;
 };
 
-const relatedProjects = projectsData
+const relatedProjects = (projectsData as ProjectItem[])
     .filter((p) => p.slug !== project.slug)
     .slice(0, 3);
 
-const sectorNames = {
+const sectorNames: Record<string, LocalizedText> = {
     industrial: {
         vi: 'Mảng công nghiệp',
         en: 'Industrial Sector'
@@ -47,7 +85,7 @@ const sectorNames = {
     }
 };
 
-const regionNames = {
+const regionNames: Record<string, LocalizedText> = {
     north: {
         vi: 'Miền Bắc',
         en: 'Northern Vietnam'
@@ -158,7 +196,7 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
 
                         <div>
                             <h1
-                                class="text-2xl sm:text-3xl lg:text-4xl font-extrabold uppercase text-[#16315E] leading-tight break-words dynamic-multilingual-text"
+                                class="text-2xl sm:text-3xl lg:text-4xl font-extrabold uppercase text-[#16315E] leading-tight wrap-break-word dynamic-multilingual-text"
                                 data-project-translation="true"
                                 data-vi={localized(project.title, 'vi', 'Dự án')}
                                 data-en={localized(project.title, 'en', 'Project')}
@@ -275,8 +313,8 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
                         </div>
 
                         <!-- ẢNH ĐẠI DIỆN CHỈ PHÓNG TO ĐỘC LẬP -->
-                        <div class="rounded-xl overflow-hidden shadow-md w-full h-[320px] sm:h-[450px] bg-slate-100 relative group cursor-pointer">
-                            <img src={project.image} alt={localized(project.title, 'vi', 'Dự án')} class="w-full h-full object-cover group-hover:scale-105 transition duration-500 hero-lightbox-trigger" onerror="this.onerror=null; this.src='/img/slide001.webp';" />
+                        <div class="rounded-xl overflow-hidden shadow-md w-full h-80 sm:h-112.5 bg-slate-100 relative group cursor-pointer">
+                            <img src={typeof project.image === 'string' && project.image ? project.image : '/img/slide001.webp'} alt={localized(project.title, 'vi', 'Dự án')} class="w-full h-full object-cover group-hover:scale-105 transition duration-500 hero-lightbox-trigger" data-fallback="/img/slide001.webp" />
                             <div class="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-3.5 py-2 rounded-lg backdrop-blur-md flex items-center gap-1.5 opacity-90 group-hover:opacity-100 transition shadow-lg pointer-events-none">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
                                 <span data-key="proj_detail_lightbox">Phóng to ảnh phối cảnh</span>
@@ -343,7 +381,7 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
                                                     alt={`${localized(project.title, 'vi', 'Dự án')} - Ảnh ${index + 1}`}
                                                     class="w-full h-full object-cover group-hover:scale-105 transition duration-300 lightbox-trigger"
                                                     data-index={index}
-                                                    onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                                                    data-fallback="/img/slide001.webp"
                                                 />
                                                 <div class="absolute inset-0 flex items-center justify-center bg-black/20 opacity-0 transition group-hover:opacity-100 pointer-events-none">
                                                     <span class="bg-white/90 text-[#16315E] px-3 py-1.5 rounded-lg text-xs font-bold shadow" data-key="proj_detail_zoom_text">Xem ảnh lớn</span>
@@ -469,7 +507,7 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
                                             src={item.image}
                                             alt={localized(item.title, 'vi', 'Dự án')}
                                             class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
-                                            onerror="this.onerror=null; this.src='/img/slide001.webp';"
+                                            data-fallback="/img/slide001.webp"
                                         />
                                     </div>
 
@@ -516,7 +554,7 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
 <script>
     document.addEventListener('DOMContentLoaded', () => {
         const modal = document.getElementById('lightbox-modal');
-        const modalImg = document.getElementById('lightbox-img');
+        const modalImg = document.getElementById('lightbox-img') as HTMLImageElement | null;
         const closeBtn = document.getElementById('lightbox-close');
         const prevBtn = document.getElementById('lightbox-prev');
         const nextBtn = document.getElementById('lightbox-next');
@@ -525,8 +563,10 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
         const heroTrigger = document.querySelector('.hero-lightbox-trigger');
         heroTrigger?.addEventListener('click', () => {
             if (window.innerWidth < 640 || !modal || !modalImg) return;
-            modalImg.src = heroTrigger.getAttribute('src');
-            
+            const src = heroTrigger.getAttribute('src');
+            if (!src) return;
+            modalImg.src = src;
+
             if (prevBtn) prevBtn.style.display = 'none';
             if (nextBtn) nextBtn.style.display = 'none';
             if (counter) counter.style.display = 'none';
@@ -537,10 +577,10 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
         });
 
         const galleryTriggers = document.querySelectorAll('.lightbox-trigger');
-        const galleryImages = Array.from(galleryTriggers).map((img) => img.getAttribute('src'));
+        const galleryImages = Array.from(galleryTriggers).map((img) => img.getAttribute('src') || '');
         let currentIndex = 0;
 
-        function showLightboxImage(index) {
+        function showLightboxImage(index: number) {
             if (!galleryImages.length || !modalImg) return;
 
             currentIndex = (index + galleryImages.length) % galleryImages.length;
@@ -606,36 +646,39 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
         const sliderNext = document.getElementById('slider-next');
         const mobileBreakpoint = window.matchMedia('(max-width: 639px)');
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-        const slides = sliderTrack ? Array.from(sliderTrack.querySelectorAll('.gallery-slide')) : [];
+        const slides = sliderTrack
+            ? Array.from(sliderTrack.querySelectorAll<HTMLElement>('.gallery-slide'))
+            : [];
 
         if (!viewport || !sliderTrack || slides.length === 0) return;
 
+        const track = sliderTrack;
         let activeSlide = 0;
-        let autoplayTimer = null;
+        let autoplayTimer: number | null = null;
         let touchStartX = 0;
         const AUTOPLAY_DELAY = 4000;
 
         function stopAutoplay() {
-            if (autoplayTimer) {
+            if (autoplayTimer !== null) {
                 window.clearInterval(autoplayTimer);
                 autoplayTimer = null;
             }
         }
 
-        function goToSlide(index) {
+        function goToSlide(index: number) {
             if (!slides.length) return;
 
             activeSlide = (index + slides.length) % slides.length;
 
             if (!mobileBreakpoint.matches) {
-                sliderTrack.style.transform = '';
+                track.style.transform = '';
                 return;
             }
 
             const firstSlideLeft = slides[0].offsetLeft;
             const targetSlideLeft = slides[activeSlide].offsetLeft;
             const offset = targetSlideLeft - firstSlideLeft;
-            sliderTrack.style.transform = `translate3d(-${offset}px, 0, 0)`;
+            track.style.transform = `translate3d(-${offset}px, 0, 0)`;
         }
 
         function startAutoplay() {
@@ -648,7 +691,7 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
             }, AUTOPLAY_DELAY);
         }
 
-        function moveSlide(direction) {
+        function moveSlide(direction: number) {
             goToSlide(activeSlide + direction);
             startAutoplay();
         }
@@ -685,14 +728,12 @@ const regionBadgeEn = getCardBadge(project, 1, 'en', localized(regionNames[proje
             } else {
                 stopAutoplay();
                 activeSlide = 0;
-                sliderTrack.style.transform = '';
+                track.style.transform = '';
             }
         }
 
-        if (mobileBreakpoint.addEventListener) {
+        if (typeof mobileBreakpoint.addEventListener === 'function') {
             mobileBreakpoint.addEventListener('change', handleResponsiveChange);
-        } else {
-            mobileBreakpoint.addListener(handleResponsiveChange);
         }
 
         window.addEventListener('resize', () => {
